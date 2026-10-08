@@ -55,3 +55,9 @@
 按实际41类表/40输出checkpoint建立独立v1，保留原ID与精确输出索引；OTS属于已知但旧模型不支持，grid不属于血管标签，空和未知均不当背景。原Common-38仍缺失；不猜38类如何裁剪，也不将RSAT/OT/SSS凭拼写合并，未知只忽略并保留复核记录。全部test标签只核验schema，不学习频率权重、阈值或类筛选。
 
 本轮329个Name/VTK数量全部一致，但数量并不证明语义顺序或物理对齐。先完成标签点候选coverage与稀疏target合同，再依WO-005生成临床空间覆盖；WO-004阶段B明确加入WO-005依赖，整体保持未完成。备选为立即把点/曲线投影作体素GT；不采用，防止把空间错误或稀疏覆盖当背景/真值。已知不支持类与支持类同位置冲突也忽略，防止假置信监督。
+
+## DEC-013 · 2026-10-09 · 空间与提取后端
+
+统一世界RAS mm，从NRRD完整direction列/origin构造affine，显式转换LPS，parent矩阵在RAS中按链组合。整数crop直接放回源网格，一般标签网格仅nearest-neighbour。单例7001实测crop offset=(105,27,0)，禁止resize代替空间对齐。
+
+只支持明确inline线性父变换；外部H5/非线性与旧兼容模式拒绝，未来用Slicer适配独立验证。当前1027资产metadata可解析，但实际mask/曲线/锚点只核验7001，后续病例仍需逐例validate。原始文件不改，仅提取必要mask；新NIfTI写mm和coded sform，原缺单位的MRB按明确Slicer约定记录假设。以上是[官方坐标说明](https://slicer.readthedocs.io/en/latest/user_guide/coordinate_systems.html)与[线性transform实现](https://raw.githubusercontent.com/Slicer/Slicer/main/Libs/MRML/Core/vtkMRMLLinearTransformNode.cxx)约束下的工程选择，尚无新准确率证据。

@@ -8,9 +8,9 @@
 | WO-001 | [Python与CUDA环境安装及工程烟雾测试](001_environment/task.md) | done | 0 | WO-000 | engineering |
 | WO-002 | [十月正式基线与ThreeLoss材料登记](002_missing_baseline/task.md) | blocked | 0 | WO-000 | coordinator |
 | WO-003 | [全语料角色识别、重复候选与manifest](003_corpus_manifest/task.md) | done | 0 | WO-000 | data |
-| WO-004 | [统一标签字典与稀疏监督覆盖](004_labels/task.md) | todo | 0 | WO-003, WO-005 | data |
-| WO-005 | [患者空间、裁剪网格与中心线对齐](005_physical_space/task.md) | ready | 0 | WO-003 | geometry |
-| WO-006 | [六月端到端推理复现及限制](006_legacy_reproduction/task.md) | todo | 0 | WO-001, WO-005 | engineering |
+| WO-004 | [统一标签字典与稀疏监督覆盖](004_labels/task.md) | ready | 0 | WO-003, WO-005 | data |
+| WO-005 | [患者空间、裁剪网格与中心线对齐](005_physical_space/task.md) | done | 0 | WO-003 | geometry |
+| WO-006 | [六月端到端推理复现及限制](006_legacy_reproduction/task.md) | ready | 0 | WO-001, WO-005 | engineering |
 | WO-007 | [冻结患者划分与分层评价实现](007_evaluation/task.md) | todo | 0 | WO-004, WO-005 | evaluation |
 | WO-008 | [段级几何GraphSAGE可比基线](008_segment_baseline/task.md) | todo | 1 | WO-004, WO-005, WO-007 | model |
 | WO-009 | [A2双侧联合路线与置信度保护](009_symmetric_routes/task.md) | todo | 1 | WO-008 | decoding |

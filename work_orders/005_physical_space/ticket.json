@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "WO-005",
   "title": "患者空间、裁剪网格与中心线对齐",
-  "status": "todo",
+  "status": "done",
   "priority": 0,
   "role": "geometry",
   "owner": null,
@@ -15,6 +15,7 @@
     "tests/test_space.py"
   ],
   "resource": null,
-  "evidence": "",
-  "blocker": ""
+  "evidence": "artifacts/WO-005/20261009-0358-case7001-final/report.json",
+  "blocker": "",
+  "updated_utc": "2026-10-08T20:10:03.950010+00:00"
 }
