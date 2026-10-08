@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "run_version": "legacy-native-7001-adapter-v1",
+  "geometry_case": "artifacts/WO-005/20261009-0358-case7001-final",
+  "legacy_root": "previous/第9组_专综材料",
+  "segmentation_model": "data/fudan/nnUNet_data/nnUNet_results/Dataset116_FudanNativeTrainAll/nnUNetTrainer_Vessel__nnUNetPlans__3d_fullres",
+  "segmentation_checkpoint": "fold_0/checkpoint_best.pth",
+  "gnn_checkpoint": "artifacts/gnn_centerline_native_20260514/sage_ce_cwpow04_best/gnn_model_best.pt",
+  "class_table": "data/fudan/lists/fudan_class_id_table.json",
+  "segmentation_adapter": "plans-defined PlainConvUNet, strict state_dict; original trainer unavailable",
+  "tile_step_size": 0.5,
+  "mirroring": false,
+  "gpu_accumulation": false,
+  "cpu_threads": 4,
+  "seed": 123,
+  "stage_timeout_seconds": 1200,
+  "m2": {"min_object_size": 20, "center_mode": "skeleton_centroid"},
+  "m3": {"structured_decode": "gated_pooling_side", "topk": 5, "alpha": 0.5, "iters": 2, "gate_margin": 0.5, "side_min_abs_x_mm": 1.0},
+  "m4": {"unknown_label": 0, "densify_step": 1.0, "densify_mode": "same_label_only", "smooth_iters": 2, "smooth_connectivity": 6, "smooth_min_votes": 3, "min_seed_score": 0.0},
+  "clinical_accuracy": null,
+  "patient_split": null,
+  "limitations": [
+    "7001 membership in original training is unknown; this is an engineering case, not independent evaluation.",
+    "MRB interpTOF is an existing interpolation export, not a raw DICOM acquisition.",
+    "Strict architecture/weight compatibility does not prove equality to the unavailable custom trainer forward or preprocessing.",
+    "Legacy GNN uses array coordinates; legacy x_mm is spacing-scaled index, not world RAS.",
+    "Legacy propagation is global voxel-space nearest neighbour, with no component guard; baseline predictions are not supervision."
+  ]
+}

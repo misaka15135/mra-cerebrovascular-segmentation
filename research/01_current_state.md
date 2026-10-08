@@ -59,6 +59,8 @@ Fudan82与train77的同名候选交集为7126、7127、7128、7142，共4例；�
 
 当前实测：Python3.10.20、torch2.3.1+cu121、nnunetv2 2.6.2；118包依赖一致，CUDA/PyG前向和两个checkpoint加载通过。六月分割checkpoint元数据current_epoch=957、trainer_name=nnUNetTrainer_Vessel；该trainer未包含在交付代码中。原M2/M3/M4处理合成分叉管树通过，保留shape/affine且mask外标签为0；这不证明患者物理特征使用正确或临床命名准确。3D Slicer5.12.4隐藏读取7001 MRB成功。
 
+2026-10-09 06时补记：WO-006通过严格plans网络推理适配，将7001 MRB的interpTOF原网格跑至语义体积，463324预测血管体素、29种正输出；9项输出和8项溯源/回读检查通过，权重/代码/校准版本可审计。原trainer加载仍失败、架构适配不证明其forward/预处理或ThreeLoss训练等价；7001训练成员关系未知，无新临床准确率。旧auto_complete未知=0是全填充行为，非100%正确。下一步仍需全语料配对、患者去重和冻结评价。
+
 必须补齐的材料：十月S0/E019实现、Dataset117 epoch596与3种子权重、Common-38规范、fold0～4患者清单与训练隔离证据、E037逐病例/逐类别结果、回填实现与参考投影容差、7056/7070错误复核材料、ThreeLoss原训练器。旧README源仓库尝试 `git ls-remote` 返回Repository not found；当前无法公开取回，不能推断仓库已删除或私有。
 
 历史“72例测试Dice≈0.956”需核对它与训练72例是否重叠；未核实前不得作为独立泛化基线。十月已披露held-out17上的错误若用于本次路线设计，该集合后续只能作历史回归集，最终收益还需新冻结测试/外层CV。

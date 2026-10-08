@@ -23,6 +23,52 @@
       "run_manifest": "artifacts/WO-001/smoke/run_manifest.json"
     },
     {
+      "id": "EXP-002",
+      "title": "7001原网格TOF至体素命名的六月权重推理适配",
+      "status": "passed_real_case_engineering_only",
+      "ticket": "WO-006",
+      "dataset": "Fudan82_usable/7001_TOF.mrb, interpTOF.nrrd existing native-grid interpolation export; training membership unknown",
+      "patient_split_hash": null,
+      "label_version": "mra-legacy41-compatible-v1; original 40-output checkpoint",
+      "config": "configs/legacy/native_7001_v1.json",
+      "seed": 123,
+      "weights_sha256": {
+        "segmentation": "643a8e53e25c002766ec76fb33b89e28804bd544e9e2bdab9e75913fb4c9955e",
+        "gnn": "3e049b66c80072b09bac0828f6154e647ac88eaa9e018a565fb2c9bf016e3166"
+      },
+      "command": ".venv/Scripts/python.exe tools/run_legacy.py native --config configs/legacy/native_7001_v1.json --output artifacts/WO-006/20261009-0558-native7001-v2",
+      "environment": "118-package software-lock snapshot; Python3.10.20, torch2.3.1+cu121, nnunetv2 2.6.2; RTX4070 Laptop8GB",
+      "output": "artifacts/WO-006/20261009-0558-native7001-v2/",
+      "metrics": {
+        "clinical_accuracy": null,
+        "original_trainer_equivalence": null,
+        "runtime_checks_passed": 9,
+        "provenance_and_readback_checks_passed": 8,
+        "mask_voxels": 463324,
+        "predicted_positive_voxels": 463324,
+        "unknown_mask_voxels": 0,
+        "positive_classes_observed": 29,
+        "graph_nodes": 24183,
+        "graph_branches": 24133,
+        "decode_changed_nodes": 636,
+        "node_world_roundtrip_max_voxel": 1.1368683772161603e-13,
+        "m1_peak_allocated_bytes": 3346532864,
+        "m1_peak_reserved_bytes": 3498049536,
+        "stage_seconds": [116.88987990003079, 24.930100500001572, 14.103125100024045, 116.39569360000314]
+      },
+      "limitations": [
+        "Original trainer loader is blocked; plans-defined PlainConvUNet strictly loads weights, but original custom forward/preprocessing equivalence is unverified.",
+        "Checkpoint/external plans differ only in training batch_size 2/1; inference uses one original-plan tile.",
+        "MRB image is already interpolated, not raw DICOM; case is not an independent clinical evaluation.",
+        "Legacy x_mm is spacing-scaled index and legacy propagation globally fills all mask voxels; unknown=0 is a risk, not 100% accuracy.",
+        "Legacy calibration T=0.8221 reused without refitting; original val patient isolation unknown. Captured before M3 as explicit provenance addendum.",
+        "Failed probes/native Unicode-path read retained; no full repeat after successful prediction."
+      ],
+      "run_manifest": "artifacts/WO-006/20261009-0558-native7001-v2/run_manifest.json",
+      "verification": "artifacts/WO-006/20261009-0558-native7001-v2/verification.json",
+      "provenance_addendum": "artifacts/WO-006/20261009-0558-native7001-v2/provenance_addendum.json"
+    },
+    {
       "id": "EXP-009",
       "title": "7001代理监督覆盖与预设半径敏感性",
       "status": "completed_proxy_engineering_only",

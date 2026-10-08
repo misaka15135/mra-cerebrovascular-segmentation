@@ -11,3 +11,7 @@
 下一轮WO-015：先深读2026拓扑多类CoW代码和AC2RUNet实验设置；核查TopBrain2.0实际数据/评测发布；提取输入是否人工、类别对应、训练预算、对照骨干、患者划分和空间处理。后续按发现新建最小消融工单，避免仅重复论文列表。
 
 调研回看周期：每7天完整查新一次；小时推进仅在当前工单需要来源核查或主线阻塞时增量检索。新发表资料只作候选，未复現不当成本项目效果。
+
+## 2026-10-09 06时 · WO-006定向接口核查
+
+为缺失自定义trainer的推理适配，读取已安装nnunetv2 2.6.2中官方模型加载、manual_initialization、单例numpy预测及SimpleITKIO相关源码段；并打开[官方v2.6.2推理源码](https://raw.githubusercontent.com/MIC-DKFZ/nnUNet/v2.6.2/nnunetv2/inference/predict_from_raw_data.py)、[官方使用说明](https://raw.githubusercontent.com/MIC-DKFZ/nnUNet/master/documentation/how_to_use_nnunet.md)。阅读层级为推理接口/配置约束的源代码段与说明，未读新论文。版本执行以本机锁定2.6.2为准。猜测旧manual_training_and_inference.md链接404，没有将该链接作证据。工程动作是严格架构适配和原reader轴顺序核验，性能效果仍未知，未开展全量查新或将master文档变化当成本机升级。

@@ -25,6 +25,8 @@ bootstrap使用官方CUDA12.1的PyTorch2.3.1轮子，然后安装 `requirements.
 - `uv pip check`：包元数据依赖一致性。
 - 完整旧M1仍需原 `nnUNetTrainer_Vessel`，提交包没有它。后续如采用plans构建严格权重加载的推理适配，必须注明只复用网络推理，不等于重现ThreeLoss训练；不把普通trainer别名冒充原trainer。
 
+后续实测（WO-006，2026-10-09 06时）：plans-defined PlainConvUNet严格加载epoch957权重，7001 MRB原网格interpTOF→M1适配→原M2/M3/M4工程闭环通过，9项输出与8项溯源/回读检查通过。M1分配峰值约3.12GiB；原trainer等价性和临床准确率均null。中文路径下SimpleITK读取失败已通过私有ASCII本地暂存、字节hash及官方读写器修复。证据artifacts/WO-006/20261009-0558-native7001-v2/，使用说明configs/legacy/README.md。没有更改本环境版本或重训练。
+
 ## 3D Slicer
 
 选择[官方稳定版5.12.4](https://download.slicer.org/)，SHA512记录在安装脚本。Windows官方[安装说明](https://slicer.readthedocs.io/en/latest/user_guide/getting_started.html)要求ASCII安装路径，因此实际安装于 `%LOCALAPPDATA%/Programs/MRA-Slicer-5.12.4`。安装脚本：`tools/install_slicer.ps1`。下载/核验/版本实测记录在WO-016。

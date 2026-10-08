@@ -69,3 +69,11 @@
 7001预设0.3/0.6/1.0mm分别11.56%/38.37%/66.88%覆盖，扩大半径同时扩大冲突；这是敏感性描述，不据该病例选择半径或宣称提升。clinical_accuracy和primary_radius均null，training_ready=false。投影保守欠覆盖和离散保护局限保留在报告。
 
 WO-004结单范围明确为标签后端及单例试点，新增WO-017承接全语料配对、覆盖、排除与复核状态登记；WO-007增加017前置，防止工程原型被误用为已冻结监督。专家未复核的数据可保留为协议明示的弱监督版本，不能改变真值层级。半径/阈值只能在患者隔离开发数据中选择；test10和既有held-out17只作回归。下一优先推进006真实工程基线，无需等待十月缺失材料或重复训练。
+
+## DEC-015 · 2026-10-09 · 六月分割推理适配
+
+原nnUNetTrainer_Vessel未提供，保留官方加载失败；依据plans明确架构和checkpoint实际权重，建立独立plans-defined PlainConvUNet推理适配。严格state_dict、同dataset、除训练batch_size外全部plans字段一致是进入真实单例的门槛。该batch差异为checkpoint=2、外部=1，单tile推理不变；其他差异不可静默绕过。80×192×160短前向有限且约3.09GiB分配峰值后，再进行真实输入推理。兼容不是缺失trainer的完整复现，原trainer等价性null。
+
+保持原patch/spacing/normalization、关闭TTA（原部署配置已关闭），CPU累积、GPU单tile，避免8GB机器大logits驻留。Windows SimpleITK中文路径失败后，采用经输入hash核对的私有本地ASCII暂存和官方reader/writer；不自行换轴或把方向矩阵丢弃，不上传数据。7001使用既有MRB interpTOF导出，原训练成员关系未知，只作工程闭环，不作独立测试。
+
+旧M2/M3/M4按原源码/部署参数运行，spacing-scaled x_mm、gated左右与全局voxel传播的已知风险作为基线局限保留；另输出完整RAS坐标便于后续修正。避免在复现阶段悄悄换成新的组件保护、截断阈值或学习新参数。适配结果可核查产物后才能结单，未生成新准确率。
