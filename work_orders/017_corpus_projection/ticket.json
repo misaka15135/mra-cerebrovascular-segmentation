@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "WO-017",
+  "title": "全语料空间配对、代理覆盖与曲线排除登记",
+  "status": "todo",
+  "priority": 0,
+  "role": "data_geometry",
+  "owner": null,
+  "dependencies": ["WO-004", "WO-005"],
+  "write_paths": [
+    "src/mra/data/corpus_projection.py",
+    "configs/labels/corpus_projection_policy.json",
+    "tests/test_corpus_projection.py",
+    "artifacts/WO-017/"
+  ],
+  "resource": "cpu_corpus_projection",
+  "evidence": "",
+  "blocker": ""
+}

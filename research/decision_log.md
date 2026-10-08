@@ -61,3 +61,11 @@
 统一世界RAS mm，从NRRD完整direction列/origin构造affine，显式转换LPS，parent矩阵在RAS中按链组合。整数crop直接放回源网格，一般标签网格仅nearest-neighbour。单例7001实测crop offset=(105,27,0)，禁止resize代替空间对齐。
 
 只支持明确inline线性父变换；外部H5/非线性与旧兼容模式拒绝，未来用Slicer适配独立验证。当前1027资产metadata可解析，但实际mask/曲线/锚点只核验7001，后续病例仍需逐例validate。原始文件不改，仅提取必要mask；新NIfTI写mm和coded sform，原缺单位的MRB按明确Slicer约定记录假设。以上是[官方坐标说明](https://slicer.readthedocs.io/en/latest/user_guide/coordinate_systems.html)与[线性transform实现](https://raw.githubusercontent.com/Slicer/Slicer/main/Libs/MRML/Core/vtkMRMLLinearTransformNode.cxx)约束下的工程选择，尚无新准确率证据。
+
+## DEC-014 · 2026-10-09 · 代理覆盖与语料门槛
+
+冻结mra-proxy-projection-v1.2工程规则：逐段密采样、6连通组件内每类毫米距离与离散连线mask检查；未知/空/OTS及问题曲线有效片段只作排除，不填背景。原曲线顶点全在mask但密采样9条越界；没有专家证据，标待复核而非标签错误。首轮直接丢弃问题曲线会让邻近类接管其区域，因此修改为排除证据并保留三轮结果。同类种子排序去重使输入顺序/重复稳定。
+
+7001预设0.3/0.6/1.0mm分别11.56%/38.37%/66.88%覆盖，扩大半径同时扩大冲突；这是敏感性描述，不据该病例选择半径或宣称提升。clinical_accuracy和primary_radius均null，training_ready=false。投影保守欠覆盖和离散保护局限保留在报告。
+
+WO-004结单范围明确为标签后端及单例试点，新增WO-017承接全语料配对、覆盖、排除与复核状态登记；WO-007增加017前置，防止工程原型被误用为已冻结监督。专家未复核的数据可保留为协议明示的弱监督版本，不能改变真值层级。半径/阈值只能在患者隔离开发数据中选择；test10和既有held-out17只作回归。下一优先推进006真实工程基线，无需等待十月缺失材料或重复训练。

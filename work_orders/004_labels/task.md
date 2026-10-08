@@ -12,13 +12,15 @@
 
 阶段A：版本化字典、全语料Name/VTK数量与标签点候选覆盖、可测试的稀疏target/coverage/conflict合同。2026-10-09已完成，有独立运行证据。
 
-阶段B：依赖WO-005完整坐标/parent transform/曲线配对后，用冻结投影规则产生临床覆盖与冲突记录；报告mm长度和体素覆盖的可测范围，区分代理参考与密集人工真值。阶段B未完成前本工单不能结done。训练器只使用mask覆盖的支持类观察，test频率不得用于学习。
+阶段B：依赖WO-005完整坐标/parent transform/曲线配对后，交付投影后端、冻结工程规则和至少一个真实病例的覆盖/冲突/排除记录；报告mm长度和体素覆盖的可测范围，区分代理参考与密集人工真值。本工单的完成范围为后端及7001单例工程试点；全语料实际空间配对、派生覆盖和曲线复核登记由新增WO-017承接，并作为WO-007冻结评价的前置，不把单例通过冒充训练数据就绪。训练器只使用版本化coverage内的支持类观察，test频率不得用于学习。未取得复核与冻结版本时training_ready保持false。
 
 ## 可写路径
 
 - `src/mra/data/labels.py`
 - `configs/labels/`
 - `tests/test_labels.py`
+- `src/mra/data/projection.py`
+- `tests/test_projection.py`
 
 ## 实施与记录
 

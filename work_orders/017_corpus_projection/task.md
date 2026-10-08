@@ -1,0 +1,32 @@
+# WO-017 · 全语料空间配对、代理覆盖与曲线排除登记
+
+状态事实源：[ticket.json](ticket.json)。角色：data_geometry；优先级P0；依赖：WO-004、WO-005。
+
+## 目标与证据
+
+将7001单例已验证的空间/投影后端推进到语料，形成按病例与源版本登记的可核查几何状态、覆盖、冲突和排除清单。依据WO-004试点中9条密采样越出mask曲线，不能把329份名称/模型数量一致当全体监督就绪。非目标：调参、训练、创造专家真值或把覆盖率当准确率。
+
+## 输入输出合同
+
+输入为WO-003资产manifest、WO-004标签schema/投影规则、WO-005几何后端和保留的原MRB。输出到artifacts/WO-017/<run-id>/，含病例/来源/候选版本/源hash、匹配规则、完整affine/单位/transform、逐曲线异常、各预设半径coverage/conflict/exclusion、可接续状态及run_manifest。患者身份未核验明确为null/待核验。new/ori、skel/vmtk等变体不能作独立患者，非默认候选需记录依据。
+
+human_review_status默认unreviewed；只有真实复核证据才可改值，自动工程过滤须另记。排除区域不能归零背景，也不能丢弃记录。没有review或经评价协议允许的冻结弱监督版本时，不称training_ready。
+
+## 步骤与验收
+
+1. 首轮选2个不同来源或格式病例，有界串行验证，建立case registry和可接续命令；单例异常仅拒绝该例，继续登记。
+2. 懒提取必要mask/曲线，复用hash验证的缓存；原始影像不修改。验证真实payload、空间/命名配对及保存的毫米单位。
+3. 使用冻结0.3/0.6/1.0mm探索半径，登记曲线排除及敏感性。test/held-out17仅工程回归，不能据其覆盖/精度选择阈值、权重或半径。
+4. 按来源/病例/版本清点全部候选的通过/拒绝/需外部复核状态；没有命名的NIfTI明确无语义代理监督，不能填背景。全部资产有状态、失败能定位、完成证据可回读。
+5. 提供给WO-007的冻结输入清单/排除清单与hash，真实复核缺口保留；病例去重与身份分组另由评价步骤核实。
+
+## 可写路径
+
+- src/mra/data/corpus_projection.py
+- configs/labels/corpus_projection_policy.json
+- tests/test_corpus_projection.py
+- artifacts/WO-017/
+
+## 协作与预算
+
+通过tools/work_orders.py原子认领，单owner独占上述路径；共享研究状态须持coordinator锁。首轮CPU单实例，目标峰值RAM小于8GB，D盘至少30GiB余量。长任务记录PID、日志、进度和预算，下一轮接续而非重复启动。单例超过预算或不能确定配对立即登记，避免批量盲跑。缺少专家复核只阻塞受影响数据的训练就绪，仍可完成有证据的工程登记。

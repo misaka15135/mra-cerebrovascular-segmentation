@@ -8,7 +8,8 @@
   "owner": null,
   "dependencies": [
     "WO-004",
-    "WO-005"
+    "WO-005",
+    "WO-017"
   ],
   "write_paths": [
     "src/mra/evaluation/",

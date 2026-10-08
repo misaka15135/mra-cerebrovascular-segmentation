@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "policy_version": "mra-proxy-projection-v1.2",
+  "reference_type": "curve-derived proxy, not dense expert ground truth",
+  "radii_mm": [0.3, 0.6, 1.0],
+  "primary_radius_mm": null,
+  "max_curve_sample_step_mm": 0.1,
+  "ray_sample_step_mm": 0.1,
+  "mask_connectivity": 6,
+  "minimum_curves": 1,
+  "unknown_unsupported_unannotated_curves": "exclusion evidence",
+  "grid_curves": "skip nonanatomical evidence",
+  "multiple_semantic_candidates": "ignore permanently",
+  "curve_outside_mask_or_spanning_components": "reject positives, use valid samples only as exclusion evidence, record review",
+  "projection": "nearest dense sample per class and component, with mask-contained line of sight",
+  "uncovered_target": -100,
+  "automatic_background_supervision": false,
+  "radius_selection": "none in this pilot; choose/freeze on patient-isolated development data in WO-007",
+  "scope": "engineering pilot; per-case geometry validation required"
+}

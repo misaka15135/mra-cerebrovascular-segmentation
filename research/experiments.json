@@ -21,6 +21,49 @@
         "Synthetic pass verifies interfaces, not anatomical correctness or end-to-end M1."
       ],
       "run_manifest": "artifacts/WO-001/smoke/run_manifest.json"
+    },
+    {
+      "id": "EXP-009",
+      "title": "7001代理监督覆盖与预设半径敏感性",
+      "status": "completed_proxy_engineering_only",
+      "ticket": "WO-004",
+      "dataset": "Fudan82_usable/7001_TOF.mrb; single engineering case, not an independent clinical test",
+      "patient_split_hash": null,
+      "label_version": "mra-legacy41-compatible-v1",
+      "policy_version": "mra-proxy-projection-v1.2",
+      "seed": null,
+      "model_weights": null,
+      "command": ".venv/Scripts/python.exe -m mra.data.projection --validated-case artifacts/WO-005/20261009-0358-case7001-final --schema configs/labels/legacy41_v1.json --policy configs/labels/projection_v1.json --output artifacts/WO-004/20261009-0458-proxy7001-v1p2",
+      "environment": "118-package snapshot in output/software-lock.txt; numpy1.26.2, scipy1.13.1; CPU projection",
+      "output": "artifacts/WO-004/20261009-0458-proxy7001-v1p2/",
+      "metrics": {
+        "clinical_accuracy": null,
+        "primary_radius_mm": null,
+        "training_ready": false,
+        "mask_voxels": 456795,
+        "retained_supported_curves": 213,
+        "rejected_supported_curves": 9,
+        "radii_mm": [0.3, 0.6, 1.0],
+        "covered_voxels": [52796, 175260, 305512],
+        "coverage_fractions": [0.1155791985463939, 0.38367320132663446, 0.668816427500301],
+        "conflict_voxels": [110, 786, 3922],
+        "excluded_by_uncertain_reference_voxels": [2181, 5903, 7481],
+        "unittest_count_passed": 37,
+        "saved_volume_and_snapshot_verification": "passed"
+      },
+      "iterations": [
+        "v1 rejected curves without exclusion; risk of neighbouring class taking over; retained artifacts/WO-004/20261009-0458-proxy7001",
+        "v1.1 added valid-part exclusion; retained artifacts/WO-004/20261009-0458-proxy7001-final",
+        "v1.2 sorted unique seeds and clarified exclusion metric; final evidence"
+      ],
+      "limitations": [
+        "Coverage is a curve-derived proxy statistic, not anatomical accuracy or dense expert truth.",
+        "Nine densified curves outside the mask require review; no claim of human annotation error.",
+        "Sampled line-of-sight is not a continuous geodesic guarantee and can under-cover curved vessels.",
+        "No primary radius selected; full corpus case geometry and patient identity still pending WO-017/WO-007."
+      ],
+      "run_manifest": "artifacts/WO-004/20261009-0458-proxy7001-v1p2/run_manifest.json",
+      "verification": "artifacts/WO-004/20261009-0458-proxy7001-v1p2/verification.json"
     }
   ]
 }
