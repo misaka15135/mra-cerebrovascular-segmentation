@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "WO-006",
+  "title": "六月端到端推理复现及限制",
+  "status": "todo",
+  "priority": 0,
+  "role": "engineering",
+  "owner": null,
+  "dependencies": [
+    "WO-001",
+    "WO-005"
+  ],
+  "write_paths": [
+    "tools/run_legacy.py",
+    "configs/legacy/"
+  ],
+  "resource": "gpu",
+  "evidence": "",
+  "blocker": ""
+}

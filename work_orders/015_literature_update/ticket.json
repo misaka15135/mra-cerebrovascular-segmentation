@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "WO-015",
+  "title": "2026方法深读与持续查新",
+  "status": "todo",
+  "priority": 3,
+  "role": "research",
+  "owner": null,
+  "dependencies": [
+    "WO-000"
+  ],
+  "write_paths": [
+    "research/literature.json",
+    "research/search_log.md",
+    "research/literature_notes/"
+  ],
+  "resource": null,
+  "evidence": "",
+  "blocker": ""
+}

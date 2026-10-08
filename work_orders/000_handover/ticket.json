@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "WO-000",
+  "title": "项目接手与研究系统",
+  "status": "done",
+  "priority": 0,
+  "role": "coordinator",
+  "owner": null,
+  "dependencies": [],
+  "write_paths": [
+    "research/01_current_state.md",
+    "research/04_roadmap.md"
+  ],
+  "resource": null,
+  "evidence": "research/01_current_state.md",
+  "blocker": ""
+}

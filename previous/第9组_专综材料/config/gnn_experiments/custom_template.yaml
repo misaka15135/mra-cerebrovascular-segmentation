@@ -1,0 +1,15 @@
+experiment_name: custom
+model_type: gcn
+feature_schema:
+  - x_norm
+  - y_norm
+  - z_norm
+  - degree_norm
+  - dist_norm
+hidden_channels: 64
+dropout: 0.2
+lr: 0.005
+weight_decay: 0.0001
+epochs: 200
+batch_size: 4
+seed: 42

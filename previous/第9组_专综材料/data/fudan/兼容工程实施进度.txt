@@ -1,0 +1,86 @@
+(mra_env) mecy51@ch-mecixxi91-server:~/Project/MRA/MRA_Merge$ bash data/fudan/scripts/batch_export_volumes.sh
+[volume] train/7038_TOF
+[volume] train/7039_TOF
+[volume] train/7040_TOF
+[volume] train/7042_TOF
+[volume] train/7043_TOF
+[volume] train/7044_TOF
+[volume] train/7045_TOF
+[volume] train/7046_TOF
+[volume] train/7047_TOF
+[volume] train/7049_TOF
+[volume] train/7050_TOF
+[volume] train/7051_TOF
+[volume] train/7052_TOF
+[volume] train/7053_TOF
+[volume] train/7054_TOF
+[volume] train/7055_TOF
+[volume] train/7056_TOF
+[volume] train/7057_TOF
+[volume] train/7058_TOF
+[volume] train/7059_TOF
+[volume] train/7060_TOF
+[volume] train/7061_TOF
+[volume] train/7062_TOF
+[volume] train/7063_TOF
+[volume] train/7064_TOF
+[volume] train/7065_TOF
+[volume] train/7066_TOF
+[volume] train/7067_TOF
+[volume] train/7068_TOF
+[volume] train/7069_TOF
+[volume] train/7070_TOF
+[volume] train/7071_TOF
+[volume] train/7072_TOF
+[volume] train/7073_TOF
+[volume] train/7074_TOF
+[volume] train/7075_TOF
+[volume] train/7076_TOF
+[volume] train/7077_TOF
+[volume] train/7078_TOF
+[volume] train/7079_TOF
+[volume] train/7080_TOF
+[volume] test/7001_TOF
+[volume] test/7002_TOF
+[volume] test/7003_TOF
+[volume] test/7004_TOF
+[volume] test/7005_TOF
+[volume] test/7006_TOF
+[volume] test/7007_TOF
+[volume] test/7008_TOF
+[volume] test/7009_TOF
+[volume] test/7010_TOF
+完成: /home/mecy51/Project/MRA/MRA_Merge/data/fudan/fudan_nnunet_staging/volumes/
+
+
+(mra_env) mecy51@ch-mecixxi91-server:~/Project/MRA/MRA_Merge$ XVFB_RUN=1 bash data/fudan/scripts/batch_export_labels_slicer.sh
+[label/slicer] train/7038_TOF
+Switch to module:  "Welcome"
+"Volume" Reader has successfully read the file "/home/mecy51/Project/MRA/MRA_Merge/data/fudan/fudan_nnunet_staging/extracted/train/7038_TOF/7038_TOF/Data/volumeInMni.nrrd" "[0.07s]"
+"Segmentation" Reader has successfully read the file "/home/mecy51/Project/MRA/MRA_Merge/data/fudan/fudan_nnunet_staging/extracted/train/7038_TOF/7038_TOF/Data/TOFSeg.seg.nrrd" "[0.25s]"
+Switch to module:  ""
+Switch to module:  ""
+[label/slicer] train/7039_TOF
+Switch to module:  "Welcome"
+"Volume" Reader has successfully read the file "/home/mecy51/Project/MRA/MRA_Merge/data/fudan/fudan_nnunet_staging/extracted/train/7039_TOF/7039_TOF/Data/volumeInMni.nrrd" "[0.06s]"
+"Segmentation" Reader has successfully read the file "/home/mecy51/Project/MRA/MRA_Merge/data/fudan/fudan_nnunet_staging/extracted/train/7039_TOF/7039_TOF/Data/TOFSeg.seg.nrrd" "[0.28s]"
+Switch to module:  ""
+Switch to module:  ""
+[label/slicer] train/7040_TOF
+Switch to module:  "Welcome"
+"Volume" Reader has successfully read the file "/home/mecy51/Project/MRA/MRA_Merge/data/fudan/fudan_nnunet_staging/extracted/train/7040_TOF/7040_TOF/Data/volumeInMni.nrrd" "[0.07s]"
+"Segmentation" Reader has successfully read the file "/home/mecy51/Project/MRA/MRA_Merge/data/fudan/fudan_nnunet_staging/extracted/train/7040_TOF/7040_TOF/Data/TOFSeg.seg.nrrd" "[0.27s]"
+Switch to module:  ""
+Switch to module:  ""
+[label/slicer] train/7042_TOF
+Switch to module:  "Welcome"
+"Volume" Reader has successfully read the file "/home/mecy51/Project/MRA/MRA_Merge/data/fudan/fudan_nnunet_staging/extracted/train/7042_TOF/7042_TOF/Data/volumeInMni.nrrd" "[0.07s]"
+"Segmentation" Reader has successfully read the file "/home/mecy51/Project/MRA/MRA_Merge/data/fudan/fudan_nnunet_staging/extracted/train/7042_TOF/7042_TOF/Data/TOFSeg.seg.nrrd" "[0.26s]"
+Switch to module:  ""
+Switch to module:  ""
+[label/slicer] train/7043_TOF
+Switch to module:  "Welcome"
+"Volume" Reader has successfully read the file "/home/mecy51/Project/MRA/MRA_Merge/data/fudan/fudan_nnunet_staging/extracted/train/7043_TOF/7043_TOF/Data/volumeInMni.nrrd" "[0.07s]"
+"Segmentation" Reader has successfully read the file "/home/mecy51/Project/MRA/MRA_Merge/data/fudan/fudan_nnunet_staging/extracted/train/7043_TOF/7043_TOF/Data/TOFSeg.seg.nrrd" "[0.24s]"
+Switch to module:  ""
+Switch to module:  ""

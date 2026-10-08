@@ -1,0 +1,52 @@
+data_paths:
+  input_mra_dir: data/fudan/fudan_nnunet_staging/volumes/train
+  output_base_dir: outputs/e2e_pipeline_fudan_train72_native_m0off_116threeloss
+
+module0_pre_enhancement:
+  enabled: false
+  output_mra_name: "{case_id}.nii.gz"
+  clip_percentile: 99.5
+  background_percentile: 10.0
+  frangi_sigma_start: 1.0
+  frangi_sigma_end: 4.0
+  frangi_sigma_step: 1.0
+  alpha: 0.5
+
+module1_segmentation:
+  inference_cmd: ""
+  inference_script: scripts/modules/nnunetv2_modelfolder_segmentation.py
+  model_checkpoint: data/fudan/nnUNet_data/nnUNet_results/Dataset116_FudanNativeTrainAll/nnUNetTrainer_Vessel__nnUNetPlans__3d_fullres
+  output_mask_name: "{case_id}_mask.nii.gz"
+  dry_run: false
+
+module2_graph_construction:
+  graph_builder_script: scripts/core/graph_builder.py
+  min_object_size: 20
+  center_mode: skeleton_centroid
+
+module3_gnn_labeling:
+  gnn_inference_script: scripts/gnn/infer_gnn.py
+  # VesNet 语义监督 + native 图/节点，GCN（train62/val10/test10）；2026-05-06
+  gnn_model_checkpoint: artifacts/gnn_vesnet_native_20260506/gnn_model_best.pt
+  unknown_label: 0
+
+module4_label_restoration:
+  propagate_script: scripts/core/propagate_labels.py
+  propagation_params:
+    unknown_label: 0
+    densify_step: 1.0
+    densify_mode: same_label_only
+    smooth_iters: 2
+    smooth_connectivity: 6
+    smooth_min_votes: 3
+
+e2e_terminal_evaluation:
+  enabled: true
+  dataset_name: Dataset116ThreeLoss_train72_native_m0off
+  run_id: e2e_train72_native_m0off_116threeloss
+  # native 二值 GT：由 data/fudan/scripts/batch_export_labels_native.sh 写入 labels_native/
+  gt_binary_dir: data/fudan/fudan_nnunet_staging/labels_native/train
+  gt_multiclass_dir: data/fudan/fudan_nnunet_staging/labels_multiclass_native/train
+  output_csv: e2e_metrics_per_case.csv
+  output_summary_json: e2e_metrics_summary.json
+  output_log: e2e_eval_log.txt

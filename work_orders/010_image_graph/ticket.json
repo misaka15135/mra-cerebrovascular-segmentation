@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "WO-010",
+  "title": "局部TOF与段级几何图融合",
+  "status": "todo",
+  "priority": 1,
+  "role": "model",
+  "owner": null,
+  "dependencies": [
+    "WO-008"
+  ],
+  "write_paths": [
+    "src/mra/models/image_graph.py",
+    "src/mra/data/patches.py",
+    "configs/image_graph/"
+  ],
+  "resource": "gpu",
+  "evidence": "",
+  "blocker": ""
+}

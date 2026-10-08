@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "WO-008",
+  "title": "段级几何GraphSAGE可比基线",
+  "status": "todo",
+  "priority": 1,
+  "role": "model",
+  "owner": null,
+  "dependencies": [
+    "WO-004",
+    "WO-005",
+    "WO-007"
+  ],
+  "write_paths": [
+    "src/mra/models/segment_sage.py",
+    "src/mra/geometry/segments.py",
+    "configs/segment_baseline/"
+  ],
+  "resource": "gpu",
+  "evidence": "",
+  "blocker": ""
+}

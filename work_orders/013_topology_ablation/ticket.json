@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "WO-013",
+  "title": "同骨干拓扑分割与接口消融",
+  "status": "todo",
+  "priority": 2,
+  "role": "model",
+  "owner": null,
+  "dependencies": [
+    "WO-007",
+    "WO-008"
+  ],
+  "write_paths": [
+    "src/mra/models/topology_losses.py",
+    "configs/topology/"
+  ],
+  "resource": "gpu",
+  "evidence": "",
+  "blocker": ""
+}

@@ -1,0 +1,101 @@
+# =========================
+# MRA_MajorProject gitignore
+# =========================
+
+# --- Core data/results (do NOT upload) ---
+TopCoW_data/
+TopCoW_unlabeled/
+TopCoW_cpu_subset/
+TopCoW_predictions/
+nnUNet_data/
+
+# --- Current local project data/results (C machine / Week2 / GNN) ---
+data/masks/
+data/gt_labels/
+data/mra_inputs/
+data/module1_pred_masks/
+data/COSTA/
+# Fudan nnU-Net 默认根（见 load_fudan_env / .env）
+data/fudan/nnUNet_data/
+
+outputs/e2e_pipeline/
+outputs/archive/
+outputs/vis/
+
+# --- Heavy artifacts ---
+artifacts/wheels/
+artifacts/logs/
+artifacts/module1/
+artifacts/reports/
+artifacts/packages/
+artifacts/figures/
+artifacts/tmp/
+
+# --- Model registry binaries (keep docs, ignore weights) ---
+models/**/*.pt
+models/**/*.pth
+models/**/*.ckpt
+
+# --- Medical model/data binaries ---
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.mha
+*.mhd
+
+# --- Python cache/env ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+gnn_env/
+
+# --- Logs / temp ---
+logs/
+tmp/
+temp/
+
+# --- OS/editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+logs/
+.agents/
+skill-lock.json
+TEAM_WORKFLOW.local.md
+
+# --- Local secrets / archives ---
+.env
+*.tar.gz
+*.zip
+
+# --- Local run outputs ---
+outputs/
+tools/
+fudan_new_3cases_20260422/
+
+# --- Fudan local raw/staging/generated data ---
+data/fudan/train/
+data/fudan/test/
+data/fudan/fudan_nnunet_staging/
+data/fudan/predictions/
+data/fudan/predictions_compare/
+data/fudan/visualizations/
+data/fudan/two.zip
+data/fudan/lists/*.txt
+data/fudan/lists/*.csv
+!data/fudan/lists/README.md
+
+# --- Local workspace archival bundles (not for git) ---
+docs/archive/2026-04_label_phase_focus/data/
+docs/archive/2026-04_label_phase_focus/binary_gt/

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "WO-012",
+  "title": "直接多类三维体素网络对照",
+  "status": "todo",
+  "priority": 1,
+  "role": "model",
+  "owner": null,
+  "dependencies": [
+    "WO-004",
+    "WO-005",
+    "WO-007"
+  ],
+  "write_paths": [
+    "src/mra/models/voxel.py",
+    "configs/voxel/"
+  ],
+  "resource": "gpu",
+  "evidence": "",
+  "blocker": ""
+}

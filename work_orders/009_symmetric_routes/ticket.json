@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "WO-009",
+  "title": "A2双侧联合路线与置信度保护",
+  "status": "todo",
+  "priority": 1,
+  "role": "decoding",
+  "owner": null,
+  "dependencies": [
+    "WO-008"
+  ],
+  "write_paths": [
+    "src/mra/decoding/routes.py",
+    "configs/routes/",
+    "tests/test_routes.py"
+  ],
+  "resource": null,
+  "evidence": "",
+  "blocker": ""
+}

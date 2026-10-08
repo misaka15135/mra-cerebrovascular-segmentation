@@ -1,0 +1,9 @@
+# VesNet markup：`newVesNet_Name.mrk.json` 中 `controlPoints[].label` 的归一化补充规则。
+# 流程：strip → ASCII 转大写 → 应用 replace_after_upper → 应用 merge_to_canonical。
+
+# 在大写之后，将「键」整串替换为「值」（用于少数与 upper 不等价的写法；可留空）。
+replace_after_upper:
+  "OTS'": OTS
+
+# 将多种归一化串合并到同一标准名（键=标准名，值=应并入该名的其它串列表）。
+merge_to_canonical: {}

@@ -1,0 +1,15 @@
+# MRA 脑血管分割与标注 — 运行依赖（Python 3.10，`mra_env`）
+# 先按 https://pytorch.org 安装 GPU 版 torch / torch-geometric，再：
+# pip install -r requirements.txt
+
+pyyaml>=6.0
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-image>=0.21
+networkx>=3.0
+nibabel>=5.0
+matplotlib>=3.7
+torch>=2.1.2,!=2.9.*
+torch-geometric>=2.4
+nnunetv2>=2.6

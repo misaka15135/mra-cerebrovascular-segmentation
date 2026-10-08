@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "WO-005",
+  "title": "患者空间、裁剪网格与中心线对齐",
+  "status": "todo",
+  "priority": 0,
+  "role": "geometry",
+  "owner": null,
+  "dependencies": [
+    "WO-003"
+  ],
+  "write_paths": [
+    "src/mra/geometry/space.py",
+    "src/mra/data/extract.py",
+    "tests/test_space.py"
+  ],
+  "resource": null,
+  "evidence": "",
+  "blocker": ""
+}

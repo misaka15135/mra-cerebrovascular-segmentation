@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "protocol": "research/03_evaluation_protocol.md",
+  "experiments": [
+    {
+      "id": "EXP-001",
+      "title": "六月M2至M4合成管树工程烟雾测试",
+      "status": "passed_engineering_only",
+      "ticket": "WO-001",
+      "dataset": "synthetic bifurcating tubular mask; no clinical accuracy claim",
+      "patient_split_hash": null,
+      "label_version": "legacy 41-table / 40-output checkpoint",
+      "seed": null,
+      "command": ".venv/Scripts/python.exe tools/smoke_legacy.py",
+      "output": "artifacts/WO-001/smoke/",
+      "metrics": {
+        "clinical_accuracy": null,
+        "shape_affine_and_no_outside_mask": "passed"
+      },
+      "limitations": [
+        "Synthetic pass verifies interfaces, not anatomical correctness or end-to-end M1."
+      ],
+      "run_manifest": "artifacts/WO-001/smoke/run_manifest.json"
+    }
+  ]
+}

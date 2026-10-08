@@ -1,0 +1,55 @@
+data_paths:
+  input_mra_dir: data/demo_cases/7001_TOF
+  output_base_dir: outputs/e2e_demo
+
+module0_pre_enhancement:
+  enabled: false
+
+module1_segmentation:
+  inference_cmd: ""
+  inference_script: scripts/modules/nnunetv2_modelfolder_segmentation.py
+  model_checkpoint: data/fudan/nnUNet_data/nnUNet_results/Dataset116_FudanNativeTrainAll/nnUNetTrainer_Vessel__nnUNetPlans__3d_fullres
+  output_mask_name: "{case_id}_mask.nii.gz"
+  dry_run: false
+
+module2_graph_construction:
+  graph_builder_script: scripts/core/graph_builder.py
+  min_object_size: 20
+  center_mode: skeleton_centroid
+
+module3_gnn_labeling:
+  gnn_inference_script: scripts/gnn/infer_gnn.py
+  # P3+P1 部署最优：SAGE sqrt 类权重 + gated branch decode
+  # P4-1 部署最优：power=0.4 seed=123，按 val gated weighted-F1 选模
+  #   test gated: acc 0.8401 / macro-F1 0.5589 / weighted-F1 0.8390
+  gnn_model_checkpoint: artifacts/gnn_centerline_native_20260514/sage_ce_cwpow04_best/gnn_model_best.pt
+  unknown_label: 0
+  structured_decode:
+    enabled: true
+    mode: gated_pooling_side
+    class_table: data/fudan/lists/fudan_class_id_table.json
+    topk: 5
+    alpha: 0.5
+    iters: 2
+    gate_margin: 0.5
+    side_min_abs_x_mm: 1.0
+
+module4_label_restoration:
+  propagate_script: scripts/core/propagate_labels.py
+  propagation_mode: auto_complete
+  also_emit_auto_safe: true
+  propagation_params:
+    unknown_label: 0
+    densify_step: 1.0
+    densify_mode: same_label_only
+    smooth_iters: 2
+    smooth_connectivity: 6
+    smooth_min_votes: 3
+    min_seed_score: 0.0
+    score_col: model_score
+  auto_safe_params:
+    min_seed_score: 0.5
+    max_nn_dist_voxel: 10
+
+e2e_terminal_evaluation:
+  enabled: false

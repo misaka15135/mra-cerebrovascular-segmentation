@@ -1,0 +1,12 @@
+{
+  "automation_id": "mra",
+  "kind": "heartbeat",
+  "name": "MRA 每小时工单推进",
+  "status": "ACTIVE",
+  "schedule": "每小时一次",
+  "destination": "current_thread",
+  "created_on_client_date": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "tool_result": "Created automation in the app; automationId=mra; status=ACTIVE",
+  "prompt_source": "automation/prompt.md"
+}

@@ -1,0 +1,10 @@
+experiment_name: gcn_default_v1
+model_type: gcn
+feature_schema: default_v1
+hidden_channels: 32
+dropout: 0.2
+lr: 0.01
+weight_decay: 0.0001
+epochs: 200
+batch_size: 4
+seed: 42

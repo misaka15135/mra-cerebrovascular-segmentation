@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "WO-007",
+  "title": "冻结患者划分与分层评价实现",
+  "status": "todo",
+  "priority": 0,
+  "role": "evaluation",
+  "owner": null,
+  "dependencies": [
+    "WO-004",
+    "WO-005"
+  ],
+  "write_paths": [
+    "src/mra/evaluation/",
+    "configs/splits/",
+    "tests/test_evaluation.py",
+    "research/03_evaluation_protocol.md"
+  ],
+  "resource": null,
+  "evidence": "",
+  "blocker": ""
+}

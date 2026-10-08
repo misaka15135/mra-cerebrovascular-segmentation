@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "WO-004",
+  "title": "统一标签字典与稀疏监督覆盖",
+  "status": "todo",
+  "priority": 0,
+  "role": "data",
+  "owner": null,
+  "dependencies": [
+    "WO-003"
+  ],
+  "write_paths": [
+    "src/mra/data/labels.py",
+    "configs/labels/",
+    "tests/test_labels.py"
+  ],
+  "resource": null,
+  "evidence": "",
+  "blocker": ""
+}

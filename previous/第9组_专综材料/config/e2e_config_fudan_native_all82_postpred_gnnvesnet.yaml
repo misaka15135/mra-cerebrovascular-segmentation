@@ -1,0 +1,55 @@
+# 复旦 native 全量 82 例：跳过 M0/M1，模块 1 输出由外部脚本预置（nnUNet Vessel 预测优先，否则 labels_native 二值）。
+# 编排：scripts/orchestrator/run_e2e_pipeline.py --skip_modules 0 1
+# 批量：data/fudan/scripts/run_e2e_fudan_native_all82_postpred_gnnvesnet.sh
+
+data_paths:
+  # 单例运行时由 shell 传入 train 或 test 子目录（含 *_0000.nii.gz）
+  input_mra_dir: data/fudan/fudan_nnunet_staging/volumes/train
+  output_base_dir: outputs/e2e_fudan_native_all82_postpred_gnnvesnet_20260506
+
+module0_pre_enhancement:
+  enabled: false
+  output_mra_name: "{case_id}.nii.gz"
+  clip_percentile: 99.5
+  background_percentile: 10.0
+  frangi_sigma_start: 1.0
+  frangi_sigma_end: 4.0
+  frangi_sigma_step: 1.0
+  alpha: 0.5
+
+module1_segmentation:
+  inference_cmd: ""
+  inference_script: ""
+  model_checkpoint: ""
+  output_mask_name: "{case_id}_mask.nii.gz"
+  dry_run: false
+
+module2_graph_construction:
+  graph_builder_script: scripts/core/graph_builder.py
+  min_object_size: 20
+  center_mode: skeleton_centroid
+
+module3_gnn_labeling:
+  gnn_inference_script: scripts/gnn/infer_gnn.py
+  gnn_model_checkpoint: artifacts/gnn_vesnet_native_20260506/gnn_model_best.pt
+  unknown_label: 0
+
+module4_label_restoration:
+  propagate_script: scripts/core/propagate_labels.py
+  propagation_params:
+    unknown_label: 0
+    densify_step: 1.0
+    densify_mode: same_label_only
+    smooth_iters: 2
+    smooth_connectivity: 6
+    smooth_min_votes: 3
+
+e2e_terminal_evaluation:
+  enabled: true
+  dataset_name: Dataset116_FudanNativeStaging82
+  run_id: e2e_all82_postpred_gnnvesnet_20260506
+  gt_binary_dir: data/fudan/fudan_nnunet_staging/labels_native
+  gt_multiclass_dir: data/fudan/fudan_nnunet_staging/labels_multiclass_native
+  output_csv: e2e_metrics_per_case.csv
+  output_summary_json: e2e_metrics_summary.json
+  output_log: e2e_eval_log.txt

@@ -1,0 +1,25 @@
+# Original clinical data, models, environments and generated runs stay local.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+Fudan82_usable/
+Data0713_116/
+*.nii
+*.nii.gz
+*.mrb
+*.nrrd
+*.pth
+*.pt
+*.vtk
+*.vtp
+*.h5
+*.pdf
+*.docx
+*.pptx
+artifacts/
+outputs/
+datasets/
+software/
+work_orders/.claims/
+.env

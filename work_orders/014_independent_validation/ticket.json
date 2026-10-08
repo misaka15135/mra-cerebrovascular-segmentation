@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "WO-014",
+  "title": "胜出方案跨折与独立域验证",
+  "status": "todo",
+  "priority": 2,
+  "role": "evaluation",
+  "owner": null,
+  "dependencies": [
+    "WO-008",
+    "WO-009",
+    "WO-012"
+  ],
+  "write_paths": [
+    "configs/validation/",
+    "research/final_validation.md"
+  ],
+  "resource": "gpu",
+  "evidence": "",
+  "blocker": ""
+}

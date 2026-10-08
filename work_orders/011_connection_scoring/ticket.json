@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "WO-011",
+  "title": "keep/add/cut连接真实性离线评分",
+  "status": "todo",
+  "priority": 1,
+  "role": "model",
+  "owner": null,
+  "dependencies": [
+    "WO-008"
+  ],
+  "write_paths": [
+    "src/mra/models/connections.py",
+    "configs/connections/",
+    "research/connection_review.md"
+  ],
+  "resource": "gpu",
+  "evidence": "",
+  "blocker": ""
+}

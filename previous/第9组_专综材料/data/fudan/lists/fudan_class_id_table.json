@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "source_markup": "newVesNet_Name.mrk.json",
+  "extracted_root": "/home/mecy51/Project/MRA/MRA_Merge/data/fudan/fudan_nnunet_staging/extracted",
+  "aliases_file": "/home/mecy51/Project/MRA/MRA_Merge/config/fudan_vessel_label_aliases.yaml",
+  "n_markup_files": 83,
+  "n_distinct_raw_labels": 4609,
+  "n_distinct_normalized_vessel_labels": 41,
+  "grid_bucket": "__GRID_REF__",
+  "bucket_totals_points": {
+    "vessel": 20750,
+    "grid_ref": 5052,
+    "empty": 1
+  },
+  "total_control_points_labeled": 25803,
+  "label_to_fudan_class_id": {
+    "ACOMM": 1,
+    "BA": 2,
+    "ICV": 3,
+    "ISS": 4,
+    "LA1": 5,
+    "LA2": 6,
+    "LAICA": 7,
+    "LFA": 8,
+    "LICA": 9,
+    "LM1": 10,
+    "LM2": 11,
+    "LMA": 12,
+    "LOA": 13,
+    "LOCA": 14,
+    "LP1": 15,
+    "LP2": 16,
+    "LPCOMM": 17,
+    "LPICA": 18,
+    "LSCA": 19,
+    "LSTA": 20,
+    "LVA": 21,
+    "OTS": 22,
+    "RA1": 23,
+    "RA2": 24,
+    "RAICA": 25,
+    "RFA": 26,
+    "RICA": 27,
+    "RM1": 28,
+    "RM2": 29,
+    "RMA": 30,
+    "ROA": 31,
+    "ROCA": 32,
+    "RP1": 33,
+    "RP2": 34,
+    "RPCOMM": 35,
+    "RPICA": 36,
+    "RSAT": 37,
+    "RSCA": 38,
+    "RSTA": 39,
+    "RVA": 40,
+    "SS": 41,
+    "__GRID_REF__": 42
+  },
+  "fudan_class_id_to_label": {
+    "1": "ACOMM",
+    "2": "BA",
+    "3": "ICV",
+    "4": "ISS",
+    "5": "LA1",
+    "6": "LA2",
+    "7": "LAICA",
+    "8": "LFA",
+    "9": "LICA",
+    "10": "LM1",
+    "11": "LM2",
+    "12": "LMA",
+    "13": "LOA",
+    "14": "LOCA",
+    "15": "LP1",
+    "16": "LP2",
+    "17": "LPCOMM",
+    "18": "LPICA",
+    "19": "LSCA",
+    "20": "LSTA",
+    "21": "LVA",
+    "22": "OTS",
+    "23": "RA1",
+    "24": "RA2",
+    "25": "RAICA",
+    "26": "RFA",
+    "27": "RICA",
+    "28": "RM1",
+    "29": "RM2",
+    "30": "RMA",
+    "31": "ROA",
+    "32": "ROCA",
+    "33": "RP1",
+    "34": "RP2",
+    "35": "RPCOMM",
+    "36": "RPICA",
+    "37": "RSAT",
+    "38": "RSCA",
+    "39": "RSTA",
+    "40": "RVA",
+    "41": "SS",
+    "42": "__GRID_REF__"
+  },
+  "classes": [
+    {
+      "fudan_class_id": 1,
+      "label_normalized": "ACOMM",
+      "bucket": "vessel",
+      "control_point_count": 68
+    },
+    {
+      "fudan_class_id": 2,
+      "label_normalized": "BA",
+      "bucket": "vessel",
+      "control_point_count": 223
+    },
+    {
+      "fudan_class_id": 3,
+      "label_normalized": "ICV",
+      "bucket": "vessel",
+      "control_point_count": 45
+    },
+    {
+      "fudan_class_id": 4,
+      "label_normalized": "ISS",
+      "bucket": "vessel",
+      "control_point_count": 6
+    },
+    {
+      "fudan_class_id": 5,
+      "label_normalized": "LA1",
+      "bucket": "vessel",
+      "control_point_count": 100
+    },
+    {
+      "fudan_class_id": 6,
+      "label_normalized": "LA2",
+      "bucket": "vessel",
+      "control_point_count": 1208
+    },
+    {
+      "fudan_class_id": 7,
+      "label_normalized": "LAICA",
+      "bucket": "vessel",
+      "control_point_count": 72
+    },
+    {
+      "fudan_class_id": 8,
+      "label_normalized": "LFA",
+      "bucket": "vessel",
+      "control_point_count": 191
+    },
+    {
+      "fudan_class_id": 9,
+      "label_normalized": "LICA",
+      "bucket": "vessel",
+      "control_point_count": 224
+    },
+    {
+      "fudan_class_id": 10,
+      "label_normalized": "LM1",
+      "bucket": "vessel",
+      "control_point_count": 152
+    },
+    {
+      "fudan_class_id": 11,
+      "label_normalized": "LM2",
+      "bucket": "vessel",
+      "control_point_count": 5011
+    },
+    {
+      "fudan_class_id": 12,
+      "label_normalized": "LMA",
+      "bucket": "vessel",
+      "control_point_count": 359
+    },
+    {
+      "fudan_class_id": 13,
+      "label_normalized": "LOA",
+      "bucket": "vessel",
+      "control_point_count": 92
+    },
+    {
+      "fudan_class_id": 14,
+      "label_normalized": "LOCA",
+      "bucket": "vessel",
+      "control_point_count": 214
+    },
+    {
+      "fudan_class_id": 15,
+      "label_normalized": "LP1",
+      "bucket": "vessel",
+      "control_point_count": 109
+    },
+    {
+      "fudan_class_id": 16,
+      "label_normalized": "LP2",
+      "bucket": "vessel",
+      "control_point_count": 947
+    },
+    {
+      "fudan_class_id": 17,
+      "label_normalized": "LPCOMM",
+      "bucket": "vessel",
+      "control_point_count": 35
+    },
+    {
+      "fudan_class_id": 18,
+      "label_normalized": "LPICA",
+      "bucket": "vessel",
+      "control_point_count": 69
+    },
+    {
+      "fudan_class_id": 19,
+      "label_normalized": "LSCA",
+      "bucket": "vessel",
+      "control_point_count": 244
+    },
+    {
+      "fudan_class_id": 20,
+      "label_normalized": "LSTA",
+      "bucket": "vessel",
+      "control_point_count": 600
+    },
+    {
+      "fudan_class_id": 21,
+      "label_normalized": "LVA",
+      "bucket": "vessel",
+      "control_point_count": 123
+    },
+    {
+      "fudan_class_id": 22,
+      "label_normalized": "OTS",
+      "bucket": "vessel",
+      "control_point_count": 989
+    },
+    {
+      "fudan_class_id": 23,
+      "label_normalized": "RA1",
+      "bucket": "vessel",
+      "control_point_count": 89
+    },
+    {
+      "fudan_class_id": 24,
+      "label_normalized": "RA2",
+      "bucket": "vessel",
+      "control_point_count": 1069
+    },
+    {
+      "fudan_class_id": 25,
+      "label_normalized": "RAICA",
+      "bucket": "vessel",
+      "control_point_count": 90
+    },
+    {
+      "fudan_class_id": 26,
+      "label_normalized": "RFA",
+      "bucket": "vessel",
+      "control_point_count": 147
+    },
+    {
+      "fudan_class_id": 27,
+      "label_normalized": "RICA",
+      "bucket": "vessel",
+      "control_point_count": 210
+    },
+    {
+      "fudan_class_id": 28,
+      "label_normalized": "RM1",
+      "bucket": "vessel",
+      "control_point_count": 168
+    },
+    {
+      "fudan_class_id": 29,
+      "label_normalized": "RM2",
+      "bucket": "vessel",
+      "control_point_count": 5100
+    },
+    {
+      "fudan_class_id": 30,
+      "label_normalized": "RMA",
+      "bucket": "vessel",
+      "control_point_count": 390
+    },
+    {
+      "fudan_class_id": 31,
+      "label_normalized": "ROA",
+      "bucket": "vessel",
+      "control_point_count": 90
+    },
+    {
+      "fudan_class_id": 32,
+      "label_normalized": "ROCA",
+      "bucket": "vessel",
+      "control_point_count": 214
+    },
+    {
+      "fudan_class_id": 33,
+      "label_normalized": "RP1",
+      "bucket": "vessel",
+      "control_point_count": 107
+    },
+    {
+      "fudan_class_id": 34,
+      "label_normalized": "RP2",
+      "bucket": "vessel",
+      "control_point_count": 960
+    },
+    {
+      "fudan_class_id": 35,
+      "label_normalized": "RPCOMM",
+      "bucket": "vessel",
+      "control_point_count": 36
+    },
+    {
+      "fudan_class_id": 36,
+      "label_normalized": "RPICA",
+      "bucket": "vessel",
+      "control_point_count": 71
+    },
+    {
+      "fudan_class_id": 37,
+      "label_normalized": "RSAT",
+      "bucket": "vessel",
+      "control_point_count": 1
+    },
+    {
+      "fudan_class_id": 38,
+      "label_normalized": "RSCA",
+      "bucket": "vessel",
+      "control_point_count": 268
+    },
+    {
+      "fudan_class_id": 39,
+      "label_normalized": "RSTA",
+      "bucket": "vessel",
+      "control_point_count": 522
+    },
+    {
+      "fudan_class_id": 40,
+      "label_normalized": "RVA",
+      "bucket": "vessel",
+      "control_point_count": 126
+    },
+    {
+      "fudan_class_id": 41,
+      "label_normalized": "SS",
+      "bucket": "vessel",
+      "control_point_count": 11
+    },
+    {
+      "fudan_class_id": 42,
+      "label_normalized": "__GRID_REF__",
+      "bucket": "grid_ref",
+      "control_point_count": 5052
+    }
+  ]
+}
