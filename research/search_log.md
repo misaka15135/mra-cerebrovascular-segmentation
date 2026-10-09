@@ -35,3 +35,7 @@
 ## 2026-10-09 11时 · WO-017完整影像指纹与泄漏候选
 
 定向读取[NRRD官方规格](https://teem.sourceforge.net/nrrd/format.html)的axis ordering、encoding/endian及[官方pynrrd读取API](https://pynrrd.readthedocs.io/en/stable/reference/reading.html)的header、attached data与F-order说明；本机pynrrd1.1.3，未升级。阅读层级为格式/API段，不是新模型论文/全文，未重复每周查新。流式解压完整payload SHA同时检查type/endian/shape与MRML parent完整affine，7项合成检查与8真实影像byte数审计；精确同影像用于防泄漏，非匹配不证明患者独立，标注版本差异不自动选真值。来源资料不证明临床标签准确率；结果与SHA见artifacts/WO-017/20261009-1142-cohort/duplicate_images/report.json。
+
+## 2026-10-09 12时 · 命名类别镜像核查
+
+完整读取官方固定提交NoMirroring小文件与本机batchgeneratorsv2 0.3.6镜像方法；原始来源链接/SHA/范围见research/20261009_mirror_augmentation_audit.md。14项合成合同检查通过：普通flip不换类，被动重排与积极RAS镜像不同，斜切数组轴不是患者左右轴。该选段阅读不证明官方所有训练设置，也不是论文全文；未升级环境或重复每周查新。默认为关闭镜像及mirror TTA，后续WO-009/010/012同预算消融须完整物理和类别逆映射。未进行临床影像增强或训练。

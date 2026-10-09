@@ -22,20 +22,20 @@
     "configs/labels/grid_proxy_v1p1.json"
   ],
   "resource": "cpu_corpus_projection",
-  "evidence": "artifacts/WO-017/20261009-1142-cohort/final_review.json",
+  "evidence": "artifacts/WO-017/20261009-1243-cohort/completion_evidence.json",
   "blocker": "",
   "progress": {
     "registry_asset_rows": 198,
     "named_pair_versions": 329,
     "backend_tests": "61_passed_total",
-    "primary_cases_attempted": 20,
-    "proxy_primary_cases_unreviewed": 20,
-    "pending_primary_candidates": 157,
+    "primary_cases_attempted": 36,
+    "proxy_primary_cases_unreviewed": 36,
+    "pending_primary_candidates": 141,
     "ambiguous_image_mask_assets": 2,
     "no_semantic_reference_assets": 19,
-    "new_local_nifti_files_this_registry": 472,
+    "new_local_nifti_files_this_registry": 888,
     "referenced_old_proxy_fields": 48,
-    "new_curve_projection_cases_this_round": 12,
+    "new_curve_projection_cases_this_round": 16,
     "cached_projection_reuse_cases_this_round": 0,
     "training_ready": false,
     "next": "resume_frozen_v2_pending_cases_in_bounded_batches_then_register_alternatives_and_role_ambiguities",
@@ -61,8 +61,8 @@
         "all_corpus_completed": false
       }
     },
-    "last_increment_evidence": "artifacts/WO-017/20261009-1142-cohort/final_review.json",
-    "new_local_nifti_files_this_round": 312,
+    "last_increment_evidence": "artifacts/WO-017/20261009-1243-cohort/completion_evidence.json",
+    "new_local_nifti_files_this_round": 416,
     "duplicate_content_audit": {
       "same_basename_pairs_audited": 4,
       "exact_same_physical_image_pairs": 2,
@@ -70,7 +70,13 @@
       "same_split_constraints": "artifacts/WO-017/20261009-1142-cohort/leakage_candidates.json",
       "patient_identity_verified": false,
       "evidence": "artifacts/WO-017/20261009-1142-cohort/duplicate_images/report.json"
+    },
+    "mirror_contract_probe": {
+      "checks": 14,
+      "all_passed": true,
+      "production_ready": false,
+      "evidence": "artifacts/WO-017/20261009-1243-cohort/mirror_contract_review.json"
     }
   },
-  "updated_utc": "2026-10-09T04:07:49.885356+00:00"
+  "updated_utc": "2026-10-09T05:14:42.630348+00:00"
 }

@@ -345,6 +345,89 @@
         "Nonmatch does not establish distinct patients; only four same-basename candidates checked.",
         "Annotation byte variants retained; no expert-truth selection or silent merge."
       ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "seed": null,
+      "model_weights": null,
+      "label_version": "mra-legacy41-compatible-v1",
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1243-cohort/",
+      "id": "EXP-016",
+      "title": "冻结corpus-v2十六主候选接续与mask/字段回读",
+      "dataset": [
+        "Fudan82_usable/7038_TOF.mrb",
+        "Fudan82_usable/7039_TOF.mrb",
+        "Fudan82_usable/7040_TOF.mrb",
+        "Fudan82_usable/7042_TOF.mrb",
+        "Fudan82_usable/7043_TOF.mrb",
+        "Fudan82_usable/7044_TOF.mrb",
+        "Fudan82_usable/7045_TOF.mrb",
+        "Fudan82_usable/7046_TOF.mrb",
+        "Data0713_116/label_data4train/7020_TOF.mrb",
+        "Data0713_116/label_data4train/7021_TOF.mrb",
+        "Data0713_116/label_data4train/7022_TOF.mrb",
+        "Data0713_116/label_data4train/7023_TOF.mrb",
+        "Data0713_116/label_data4train/7024_TOF.mrb",
+        "Data0713_116/label_data4train/7025_TOF.mrb",
+        "Data0713_116/label_data4train/7026_TOF.mrb",
+        "Data0713_116/label_data4train/7027_TOF.mrb"
+      ],
+      "policy_version": "mra-corpus-projection-v2/native-mask-grid-v1.1/projection-v1.2",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1243-cohort/run_cohort.py; queued run_followup.py review stage",
+      "run_manifest": "artifacts/WO-017/20261009-1243-cohort/cohort_manifest.json",
+      "verification": "artifacts/WO-017/20261009-1243-cohort/final_review.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "selected_statuses": {
+          "proxy_generated_unreviewed": 16
+        },
+        "registry_statuses": {
+          "proxy_generated_unreviewed": 36,
+          "pending": 141,
+          "ambiguous_or_missing_image_mask": 2,
+          "no_semantic_reference": 19
+        },
+        "new_local_nifti_files": 416,
+        "checks": 74
+      },
+      "limitations": [
+        "Primary proxies unreviewed; alternatives pending; no patient count/split, training or radius tuning.",
+        "Four prior same-content constraints retained; no duplicate payload audit repeated."
+      ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "seed": null,
+      "model_weights": null,
+      "label_version": "mra-legacy41-compatible-v1",
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1243-cohort/",
+      "id": "EXP-017",
+      "title": "命名左右镜像、被动重排与积极RAS反射合成合同",
+      "dataset": "synthetic arrays, oblique/nonuniform affine fixture, existing41-name schema",
+      "policy_version": "artifact-only physical/class/index contract; no production augmentation",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1243-cohort/mirror_contract_probe.py via 600sec/8GiB stage",
+      "run_manifest": "artifacts/WO-017/20261009-1243-cohort/mirror_process.json",
+      "verification": "artifacts/WO-017/20261009-1243-cohort/mirror_contract_review.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "mirror_augmentation_ready": false,
+        "checks": 14,
+        "explicit_bilateral_name_pairs": 17,
+        "default_mirroring": false,
+        "default_mirror_TTA": false
+      },
+      "limitations": [
+        "Not a production physical image resampler or adopted augmentation.",
+        "Oblique active reflection needs physical resampling, label/mask/coverage synchronization, domain and sentinel validation.",
+        "Forty-channel permutation alone is not evidence that RSAT or unpaired classes have valid mirrored anatomical semantics.",
+        "No clinical data transformed; later model experiments must be same split/backbone/budget."
+      ]
     }
   ]
 }
