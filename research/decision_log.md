@@ -127,3 +127,9 @@ target/coverage/conflict/excluded使用同一最近源索引，域外target保�
 旧40语义头的model0为ACOMM，采用显式legacy→model映射和包含该类的Dice合同；若WO-012新头引入背景，另立映射并再决定do_bg，不直接沿用旧字典或nnU-Net参数习惯。21合成检查确认ignore位置零梯度、padding/空病例分母不扰动；原CE全空NaN和组合Dice常数-1保留，guard不是生产trainer已完成。RSAT原名及review flag保留，不自动释放或改标签。
 
 3标量AdamW检查证明可微0不等于不更新：衰减/历史动量仍改参数。后续WO-012遇全空batch须显式跳过更新并定义AMP/scheduler/DDP计步，深监督各尺度需共享覆盖/排除合同。先masked DiceCE再WO-013拓扑项，依赖保持。来源阅读更正、SHA及实测见research/20261009_masked_loss_audit.md；没有新临床训练、阈值或准确率。
+
+## DEC-023 · 2026-10-09 · 弱监督基线先全分辨率，深监督单独验收
+
+采用WO-012首个弱监督体素baseline拟关闭深监督、保留全分辨率masked DiceCE；原因是实际nearest-exact只取代表点，22合成检查显示细支/排除可能因相位丢失，wrapper不等长可静默zip截短。不是证明深监督一般错误或临床精度下降，也未修改生产模型。未来同数据/split/backbone/seed的深监督配置需记录auxhead额外参数/资源，严格验证head/target/weights等长、各尺度支持/未知/冲突/排除和空head分母。
+
+保守cell-consensus只为artifact合同，完整同类覆盖才正监督、混合/部分覆盖或排除变ignore；非整除或fractional scale未实现，未当最佳方法。几何块中心与nearest代表点分开；model0=ACOMM合同不变。研究/SHA/实测见research/20261009_deep_supervision_audit.md，AMP/DDP与患者验证仍待验收；无临床训练或新准确率。

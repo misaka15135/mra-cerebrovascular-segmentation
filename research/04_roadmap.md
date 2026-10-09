@@ -58,3 +58,5 @@
 2026-10-09第六增量：WO-017第六增量：冻结v2接续16主候选，selected={'proxy_generated_unreviewed': 16}，新增416个NIfTI；累计36主候选unreviewed、141 pending；74项最终核验通过，保留2角色歧义/19无语义参考及原4组同内容泄漏约束。14项命名左右镜像合成检查通过，默认关闭镜像增强/TTA，研究依据见research/20261009_mirror_augmentation_audit.md；没有生产增强、训练或新准确率。证据artifacts/WO-017/20261009-1243-cohort/completion_evidence.json。
 
 2026-10-09第七增量：WO-017第七增量：冻结v2接续20主候选，selected={'proxy_generated_unreviewed': 20}，新增520个NIfTI；累计56主候选unreviewed、121 pending；90项最终核验通过，保留2角色歧义/19无语义参考与4组原同内容泄漏约束。21项masked标签/梯度/空输入检查、3项空optimizer检查通过，旧model0=ACOMM及全空batch跳过更新要求已记录DEC-022，尚未接入生产。研究依据research/20261009_masked_loss_audit.md，证据artifacts/WO-017/20261009-1344-cohort/completion_evidence.json；未训练或产生新准确率。
+
+2026-10-09第八增量：WO-017第八增量：冻结v2接续20主候选，selected={'proxy_generated_unreviewed': 20}，新增520个NIfTI；累计76主候选unreviewed、101 pending；90项最终核验通过，保留2角色歧义/19无语义参考与4组原同内容泄漏约束。22项深监督/代表点/排除/多head合同合成检查通过，首个弱监督体素baseline拟只用全分辨率loss，深监督另作有预算记录的消融；DEC-023、research/20261009_deep_supervision_audit.md。证据artifacts/WO-017/20261009-1444-cohort/completion_evidence.json；未接入生产增强/损失或训练，无新准确率。

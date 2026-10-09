@@ -43,3 +43,7 @@
 ## 2026-10-09 13时 · 稀疏loss与空batch核查
 
 读取PyTorch2.3官方CE整数/ignore公式及本机nnunet2.6.2 loss选段，21项合成映射/零梯度/空输入/Dice分母核验通过。AdamW文档网页访问Internal Error，改读官方v2.3.1源码算法和single-tensor选段及本机源码，3标量optimizer检查通过；阅读层级/SHA/出处更正在research/20261009_masked_loss_audit.md及source_review。空batch不能只返回0后继续optimizer.step；旧model0为ACOMM，不按背景忽略。未训练、升级依赖或重复每周查新，生产AMP/DDP/deep-supervision待验收。
+
+## 2026-10-09 14时 · 深监督稀疏标签合同
+
+本机batchgenerators0.3.6 transform/nnunet2.6.2 wrapper小文件全读，trainer权重/scale选段；PyTorch2.3 interpolate网页Internal Error，改读官方v2.3.1 functional interpolate说明及本机说明。22项合成检查包含nearest-exact细支相位、排除标记遗漏、分类线性插值、保守整数块合同和zip不等长；来源/SHA/范围见20261009_deep_supervision_audit.md。第一弱监督体素baseline规划全分辨率loss，深监督同骨干并记录aux成本后独立消融。未阅读全文或训练、未升级/重复周查新，不由合成结果断言临床提升。

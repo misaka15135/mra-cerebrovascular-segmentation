@@ -547,6 +547,160 @@
         "AMP scaler/scheduler/DDP skip scheduling remains unimplemented; must define before production.",
         "A differentiable zero loss alone does not authorize calling optimizer.step for an all-ignored batch."
       ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "seed": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1444-cohort/",
+      "label_version": "mra-legacy41-compatible-v1",
+      "id": "EXP-021",
+      "title": "冻结corpus-v2二十候选接续，保留同内容绑组",
+      "dataset": [
+        "Fudan82_usable/7058_TOF.mrb",
+        "Fudan82_usable/7059_TOF.mrb",
+        "Fudan82_usable/7060_TOF.mrb",
+        "Fudan82_usable/7061_TOF.mrb",
+        "Fudan82_usable/7062_TOF.mrb",
+        "Fudan82_usable/7063_TOF.mrb",
+        "Fudan82_usable/7064_TOF.mrb",
+        "Fudan82_usable/7065_TOF.mrb",
+        "Fudan82_usable/7066_TOF.mrb",
+        "Fudan82_usable/7067_TOF.mrb",
+        "Data0713_116/label_data4train/7123_TOF.mrb",
+        "Data0713_116/label_data4train/7124_TOF.mrb",
+        "Data0713_116/label_data4train/7125_TOF.mrb",
+        "Data0713_116/label_data4train/7126_TOF.mrb",
+        "Data0713_116/label_data4train/7127_TOF.mrb",
+        "Data0713_116/label_data4train/7128_TOF.mrb",
+        "Data0713_116/label_data4train/7129_TOF.mrb",
+        "Data0713_116/label_data4train/7130_TOF.mrb",
+        "Data0713_116/label_data4train/7131_TOF.mrb",
+        "Data0713_116/label_data4train/7132_TOF.mrb"
+      ],
+      "policy_version": "mra-corpus-projection-v2/native-mask-grid-v1.1/projection-v1.2",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1444-cohort/run_cohort.py; queued run_followup.py review",
+      "run_manifest": "artifacts/WO-017/20261009-1444-cohort/cohort_manifest.json",
+      "verification": "artifacts/WO-017/20261009-1444-cohort/final_review.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "selected_statuses": {
+          "proxy_generated_unreviewed": 20
+        },
+        "registry_statuses": {
+          "proxy_generated_unreviewed": 76,
+          "pending": 101,
+          "ambiguous_or_missing_image_mask": 2,
+          "no_semantic_reference": 19
+        },
+        "new_files": 520,
+        "checks": 90
+      },
+      "limitations": [
+        "Primary/alternative engineering inventory remains incomplete and unreviewed.",
+        "Known same-image sources processed as assets, never counted independent patients."
+      ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "seed": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1444-cohort/",
+      "label_version": "mra-legacy41-compatible-v1",
+      "id": "EXP-022",
+      "title": "稀疏深监督细支相位、排除、粗块及多head合同",
+      "dataset": "synthetic CPU labels/masks/logits, oblique/nonuniform affine, installed DS transform/wrapper",
+      "policy_version": "artifact-only integer-cell consensus diagnostic; first weak baseline DS planned false",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1444-cohort/deep_supervision_probe.py via 600sec/8GiB stage",
+      "run_manifest": "artifacts/WO-017/20261009-1444-cohort/deep_supervision_process.json",
+      "verification": "artifacts/WO-017/20261009-1444-cohort/deep_supervision_review.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "checks": 22,
+        "thin_phase_counts": {
+          "input_each": 1,
+          "phase_zero_coarse": 0,
+          "phase_one_coarse": 1
+        },
+        "coarse_geometry": {
+          "factors": [
+            2,
+            3,
+            2
+          ],
+          "full_affine": [
+            [
+              0.2598076211353316,
+              -0.29999999999999993,
+              0.0,
+              12.0
+            ],
+            [
+              0.14999999999999997,
+              0.5196152422706632,
+              0.0,
+              -7.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.2,
+              4.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "cell_centre_affine": [
+            [
+              0.5196152422706632,
+              -0.8999999999999998,
+              0.0,
+              11.829903810567666
+            ],
+            [
+              0.29999999999999993,
+              1.5588457268119897,
+              0.0,
+              -6.405384757729337
+            ],
+            [
+              0.0,
+              0.0,
+              2.4,
+              4.6
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "interpretation": "geometric block centre; not the selected nearest representative source point or clinical NIfTI"
+        },
+        "wrapper_truncation": {
+          "missing_target_loss": 3.0,
+          "complete_loss": 5.25
+        },
+        "fixed_weight_empty_head_loss": 2.7666595905854523
+      },
+      "limitations": [
+        "Consensus requires whole-cell uniform known support and is deliberately conservative; may discard all coarse thin-vessel supervision.",
+        "Nearest-exact is a point representative, not a guarantee that coarse support/exclusion is preserved.",
+        "Nondivisible/fractional scales not implemented; no silent crop/round adoption.",
+        "Block affine is geometric cell-centre metadata, not equivalence to nearest representative or patient-coordinate inference.",
+        "No GPU/AMP/DDP/optimizer or patient validation; fixed inactive-head weight policy is illustrative, not adopted."
+      ]
     }
   ]
 }

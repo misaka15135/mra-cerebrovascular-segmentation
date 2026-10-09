@@ -22,18 +22,18 @@
     "configs/labels/grid_proxy_v1p1.json"
   ],
   "resource": "cpu_corpus_projection",
-  "evidence": "artifacts/WO-017/20261009-1344-cohort/completion_evidence.json",
+  "evidence": "artifacts/WO-017/20261009-1444-cohort/completion_evidence.json",
   "blocker": "",
   "progress": {
     "registry_asset_rows": 198,
     "named_pair_versions": 329,
     "backend_tests": "61_passed_total",
-    "primary_cases_attempted": 56,
-    "proxy_primary_cases_unreviewed": 56,
-    "pending_primary_candidates": 121,
+    "primary_cases_attempted": 76,
+    "proxy_primary_cases_unreviewed": 76,
+    "pending_primary_candidates": 101,
     "ambiguous_image_mask_assets": 2,
     "no_semantic_reference_assets": 19,
-    "new_local_nifti_files_this_registry": 1408,
+    "new_local_nifti_files_this_registry": 1928,
     "referenced_old_proxy_fields": 48,
     "new_curve_projection_cases_this_round": 20,
     "cached_projection_reuse_cases_this_round": 0,
@@ -61,7 +61,7 @@
         "all_corpus_completed": false
       }
     },
-    "last_increment_evidence": "artifacts/WO-017/20261009-1344-cohort/completion_evidence.json",
+    "last_increment_evidence": "artifacts/WO-017/20261009-1444-cohort/completion_evidence.json",
     "new_local_nifti_files_this_round": 520,
     "duplicate_content_audit": {
       "same_basename_pairs_audited": 4,
@@ -88,7 +88,14 @@
       "all_passed": true,
       "production_ready": false,
       "evidence": "artifacts/WO-017/20261009-1344-cohort/empty_optimizer_source_review.json"
+    },
+    "deep_supervision_contract_probe": {
+      "checks": 22,
+      "all_passed": true,
+      "production_ready": false,
+      "first_weak_voxel_baseline_DS_planned": false,
+      "evidence": "artifacts/WO-017/20261009-1444-cohort/deep_supervision_review.json"
     }
   },
-  "updated_utc": "2026-10-09T06:21:21.943127+00:00"
+  "updated_utc": "2026-10-09T07:23:54.446879+00:00"
 }
