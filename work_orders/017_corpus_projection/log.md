@@ -317,3 +317,36 @@ WO-017第十二增量：冻结v2接续4份主候选，104个新增NIfTI及8个ma
 - Data0713_116/label_data4train/7166_TOF.mrb：proxy_generated_unreviewed，mask 498760→498760，strict=passed；源/字段/curve统计见final_review，原严格拒绝不改写通过。
 - Data0713_116/label_data4train/7167_TOF.mrb：proxy_generated_unreviewed，mask 424748→424748，strict=passed；源/字段/curve统计见final_review，原严格拒绝不改写通过。
 - 20旧row全部相等，24新来源SHA复验；27份内容sourceSHA与corpus非空sourceSHA交叉一致。3种真实type全数组回读沿用1836证据，未重跑或伪称本轮44份双解码。此轮只读官方hashlib update/digest/hexdigest节选（文档3.10.22，实际3.10.20），不是新增模型论文。旧失败/待处理由prior索引SHA串联保留。下轮继续37主候选、135内容指纹及后续alternative/歧义登记。
+
+## 2026-10-09 20:36轮 · heartbeat-20261009-2036
+
+持heartbeat/coordinator/WO-017锁；分支work/wo-017-cohort-2036。Git仅用户未跟踪项目解读文档、无活动Python，Slicer67484/60908保留。冻结14项输入/源合同及118实际包通过。选择余12Fudan+8train主候选，十批≤2例、总墙钟2400秒/内阶段600秒/RSS8GiB，D盘余254325428224字节；数据顺序选择而非指标调参。
+控制器进程：{'cohort_manifest.json': 66148, 'followup_manifest.json': 64732, 'content_process_manifest.json': 47788}；命令/日志在artifacts/WO-017/20261009-2036-cohort/。内容42（Fudan20/train20/test1/onlytof1）排在主复核后，旧44只重验源SHA不解码；worker与1936逐字节同，11项旧guard引用而非重跑。内容600秒/8GiB，之后两歧义scene四mask比较600秒/8GiB。9项裁剪/多层/非二值/外部前景检查通过。
+文档web节选可读，urllib ReadTheDocs下载403；source_review保存失败及官方GitHub原始文档快照URL/SHA/阅读层级。收尾shell元数据读取缺UTF8导致GBK失败，共享log尚未写；辅助role等待控制器同类读取提前修正：仅停止自己的等待worker（无角色审计child），保留旧manifest和role_controller_recovery，另起v2输出而不覆盖。冻结投影/内容worker未改且未重启。
+两份scene Segmentation与ScalarVolume节点区分及整数裁剪头字段已确认；像素一致性待串行比较，尚不解除歧义、不选择专家真值。
+
+WO-017第十三增量：冻结v2接续20主候选，520个NIfTI/40个mask完整回读及90项检查通过；累计160主候选unreviewed、17 pending（test8/onlytof9），Fudan和旧train主候选工程转换完成。内容索引86/179（44旧重验、42新解码），93 MRB pending、19 NIfTI后端未实现；17项增量核验通过，4个同内容约束组。两歧义scene四mask已完整比较，2对二值整数裁剪alias；8实际检查与9项保护测试通过，冻结选择器未改。329版本/198资产输入绑定清单完成，alternative保持未核验。无新训练或准确率。证据artifacts/WO-017/20261009-2036-cohort/completion_evidence.json。
+投影驱动PID66148、1937.188秒/10批；主复核PID71564。内容控制47788→worker64400、parent67900；内容/复核阶段[('content', 67900, 298.61, 75534336), ('verify', 40232, 35.109, 25812992)]；角色阶段{'pid': 53380, 'command': ['D:\\TongJi_Bache\\RIKA\\neural_science\\MRA脑血管自动分割与解剖标注\\.venv\\Scripts\\python.exe', 'D:\\TongJi_Bache\\RIKA\\neural_science\\MRA脑血管自动分割与解剖标注\\artifacts\\WO-017\\20261009-2036-cohort\\audit_mask_roles.py'], 'started_utc': '2026-10-09T13:17:43.565872+00:00', 'status': 'passed', 'budget_seconds': 600, 'rss_limit_bytes': 8589934592, 'returncode': 0, 'stopped_reason': None, 'seconds': 10.14100000000326, 'peak_rss_bytes': 1094803456}；版本清单阶段{'pid': 68312, 'command': ['D:\\TongJi_Bache\\RIKA\\neural_science\\MRA脑血管自动分割与解剖标注\\.venv\\Scripts\\python.exe', 'D:\\TongJi_Bache\\RIKA\\neural_science\\MRA脑血管自动分割与解剖标注\\artifacts\\WO-017\\20261009-2036-cohort\\version_inventory.py'], 'started_utc': '2026-10-09T13:17:54.163005+00:00', 'status': 'passed', 'budget_seconds': 600, 'rss_limit_bytes': 8589934592, 'returncode': 0, 'stopped_reason': None, 'seconds': 148.26499999995576, 'peak_rss_bytes': 38440960}。均为前序成功后串行CPU运行，无GPU训练；命令/预算/软件/种子(null)/权重(null)/split(null)在证据。
+- Fudan82_usable/7111_TOF.mrb：proxy_generated_unreviewed；mask 452496→452496；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Fudan82_usable/7112_TOF.mrb：proxy_generated_unreviewed；mask 463172→463172；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Fudan82_usable/7113_TOF.mrb：proxy_generated_unreviewed；mask 462185→462185；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Fudan82_usable/7114_TOF.mrb：proxy_generated_unreviewed；mask 379518→379518；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Fudan82_usable/7117_TOF.mrb：proxy_generated_unreviewed；mask 312728→312728；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Fudan82_usable/7118_TOF.mrb：proxy_generated_unreviewed；mask 400575→400575；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Fudan82_usable/7119_TOF.mrb：proxy_generated_unreviewed；mask 593841→593841；strict=requires_review；源及26字段SHA、曲线/半径统计见final_review。
+- Fudan82_usable/7120_TOF.mrb：proxy_generated_unreviewed；mask 549886→549886；strict=requires_review；源及26字段SHA、曲线/半径统计见final_review。
+- Fudan82_usable/7126_TOF.mrb：proxy_generated_unreviewed；mask 372911→372911；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Fudan82_usable/7127_TOF.mrb：proxy_generated_unreviewed；mask 448731→448731；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Fudan82_usable/7128_TOF.mrb：proxy_generated_unreviewed；mask 444404→444404；strict=requires_review；源及26字段SHA、曲线/半径统计见final_review。
+- Fudan82_usable/7142_TOF.mrb：proxy_generated_unreviewed；mask 522985→522985；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Data0713_116/label_data4train/7168_TOF.mrb：proxy_generated_unreviewed；mask 495551→495551；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Data0713_116/label_data4train/7169_TOF.mrb：proxy_generated_unreviewed；mask 524686→524686；strict=requires_review；源及26字段SHA、曲线/半径统计见final_review。
+- Data0713_116/label_data4train/7170_TOF.mrb：proxy_generated_unreviewed；mask 365778→365778；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Data0713_116/label_data4train/7171_TOF.mrb：proxy_generated_unreviewed；mask 367048→367048；strict=requires_review；源及26字段SHA、曲线/半径统计见final_review。
+- Data0713_116/label_data4train/7172_TOF.mrb：proxy_generated_unreviewed；mask 398760→398760；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Data0713_116/label_data4train/7173_TOF.mrb：proxy_generated_unreviewed；mask 488619→488619；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Data0713_116/label_data4train/7176_TOF.mrb：proxy_generated_unreviewed；mask 404112→404112；strict=passed；源及26字段SHA、曲线/半径统计见final_review。
+- Data0713_116/label_data4train/7177_TOF.mrb：proxy_generated_unreviewed；mask 406957→406957；strict=requires_review；源及26字段SHA、曲线/半径统计见final_review。
+- Data0713_116/label_data4tst/1000002772_TOF_TOF.mrb：整数crop=[52, 50, 2]，保存offset=[52, 50, 2]；比较={'segmentation_positive_voxels': 261952, 'scalar_positive_voxels': 261952, 'mismatch_inside_crop': 0, 'scalar_positive_outside_crop': 0, 'scalar_values_binary_0_1': True, 'binary_masks_exact_physical_alias': True, 'positive_support_exact_alias': True, 'scalar_distinct_values': [0, 1], 'meaning': 'Stored-mask equivalence diagnostic only; not anatomical or segmentation accuracy'}。头字段不是原始TOF索引偏移，1e-6整数crop容差，未二次加origin；generic1/Tissue不认证专家解剖真值。
+- Data0713_116/label_data4tst/640034504_TOF_TOF.mrb：整数crop=[53, 15, 0]，保存offset=[53, 15, 0]；比较={'segmentation_positive_voxels': 414626, 'scalar_positive_voxels': 414626, 'mismatch_inside_crop': 0, 'scalar_positive_outside_crop': 0, 'scalar_values_binary_0_1': True, 'binary_masks_exact_physical_alias': True, 'positive_support_exact_alias': True, 'scalar_distinct_values': [0, 1], 'meaning': 'Stored-mask equivalence diagnostic only; not anatomical or segmentation accuracy'}。头字段不是原始TOF索引偏移，1e-6整数crop容差，未二次加origin；generic1/Tissue不认证专家解剖真值。
+全部179 MRB当前包SHA及模型/markup成员CRC+size与manifest绑定。329版本仅主候选当前投影结果作工程引用，未选variant保留未核验状态；不称329例患者或all geometry passed。ReadTheDocs直接下载403与shell GBK失败/recovery保留，官方仓库文档快照与web节选明确阅读范围。下轮继续pending，WO-017 ready。

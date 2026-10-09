@@ -72,3 +72,6 @@ WO-007的同内容筛查不能以CRC/包hash不同为独立患者证据；完整
 
 2026-10-09第十二增量：WO-017第十二增量：冻结v2接续4份主候选，104个新增NIfTI及8个mask完整回读通过，累计140主候选unreviewed、37 pending；26项最终检查通过。内容索引从20接续到44/179份（20旧结果重验源SHA且未重解码、24新解码），135 MRB pending、19 NIfTI后端未实现；11项迁移保护和16项增量核验通过，4个同内容组保留同split约束。实际118包/冻结源未变；未训练、未选半径或拆分、无新准确率。证据artifacts/WO-017/20261009-1936-cohort/completion_evidence.json。
 内容索引正常完成后以新目录/prior SHA接续；异常或预算停止保留部分索引和attempt，须人工式证据核验后显式迁移，不自动重试failed/running。研究交接见research/20261009_content_resume_audit.md。
+
+2026-10-09第十三增量：WO-017第十三增量：冻结v2接续20主候选，520个NIfTI/40个mask完整回读及90项检查通过；累计160主候选unreviewed、17 pending（test8/onlytof9），Fudan和旧train主候选工程转换完成。内容索引86/179（44旧重验、42新解码），93 MRB pending、19 NIfTI后端未实现；17项增量核验通过，4个同内容约束组。两歧义scene四mask已完整比较，2对二值整数裁剪alias；8实际检查与9项保护测试通过，冻结选择器未改。329版本/198资产输入绑定清单完成，alternative保持未核验。无新训练或准确率。证据artifacts/WO-017/20261009-2036-cohort/completion_evidence.json。
+继续17份非歧义主候选及93份内容指纹；variant输入绑定不等于全部geometry通过。两掩码角色依据见research/20261009_mask_role_audit.md，下一版本仅可在证据绑定合同中显式选择/排除，不能改冻结v2历史状态。

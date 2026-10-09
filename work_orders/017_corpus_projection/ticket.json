@@ -22,20 +22,20 @@
     "configs/labels/grid_proxy_v1p1.json"
   ],
   "resource": "cpu_corpus_projection",
-  "evidence": "artifacts/WO-017/20261009-1936-cohort/completion_evidence.json",
+  "evidence": "artifacts/WO-017/20261009-2036-cohort/completion_evidence.json",
   "blocker": "",
   "progress": {
     "registry_asset_rows": 198,
     "named_pair_versions": 329,
     "backend_tests": "61_passed_total",
-    "primary_cases_attempted": 140,
-    "proxy_primary_cases_unreviewed": 140,
-    "pending_primary_candidates": 37,
+    "primary_cases_attempted": 160,
+    "proxy_primary_cases_unreviewed": 160,
+    "pending_primary_candidates": 17,
     "ambiguous_image_mask_assets": 2,
     "no_semantic_reference_assets": 19,
-    "new_local_nifti_files_this_registry": 3592,
+    "new_local_nifti_files_this_registry": 4112,
     "referenced_old_proxy_fields": 48,
-    "new_curve_projection_cases_this_round": 4,
+    "new_curve_projection_cases_this_round": 20,
     "cached_projection_reuse_cases_this_round": 0,
     "training_ready": false,
     "next": "resume_frozen_v2_pending_cases_in_bounded_batches_then_register_alternatives_and_role_ambiguities",
@@ -61,8 +61,8 @@
         "all_corpus_completed": false
       }
     },
-    "last_increment_evidence": "artifacts/WO-017/20261009-1936-cohort/completion_evidence.json",
-    "new_local_nifti_files_this_round": 104,
+    "last_increment_evidence": "artifacts/WO-017/20261009-2036-cohort/completion_evidence.json",
+    "new_local_nifti_files_this_round": 520,
     "duplicate_content_audit": {
       "same_basename_pairs_audited": 4,
       "exact_same_physical_image_pairs": 2,
@@ -119,22 +119,45 @@
     "exact_content_census": {
       "asset_index_rows": 198,
       "mrb_images": 179,
-      "verified_complete_fingerprints": 44,
-      "reused_seed_fingerprints": 20,
-      "new_complete_fingerprints": 24,
-      "pending_mrb_fingerprints": 135,
+      "verified_complete_fingerprints": 86,
+      "reused_seed_fingerprints": 44,
+      "new_complete_fingerprints": 42,
+      "pending_mrb_fingerprints": 93,
       "unsupported_nifti_identity_backend": 19,
       "equal_content_groups": 4,
-      "audit_checks": 11,
-      "verification_checks": 16,
+      "audit_checks": "prior11_unchanged_implementation_guards_not_repeated",
+      "verification_checks": 17,
       "three_actual_types_full_array_sha_verified": "prior1836_only_not_repeated",
       "all_checks_passed": true,
       "independent_patient_count": null,
-      "evidence": "artifacts/WO-017/20261009-1936-cohort/content_fingerprints.json",
-      "verification": "artifacts/WO-017/20261009-1936-cohort/content_verification_review.json",
+      "evidence": "artifacts/WO-017/20261009-2036-cohort/content_fingerprints.json",
+      "verification": "artifacts/WO-017/20261009-2036-cohort/content_verification_review.json",
       "production_split_ready": false,
       "current_increment_full_array_reread": false
+    },
+    "mask_role_audit": {
+      "cases": 2,
+      "actual_checks": 8,
+      "synthetic_checks": 9,
+      "exact_binary_crop_aliases": 2,
+      "all_checks_passed": true,
+      "selector_override_created": false,
+      "evidence": "artifacts/WO-017/20261009-2036-cohort/mask_role_review.json"
+    },
+    "version_inventory": {
+      "assets": 198,
+      "versions": 329,
+      "mrb_container_hashes": 179,
+      "checks": 7,
+      "states": {
+        "proxy_generated_unreviewed": 160,
+        "unselected_alternative_unverified": 148,
+        "role_ambiguous_review_required": 4,
+        "pending": 17
+      },
+      "alternative_geometry_verified": false,
+      "evidence": "artifacts/WO-017/20261009-2036-cohort/version_scope_inventory.json"
     }
   },
-  "updated_utc": "2026-10-09T11:50:08.947396+00:00"
+  "updated_utc": "2026-10-09T13:21:13.330238+00:00"
 }
