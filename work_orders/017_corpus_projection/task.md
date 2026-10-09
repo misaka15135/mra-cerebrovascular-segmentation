@@ -61,7 +61,7 @@ CLI为`.venv/Scripts/python.exe -m mra.data.grid_proxy --owner <持WO-017锁的o
 
 ## 当前可接续入口 · corpus-v2（2026-10-09 09时）
 
-冻结输出`artifacts/WO-017/20261009-0940-native-registry/`，当前4主候选unreviewed、173 pending、2角色歧义、19无语义参考。不要重建这个registry或重跑既有病例；先按开工规则持WO-017/heartbeat锁、读registry和PID。实现/输入及冻结引用hash必须一致，可直接接续：
+冻结输出`artifacts/WO-017/20261009-0940-native-registry/`，截至2026-10-09 10时当前8主候选unreviewed、169 pending、2角色歧义、19无语义参考；逐轮证据见log.md和ticket.json。不要重建这个registry或重跑既有病例；先按开工规则持WO-017/heartbeat锁、读registry和PID。实现/输入及冻结引用hash必须一致，可直接接续：
 
 ```powershell
 $env:PYTHONPATH='src'

@@ -27,3 +27,7 @@
 ## 2026-10-09 09时 · WO-017缓存与NIfTI回读
 
 定向读取[NiBabel官方NIfTI说明](https://nipy.org/nibabel/nifti_images.html)affines/sform章节：完整affine映射至RAS+、sform需非零code；未将网站开发版当本机包升级。本轮继续用既有毫米单位/coded sform保存函数，并对新增native/image binary mask完整payload回读。缓存复用绑定历史执行快照、源/geometry/schema/投影规则和所有字段SHA，不把新输出快照冒称旧投影的执行版本。阅读层级为官方格式/API说明段，未阅读新论文，未重复全量查新；不推断专家真值。
+
+## 2026-10-09 10时 · WO-017期间TopCoW实现定向核查
+
+实际读取[官方代码固定提交](https://github.com/NIC-VICOROB/CoW-multiclass-segmentation-TopCoW24/tree/e47cc66e9211d3dab8400ffac599c3523d0f08d9)选定11文件与静态AST，commit/tree另用官方API核对；网页目录抓取受限，raw/API读取成功。未阅读全文/复现/读完整容器，没有模型下载或临床上传。证据source_manifest.json在artifacts/WO-017/20261009-1041-cohort/research，研究卡见20261009_topcow_code_audit.md。提交dataset/plans声明13CoW类+背景、单MRA、numTraining125、patch64×192×160/batch2；不等于验证125独立患者或本机显存预算。compound forward没接ignore/loss_mask、骨架从seg>0生成、后处理体素距离填充/桥接/删支及入口静态接口不一致，构成稀疏代理迁移的验证需求。WO-012 masked DiceCE先行，WO-013同预算拓扑/局部修复消融；依赖未解除，不报告新精度。nnUNet子目录Apache许可不自动外推自定义src或数据；实际许可缺口保留。没有重复每周全量查新。

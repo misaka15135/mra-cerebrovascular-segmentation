@@ -22,21 +22,21 @@
     "configs/labels/grid_proxy_v1p1.json"
   ],
   "resource": "cpu_corpus_projection",
-  "evidence": "artifacts/WO-017/20261009-0940-native-registry/final_review.json",
+  "evidence": "artifacts/WO-017/20261009-1041-cohort/final_review.json",
   "blocker": "",
   "progress": {
     "registry_asset_rows": 198,
     "named_pair_versions": 329,
     "backend_tests": "61_passed_total",
-    "primary_cases_attempted": 4,
-    "proxy_primary_cases_unreviewed": 4,
-    "pending_primary_candidates": 173,
+    "primary_cases_attempted": 8,
+    "proxy_primary_cases_unreviewed": 8,
+    "pending_primary_candidates": 169,
     "ambiguous_image_mask_assets": 2,
     "no_semantic_reference_assets": 19,
-    "new_local_nifti_files_this_registry": 56,
+    "new_local_nifti_files_this_registry": 160,
     "referenced_old_proxy_fields": 48,
-    "new_curve_projection_cases_this_round": 2,
-    "cached_projection_reuse_cases_this_round": 2,
+    "new_curve_projection_cases_this_round": 4,
+    "cached_projection_reuse_cases_this_round": 0,
     "training_ready": false,
     "next": "resume_frozen_v2_pending_cases_in_bounded_batches_then_register_alternatives_and_role_ambiguities",
     "prior_increment_progress": {
@@ -60,7 +60,9 @@
         "old_registry_modified": false,
         "all_corpus_completed": false
       }
-    }
+    },
+    "last_increment_evidence": "artifacts/WO-017/20261009-1041-cohort/final_review.json",
+    "new_local_nifti_files_this_round": 104
   },
-  "updated_utc": "2026-10-09T02:00:20.603325+00:00"
+  "updated_utc": "2026-10-09T03:03:57.995688+00:00"
 }

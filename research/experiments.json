@@ -243,6 +243,41 @@
         "Many primary and alternative versions remain pending.",
         "Initial unit test NameError corrected; log retained."
       ]
+    },
+    {
+      "id": "EXP-013",
+      "title": "冻结corpus-v2四主候选接续与原7001统计回归",
+      "status": "passed_engineering_unreviewed",
+      "ticket": "WO-017",
+      "dataset": "Fudan7001/7004 and legacy train7012/7013; file identities not verified patients",
+      "patient_split_hash": null,
+      "label_version": "mra-legacy41-compatible-v1",
+      "policy_version": "mra-corpus-projection-v2 / mra-native-mask-grid-proxy-v1.1 / mra-proxy-projection-v1.2",
+      "seed": null,
+      "model_weights": null,
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1041-cohort/run_cohort.py; selected --source arguments and stage PIDs in cohort_manifest.json; verify_cohort.py then verify_final.py",
+      "output": "artifacts/WO-017/20261009-1041-cohort/",
+      "run_manifest": "artifacts/WO-017/20261009-1041-cohort/cohort_manifest.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "tests": "61 passed previous unchanged implementation",
+        "new_proxy_primary_cases_unreviewed": 4,
+        "total_proxy_primary_cases_unreviewed": 8,
+        "pending_primary_candidates": 169,
+        "new_local_nifti_files": 104,
+        "registry_local_files": 160,
+        "referenced_fields": 48,
+        "final_checks": 25,
+        "prior7001_native_statistics_equal": true,
+        "training_ready": false
+      },
+      "verification": "artifacts/WO-017/20261009-1041-cohort/final_review.json",
+      "limitations": [
+        "No verified patient split, expert truth, radius choice, training or accuracy improvement.",
+        "7001 engineering regression is not independent test data.",
+        "First audit wrapper KeyError after child launch; resource measurement unavailable; original one-false-gate audit retained. Final budgeted consistency check fixes completion string, no repeated projection.",
+        "Primary and alternative versions remain pending."
+      ]
     }
   ]
 }
