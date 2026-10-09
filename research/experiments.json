@@ -278,6 +278,73 @@
         "First audit wrapper KeyError after child launch; resource measurement unavailable; original one-false-gate audit retained. Final budgeted consistency check fixes completion string, no repeated projection.",
         "Primary and alternative versions remain pending."
       ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "seed": null,
+      "model_weights": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1142-cohort/",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "selected_statuses": {
+          "proxy_generated_unreviewed": 12
+        },
+        "total_proxy_primary_cases_unreviewed": 20,
+        "pending_primary_candidates": 157,
+        "new_local_nifti_files": 312,
+        "registry_local_nifti_files": 472,
+        "referenced_fields": 48,
+        "final_checks": 60,
+        "tests": "61 previous unchanged source plus 7 fingerprint checks"
+      },
+      "id": "EXP-014",
+      "title": "冻结corpus-v2十二主候选有界串行接续",
+      "dataset": "Fudan7005-7010 and legacy train7014-7019; not independent patient count",
+      "label_version": "mra-legacy41-compatible-v1",
+      "policy_version": "mra-corpus-projection-v2 / mra-native-mask-grid-proxy-v1.1 / mra-proxy-projection-v1.2",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1142-cohort/run_cohort.py; run_followup.py queues audit and verification after cohort",
+      "run_manifest": "artifacts/WO-017/20261009-1142-cohort/cohort_manifest.json",
+      "verification": "artifacts/WO-017/20261009-1142-cohort/final_review.json",
+      "limitations": [
+        "Primary proxies remain unreviewed; remaining primary and alternative versions pending.",
+        "Content audit detects exact same-image candidates; neither absence of exact match nor package difference establishes independent patients.",
+        "Existing labeled data is present; pending means conversion and audit, not missing files.",
+        "No radius tuning, new model training or new clinical accuracy."
+      ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "seed": null,
+      "model_weights": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1142-cohort/",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "pairs_audited": 4,
+        "exact_same_physical_image_pairs": 2,
+        "same_image_content_pairs": 4,
+        "same_split_constraints": "artifacts/WO-017/20261009-1142-cohort/leakage_candidates.json",
+        "patient_count": null,
+        "synthetic_checks": 7
+      },
+      "id": "EXP-015",
+      "title": "四组跨来源同名影像完整解压payload与患者泄漏候选审计",
+      "dataset": "7126/7127/7128/7142, Fudan versus legacy train, eight MRBs",
+      "label_version": null,
+      "policy_version": "exact uncompressed NRRD bytes, type/endian/shape plus complete MRML-parent RAS grid; no numerical normalization",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1142-cohort/audit_duplicate_images.py via budgeted followup stage",
+      "run_manifest": "artifacts/WO-017/20261009-1142-cohort/followup_manifest.json",
+      "verification": "artifacts/WO-017/20261009-1142-cohort/duplicate_images/report.json",
+      "limitations": [
+        "Exact image equality is leakage evidence, not verified person identity.",
+        "Nonmatch does not establish distinct patients; only four same-basename candidates checked.",
+        "Annotation byte variants retained; no expert-truth selection or silent merge."
+      ]
     }
   ]
 }

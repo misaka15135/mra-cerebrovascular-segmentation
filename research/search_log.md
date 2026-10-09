@@ -31,3 +31,7 @@
 ## 2026-10-09 10时 · WO-017期间TopCoW实现定向核查
 
 实际读取[官方代码固定提交](https://github.com/NIC-VICOROB/CoW-multiclass-segmentation-TopCoW24/tree/e47cc66e9211d3dab8400ffac599c3523d0f08d9)选定11文件与静态AST，commit/tree另用官方API核对；网页目录抓取受限，raw/API读取成功。未阅读全文/复现/读完整容器，没有模型下载或临床上传。证据source_manifest.json在artifacts/WO-017/20261009-1041-cohort/research，研究卡见20261009_topcow_code_audit.md。提交dataset/plans声明13CoW类+背景、单MRA、numTraining125、patch64×192×160/batch2；不等于验证125独立患者或本机显存预算。compound forward没接ignore/loss_mask、骨架从seg>0生成、后处理体素距离填充/桥接/删支及入口静态接口不一致，构成稀疏代理迁移的验证需求。WO-012 masked DiceCE先行，WO-013同预算拓扑/局部修复消融；依赖未解除，不报告新精度。nnUNet子目录Apache许可不自动外推自定义src或数据；实际许可缺口保留。没有重复每周全量查新。
+
+## 2026-10-09 11时 · WO-017完整影像指纹与泄漏候选
+
+定向读取[NRRD官方规格](https://teem.sourceforge.net/nrrd/format.html)的axis ordering、encoding/endian及[官方pynrrd读取API](https://pynrrd.readthedocs.io/en/stable/reference/reading.html)的header、attached data与F-order说明；本机pynrrd1.1.3，未升级。阅读层级为格式/API段，不是新模型论文/全文，未重复每周查新。流式解压完整payload SHA同时检查type/endian/shape与MRML parent完整affine，7项合成检查与8真实影像byte数审计；精确同影像用于防泄漏，非匹配不证明患者独立，标注版本差异不自动选真值。来源资料不证明临床标签准确率；结果与SHA见artifacts/WO-017/20261009-1142-cohort/duplicate_images/report.json。

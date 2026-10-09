@@ -8,6 +8,7 @@
 | `02_technology_review.md` | 比较已核验技术与对本任务的适用条件 |
 | `03_evaluation_protocol.md` | 在开发前冻结评价口径和成功/停止标准 |
 | `04_roadmap.md` | 阶段门槛、优先级和实验矩阵 |
+| [05_data_readiness.md](05_data_readiness.md) | 已有标注数据、弱监督训练就绪与最终评价参考的范围 |
 | `literature.json` | 文献台账：链接、日期、阅读层级、局限、对应工单 |
 | `search_log.md` | 查询、访问失败及下一轮检索范围 |
 | `experiments.json` | 实验登记；结果未产生时不能填成绩 |
