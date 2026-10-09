@@ -19,3 +19,7 @@
 ## 2026-10-09 · WO-017数据格式核查
 
 定向阅读[官方Slicer .seg.nrrd规格](https://slicer.readthedocs.io/en/latest/developer_guide/modules/segmentations.html)Image data/Metadata段，核对层轴、空单体素、reference extent offset和LabelValue。用于约束mask/影像网格解析；实际两例重采样差异仍须工程验证，不从文档推断其临床标签正确性。未阅读新论文，没有重复全量查新。
+
+## 2026-10-09 08时 · WO-017最近邻网格合同
+
+定向读取[SimpleITK ResampleImageFilter官方说明](https://simpleitk.org/doxygen/latest/html/classitk_1_1simple_1_1ResampleImageFilter.html)Detailed Description段：离散类别适用nearest neighbor，默认域外值与输出spacing/origin/direction需明确。阅读层级是官方接口说明而非论文全文；工程推断是四个代理字段必须使用同一源索引，并保留域外未知。新增独立物理坐标枚举与SimpleITK交叉验证，包含非整数origin、非等距spacing和半体素边界。该资料不证明病例标签正确性，也不保证重采样拓扑保持；未重复每周完整查新。

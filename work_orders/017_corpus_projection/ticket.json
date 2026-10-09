@@ -14,10 +14,13 @@
     "src/mra/data/corpus_projection.py",
     "configs/labels/corpus_projection_policy.json",
     "tests/test_corpus_projection.py",
-    "artifacts/WO-017/"
+    "artifacts/WO-017/",
+    "src/mra/data/grid_proxy.py",
+    "tests/test_grid_proxy.py",
+    "configs/labels/grid_proxy_v1.json"
   ],
   "resource": "cpu_corpus_projection",
-  "evidence": "artifacts/WO-017/20261009-0659-pilot/pilot_review.json",
+  "evidence": "artifacts/WO-017/20261009-0838-grid-native/final_review.json",
   "blocker": "",
   "progress": {
     "registry_asset_rows": 198,
@@ -30,7 +33,16 @@
     "ambiguous_image_mask_assets": 2,
     "no_semantic_reference_assets": 19,
     "training_ready": false,
-    "next": "separate_physical_pairing_from_curve_coverage_and_validate_noninteger_resampling_in_new_version"
+    "next": "integrate_native_grid_mode_into_new_registry_version_and_export_binary_grid_masks",
+    "native_grid_increment": {
+      "policy": "mra-native-mask-grid-proxy-v1",
+      "cases_generated_unreviewed": 2,
+      "saved_proxy_fields": 48,
+      "backend_tests": "54_passed_total",
+      "full_pdh5t_payload_matches_simpleitk": true,
+      "old_registry_modified": false,
+      "all_corpus_completed": false
+    }
   },
-  "updated_utc": "2026-10-09T00:34:49.130203+00:00"
+  "updated_utc": "2026-10-09T00:50:45.531005+00:00"
 }

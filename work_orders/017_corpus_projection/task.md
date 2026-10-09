@@ -25,6 +25,9 @@ human_review_status默认unreviewed；只有真实复核证据才可改值，自
 - src/mra/data/corpus_projection.py
 - configs/labels/corpus_projection_policy.json
 - tests/test_corpus_projection.py
+- src/mra/data/grid_proxy.py
+- tests/test_grid_proxy.py
+- configs/labels/grid_proxy_v1.json
 - artifacts/WO-017/
 
 ## 协作与预算
@@ -45,3 +48,11 @@ $env:PYTHONIOENCODING='utf-8'
 已存在registry只有输入/配置/实现/环境及快照hash全部一致时才允许接续pending病例，单批最多2例。已有attempt或running目录不能覆盖；锁无自动过期。实现/规则修改必须新建版本，保留并显式引用历史证据，不能把历史拒绝改成通过。
 
 下一增量：区分完整物理配对与逐曲线mask覆盖；在独立版本上验证原mask网格代理投影和标签/coverage到影像网格的最近邻转换。先用合成非整数crop、轴间距/旋转和局部曲线越界验证，不凭本次病例结果调阈值。7002的3个顶点不在mask与PDH5T的非整数重采样分别登记，不统一判人工错误；不盲目将所有门槛改成True。保持未复核、未知、冲突及排除区域的合同。
+
+## 第二增量入口（2026-10-09）
+
+原mask投影与共享nearest四字段转换独立后端`src/mra/data/grid_proxy.py`，配置`grid_proxy_v1.json`；54项测试、7002与PDH5T实际48个代理字段回读，以及PDH5T整mask与SimpleITK逐体素对照通过。旧registry与两例strict requires_review未改。本轮证据`artifacts/WO-017/20261009-0838-grid-native/final_review.json`；audit失败日志也保留，未假装每次尝试都通过。
+
+CLI为`.venv/Scripts/python.exe -m mra.data.grid_proxy --owner <持WO-017锁的owner> --geometry <既有geometry证据目录> --schema configs/labels/legacy41_v1.json --projection-policy configs/labels/projection_v1.json --policy configs/labels/grid_proxy_v1.json --output <全新目录>`，外层调用corpus_projection.stage限制600秒/8GiB并记录PID，首轮驱动完整源码留在artifact/run_pilot.py（固定历史路径，不可原样重跑已有输出）。
+
+下一owner实施新registry模式/显式证据迁移，不在旧版本中把拒绝改passed；原mask及image网格binary mask需在批处理正式输出中默认保存，原投影v1.2不改。几何保留计数含OTS等排除证据，不等于正监督条数；患者独立数/专家review/精度未知。其余198资产/329版本尚未全部处理，不能结done或启动受WO-007约束的训练。

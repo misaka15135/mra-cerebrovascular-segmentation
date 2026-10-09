@@ -54,7 +54,12 @@
         "node_world_roundtrip_max_voxel": 1.1368683772161603e-13,
         "m1_peak_allocated_bytes": 3346532864,
         "m1_peak_reserved_bytes": 3498049536,
-        "stage_seconds": [116.88987990003079, 24.930100500001572, 14.103125100024045, 116.39569360000314]
+        "stage_seconds": [
+          116.88987990003079,
+          24.930100500001572,
+          14.103125100024045,
+          116.39569360000314
+        ]
       },
       "limitations": [
         "Original trainer loader is blocked; plans-defined PlainConvUNet strictly loads weights, but original custom forward/preprocessing equivalence is unverified.",
@@ -89,11 +94,31 @@
         "mask_voxels": 456795,
         "retained_supported_curves": 213,
         "rejected_supported_curves": 9,
-        "radii_mm": [0.3, 0.6, 1.0],
-        "covered_voxels": [52796, 175260, 305512],
-        "coverage_fractions": [0.1155791985463939, 0.38367320132663446, 0.668816427500301],
-        "conflict_voxels": [110, 786, 3922],
-        "excluded_by_uncertain_reference_voxels": [2181, 5903, 7481],
+        "radii_mm": [
+          0.3,
+          0.6,
+          1.0
+        ],
+        "covered_voxels": [
+          52796,
+          175260,
+          305512
+        ],
+        "coverage_fractions": [
+          0.1155791985463939,
+          0.38367320132663446,
+          0.668816427500301
+        ],
+        "conflict_voxels": [
+          110,
+          786,
+          3922
+        ],
+        "excluded_by_uncertain_reference_voxels": [
+          2181,
+          5903,
+          7481
+        ],
         "unittest_count_passed": 37,
         "saved_volume_and_snapshot_verification": "passed"
       },
@@ -141,8 +166,14 @@
         "case_7002_supported_unique_points": 12819,
         "case_PDH5T_supported_points_outside_mask": 27,
         "case_PDH5T_supported_unique_points": 18618,
-        "case_PDH5T_mask_voxels_before_after_alignment": [330054, 329316],
-        "geometry_stage_peak_rss_bytes": [768573440, 669065216]
+        "case_PDH5T_mask_voxels_before_after_alignment": [
+          330054,
+          329316
+        ],
+        "geometry_stage_peak_rss_bytes": [
+          768573440,
+          669065216
+        ]
       },
       "limitations": [
         "Full corpus geometry/coverage remains unfinished; alternatives pending. Patient identity and true accuracy unknown.",
@@ -152,6 +183,35 @@
       ],
       "run_manifest": "artifacts/WO-017/20261009-0659-pilot/run_manifest.json",
       "verification": "artifacts/WO-017/20261009-0659-pilot/pilot_review.json"
+    },
+    {
+      "id": "EXP-011",
+      "title": "原mask代理与四字段同步nearest网格转换工程试点",
+      "status": "passed_engineering_unreviewed",
+      "ticket": "WO-017",
+      "dataset": "Fudan82 7002 and onlytof PDH5T0001; synthetic geometry tests",
+      "patient_split_hash": null,
+      "label_version": "mra-legacy41-compatible-v1",
+      "policy_version": "mra-native-mask-grid-proxy-v1 with mra-proxy-projection-v1.2",
+      "seed": null,
+      "model_weights": null,
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-0838-grid-native/run_pilot.py; verify_pilot.py; verify_real_resampling_v2.py; verify_boundary_v2.py",
+      "output": "artifacts/WO-017/20261009-0838-grid-native/",
+      "run_manifest": "artifacts/WO-017/20261009-0838-grid-native/pilot_manifest.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "backend_tests": 54,
+        "cases_proxy_generated_unreviewed": 2,
+        "saved_proxy_fields": 48,
+        "real_full_mask_matches_simpleitk": true,
+        "training_ready": false
+      },
+      "limitations": [
+        "No radius selected; proxy coverage is not accuracy.",
+        "Historical corpus registry not migrated; remaining cases/versions pending.",
+        "Three audit failures retained and resolved; full payload verification and numerical diagnostic distinguished.",
+        "Nearest conversion may alter topology; no expert review or frozen patient split."
+      ]
     }
   ]
 }

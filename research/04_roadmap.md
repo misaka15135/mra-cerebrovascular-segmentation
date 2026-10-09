@@ -48,3 +48,5 @@
 数据角色维护 `src/mra/data/`、manifest和标签；几何角色维护 `src/mra/geometry/`；模型角色维护 `src/mra/models/`；解码角色维护 `src/mra/decoding/`；评价角色维护 `src/mra/evaluation/` 与统计协议；研究角色维护literature和路线决策。角色是将来多人/Agent的分工，不是已经创建的代理。
 
 共享输入输出合同先于模型：患者LPS/RAS坐标、polyline、段与junction关系、标签覆盖、Top-K候选及校准信息、体素mask+affine、run_manifest。每个工单只写自己的输出路径，通过测试/审核再进入主线；由协调者持锁更新状态。
+
+2026-10-09第二增量：017原mask投影/四字段nearest转换通过54项测试与7002/PDH5T实际试点，48个代理字段已回读；PDH5T完整mask与SimpleITK一致。此为工程数据处理，未复核、未选半径、未训练。下一门槛是新版本接入corpus registry、导出binary mask及逐版本全量登记，不能以2例代替198资产/329版本冻结清单。
