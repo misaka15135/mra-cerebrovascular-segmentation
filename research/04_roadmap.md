@@ -69,3 +69,6 @@ WO-007接入must-link传递闭包守卫并扩展全语料影像内容去重；�
 
 2026-10-09第十一增量：WO-017第十一增量：冻结v2接续20主候选，selected={'proxy_generated_unreviewed': 20}，新增520个NIfTI；累计136主候选unreviewed、41 pending，90项最终核验通过。完整体素指纹索引20/179（8旧缓存经包SHA重验、12新流式解码，四来源各3）；159 MRB pending、19 NIfTI内容后端未实现。CRC+size筛查只找回4对既有同内容中的2对，不能据CRC不同放行独立划分。内容审计19项/复核19项通过，3种真实标量type全数组SHA一致；4组同内容，患者数/split仍null。DEC-026、research/20261009_content_identity_audit.md；证据artifacts/WO-017/20261009-1836-cohort/completion_evidence.json。未训练或产生新准确率。
 WO-007的同内容筛查不能以CRC/包hash不同为独立患者证据；完整decoded-byte/type/endian/shape指纹与患者作用域分开。内容索引可交接后续实现新版本接续：按pending选择小批量、重验缓存source/member/decoder依赖，不原样重跑本轮一次性runner。保留原四约束，NIfTI身份后端缺口不抹去既有MRB标注数据或统一阻塞其弱监督可行性。
+
+2026-10-09第十二增量：WO-017第十二增量：冻结v2接续4份主候选，104个新增NIfTI及8个mask完整回读通过，累计140主候选unreviewed、37 pending；26项最终检查通过。内容索引从20接续到44/179份（20旧结果重验源SHA且未重解码、24新解码），135 MRB pending、19 NIfTI后端未实现；11项迁移保护和16项增量核验通过，4个同内容组保留同split约束。实际118包/冻结源未变；未训练、未选半径或拆分、无新准确率。证据artifacts/WO-017/20261009-1936-cohort/completion_evidence.json。
+内容索引正常完成后以新目录/prior SHA接续；异常或预算停止保留部分索引和attempt，须人工式证据核验后显式迁移，不自动重试failed/running。研究交接见research/20261009_content_resume_audit.md。

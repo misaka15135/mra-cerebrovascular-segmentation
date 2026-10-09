@@ -61,7 +61,7 @@ CLI为`.venv/Scripts/python.exe -m mra.data.grid_proxy --owner <持WO-017锁的o
 
 ## 当前可接续入口 · corpus-v2（2026-10-09 09时）
 
-冻结输出`artifacts/WO-017/20261009-0940-native-registry/`，截至2026-10-09 19时当前136主候选unreviewed、41 pending、2角色歧义、19无语义参考；逐轮证据见log.md和ticket.json。不要重建这个registry或重跑既有病例；先按开工规则持WO-017/heartbeat锁、读registry和PID。实现/输入及冻结引用hash必须一致，可直接接续：
+冻结输出`artifacts/WO-017/20261009-0940-native-registry/`，截至2026-10-09 19时当前140主候选unreviewed、37 pending、2角色歧义、19无语义参考；逐轮证据见log.md和ticket.json。不要重建这个registry或重跑既有病例；先按开工规则持WO-017/heartbeat锁、读registry和PID。实现/输入及冻结引用hash必须一致，可直接接续：
 
 ```powershell
 $env:PYTHONPATH='src'
@@ -80,3 +80,7 @@ artifacts/WO-017/20261009-1836-cohort/content_fingerprints.json是独立内容�
 先按本工单接续标签主候选，同时可将有界内容解码排在其最终复核之后串行进行。下一owner须在新执行版本/新目录实现显式prior-index迁移：保留每行及失败，按pending选择小批量，缓存须重验完整source/member/decoder/几何依赖/实际软件版本；不能原样重跑本轮一次性content_audit.py或重复已解码12例，不改corpus-v2冻结实现/config。当前8MiB块stream helper以完整SHA绑定，三种真实标量独立全数组回读通过；read_level/2公开快照/118软件版本在组合证据。
 
 CRC+size在已知四对中漏掉7126/7127，不是排除重复的过滤器，CRC一致也不是完整内容证明。已认证4组必须同split，affine差异不解除约束，不融合标注；不同完整hash/组件仍不证明不同患者。WO-007继承所有适用影像/版本/patch的must-link闭包，再核实身份作用域。NIfTI未参与时保留无语义/后端状态，不作背景、不统一阻塞已有MRB监督。研究解释见research/20261009_content_identity_audit.md、DEC-026。
+
+## 第十二增量交接
+
+最新内容索引artifacts/WO-017/20261009-1936-cohort/content_fingerprints.json，44完整/135 MRB pending/19 NIfTI身份后端未实现。continue_content.py支持--prior/--prior-sha/--output/--owner/--per-group/--seconds；新输出目录必须先提供实际content_environment_binding.json以便下一轮迁移，持WO-017锁并在外层stage限时限RSS串行运行。仅正常完成的索引可自动接续；失败、运行中、部分预算停止需保留证据并显式审计迁移，不自动重试。content_execution.claim为目录不可复写标记而非活动进程锁；用process/PID核验活动状态，不删除后覆盖输出。旧rows逐字典保留，旧voxel_payload_read_this_round字段仍描述原执行；当轮读取以execution.decoded_sources为准。下一轮回到主候选批处理，按剩余各来源数量确定批次，不能假设train始终有10例。

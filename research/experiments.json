@@ -1185,6 +1185,76 @@
         "Only three new-image payloads independently decoded in full; remaining complete fingerprints use unchanged previously tested stream backend.",
         "Twenty assets fingerprinted, 159 pending and19 NIfTI backend unsupported; no clinical or patient independence inference."
       ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "seed": null,
+      "clinical_accuracy": null,
+      "training_ready": false,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1936-cohort",
+      "label_version": "mra-legacy41-compatible-v1",
+      "id": "EXP-029",
+      "title": "冻结corpus-v2四主候选接续",
+      "dataset": [
+        "Fudan82_usable/7109_TOF.mrb",
+        "Fudan82_usable/7110_TOF.mrb",
+        "Data0713_116/label_data4train/7166_TOF.mrb",
+        "Data0713_116/label_data4train/7167_TOF.mrb"
+      ],
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1936-cohort/run_cohort.py; queued run_followup.py",
+      "verification": "artifacts\\WO-017\\20261009-1936-cohort\\final_review.json",
+      "checks": 26,
+      "new_files": 104
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "seed": null,
+      "clinical_accuracy": null,
+      "training_ready": false,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1936-cohort",
+      "label_version": "mra-legacy41-compatible-v1",
+      "id": "EXP-030",
+      "title": "完整影像指纹20旧缓存迁移与24新增",
+      "dataset": [
+        "Fudan82_usable/7004_TOF.mrb",
+        "Fudan82_usable/7005_TOF.mrb",
+        "Fudan82_usable/7006_TOF.mrb",
+        "Fudan82_usable/7007_TOF.mrb",
+        "Fudan82_usable/7008_TOF.mrb",
+        "Fudan82_usable/7009_TOF.mrb",
+        "Data0713_116/label_data4train/7014_TOF.mrb",
+        "Data0713_116/label_data4train/7015_TOF.mrb",
+        "Data0713_116/label_data4train/7016_TOF.mrb",
+        "Data0713_116/label_data4train/7017_TOF.mrb",
+        "Data0713_116/label_data4train/7018_TOF.mrb",
+        "Data0713_116/label_data4train/7019_TOF.mrb",
+        "Data0713_116/label_data4tst/1000039416_TOF_TOF.mrb",
+        "Data0713_116/label_data4tst/1000057709_TOF_TOF.mrb",
+        "Data0713_116/label_data4tst/1000064240_TOF_TOF.mrb",
+        "Data0713_116/label_data4tst/101128962_TOF_TOF.mrb",
+        "Data0713_116/label_data4tst/600163005_TOF_TOF.mrb",
+        "Data0713_116/label_data4tst/640011400_TOF_TOF.mrb",
+        "Data0713_116/onlytof_data/PDH5T/PDH5T0004_TOF_test.mrb",
+        "Data0713_116/onlytof_data/PDH5T/PDH5T0005_TOF_test.mrb",
+        "Data0713_116/onlytof_data/PDH5T/PDH5T0006_TOF_test.mrb",
+        "Data0713_116/onlytof_data/PDH5T/PDH5T0007_TOF_test.mrb",
+        "Data0713_116/onlytof_data/PDH5T/PDH5T0008_TOF_test.mrb",
+        "Data0713_116/onlytof_data/PDH5T/PDH5T0009_TOF_test.mrb"
+      ],
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1936-cohort/run_content.py",
+      "verification": "artifacts\\WO-017\\20261009-1936-cohort\\content_verification_review.json",
+      "checks": [
+        11,
+        16
+      ],
+      "complete_fingerprints": 44,
+      "patient_independence_verified": false
     }
   ]
 }

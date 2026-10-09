@@ -303,3 +303,17 @@
 - 内容索引source SHA与scene/member/decoder SHA绑定；8旧完整payload不重解码，12新指纹中float/short/unsigned short各1例以pynrrd全数组独立回读。CRC+size只作候选且漏掉已认证7126/7127；新指纹未据阴性断言患者独立，标注不融合。20索引原始cache与4约束保持；准备下轮接续版本而非原样覆盖当前runner。公开文档读取/下载错误如实保存在content_audit_review，未传送数据到互联网。实际Python3.10.20/118分发包在队列前及文档交付时均与锁一致，pynrrd1.1.3与旧缓存一致；环境绑定content_environment_binding.json，不升级环境，未来缓存亦须绑定软件版本。
 
 - 19:23收尾：驱动31180/复核阶段70668/后置内容控制72400/后置数组控制71992已结束。处理2074.062秒/10批RSS峰1358336000字节，主复核83.578秒/RSS1127739392；内容审计stage50328→脚本51460，63.250秒/RSS75427840；数组复核stage66012→脚本64172，7.157秒/RSS1870622720，parent直接采样一致。136主候选未复核/41 pending，3488本地NIfTI+48旧引用；20内容指纹/159待查/19后端未实现，原4组同内容约束保留，15份指纹源SHA与已有corpus行交叉绑定。90+19+19合同/字段检查和18工单/12文献一致性、Git空白检查通过，WO-017 ready。仅本地提交研究/工单文本，ff后再核14冻结项、内容/来源/环境组合SHA，再释放短锁。
+
+## 2026-10-09 19:36轮 · heartbeat-20261009-1936
+
+已持heartbeat/coordinator/WO-017锁，工作分支work/wo-017-cohort-1936；保留用户未跟踪文档和Slicer67484/60908。为实现可接续内容索引，本轮主候选缩为Fudan7109/7110、train7166/7167四份，按输入顺序，不按任何精度结果选例。驱动预算900秒/2批，内部每阶段600秒/RSS8GiB；内容解码预算420秒，外层600秒/8GiB，串行排在主候选复核后。
+进程登记：{'cohort_manifest.json': {'pid': 51628, 'status': 'running'}, 'followup_manifest.json': {'pid': 41060, 'status': 'waiting_for_owned_cohort'}, 'content_process_manifest.json': {'pid': 68184, 'status': 'waiting_projection_review'}}；命令、日志及checkpoint索引在artifacts/WO-017/20261009-1936-cohort/。无GPU训练。
+准备脚本首次exec共享全局导致old路径回指1444，复制环境绑定脚本失败；未启动投影。随后按明确1836路径复制并核验实际118包，不重跑selection/已写产物。preparation_failure.txt保留诊断。11项迁移保护检查通过；实际新增及最终复核尚待完成。
+
+WO-017第十二增量：冻结v2接续4份主候选，104个新增NIfTI及8个mask完整回读通过，累计140主候选unreviewed、37 pending；26项最终检查通过。内容索引从20接续到44/179份（20旧结果重验源SHA且未重解码、24新解码），135 MRB pending、19 NIfTI后端未实现；11项迁移保护和16项增量核验通过，4个同内容组保留同split约束。实际118包/冻结源未变；未训练、未选半径或拆分、无新准确率。证据artifacts/WO-017/20261009-1936-cohort/completion_evidence.json。
+投影驱动PID51628，383.547秒；review控制器41060；内容控制器68184、worker41004、parent51896。内容阶段：[('content', 51896, 111.875, 71430144), ('verify', 57108, 12.719, 25513984)]。命令、stage预算、源/权重(null)/seed(null)/版本hash均在组合证据及各process中。
+- Fudan82_usable/7109_TOF.mrb：proxy_generated_unreviewed，mask 449455→449455，strict=requires_review；源/字段/curve统计见final_review，原严格拒绝不改写通过。
+- Fudan82_usable/7110_TOF.mrb：proxy_generated_unreviewed，mask 529159→529159，strict=requires_review；源/字段/curve统计见final_review，原严格拒绝不改写通过。
+- Data0713_116/label_data4train/7166_TOF.mrb：proxy_generated_unreviewed，mask 498760→498760，strict=passed；源/字段/curve统计见final_review，原严格拒绝不改写通过。
+- Data0713_116/label_data4train/7167_TOF.mrb：proxy_generated_unreviewed，mask 424748→424748，strict=passed；源/字段/curve统计见final_review，原严格拒绝不改写通过。
+- 20旧row全部相等，24新来源SHA复验；27份内容sourceSHA与corpus非空sourceSHA交叉一致。3种真实type全数组回读沿用1836证据，未重跑或伪称本轮44份双解码。此轮只读官方hashlib update/digest/hexdigest节选（文档3.10.22，实际3.10.20），不是新增模型论文。旧失败/待处理由prior索引SHA串联保留。下轮继续37主候选、135内容指纹及后续alternative/歧义登记。
