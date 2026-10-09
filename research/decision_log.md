@@ -93,3 +93,13 @@ WO-004结单范围明确为标签后端及单例试点，新增WO-017承接全�
 target/coverage/conflict/excluded使用同一最近源索引，域外target保持-100；nearest体素cell域[-0.5,size-0.5)明确，不使用旧scipy constant仅中心域。PDH5T新mask330807与SimpleITK整例逐体素一致，旧329316有1491个边界差异；source330054→新影像330807不是体积/拓扑或准确率保持承诺。全点覆盖和体素数量相等不再混作独立物理配对证据，实际覆盖与排除继续报告。
 
 首次整例audit遇目录已存在，第二次整例payload正确但精确浮点边界归因检查失败；跟进曾遇numpy bool序列化失败。均保留独立脚本与失败日志；最终归因只用128*float64_epsilon*最大网格尺寸=1.600e-11 index数值界，world/组合affine求值差2.274e-13 index，1491点全在中心域边界。此界只作诊断，不改变曲线/临床阈值或标签。54测试、48字段与2个audit mask回读通过；不选择半径、不声称新准确率。下一轮新registry模式需显式迁移/引用证据、额外导出网格mask并接续剩余版本，本轮不宣布017完成。
+
+## DEC-018 · 2026-10-09 · 新registry版本与有证据的投影复用
+
+采用mra-corpus-projection-v2/native-mask-grid-v1.1：新病例按源完整affine在native mask投影，默认输出native/image两个binary mask及24代理字段。迁移只进入全新registry，保留原strict状态、每版本historical_states及引用sha。已拒绝几何的病例可以在新版本pending等待独立native核验，不将旧结果改成pass。患者身份/划分未推断，review默认unreviewed，unknown/OTS/冲突/排除合同不改。
+
+7002/PDH5T已存在的v1代理绑定原源、geometry/schema/projection-policy/实现快照和所有字段hash后直接引用，当前版本只重读源/重算物理配对并生成binary mask。记录旧执行policy/快照与新mask执行版本分别属于哪个结果，不把新快照冒称旧投影执行代码。新7003/7011实际完整通过v1.1工程管线，各26字段，strict requires_review仍保留。
+
+为保持下一轮接续hash稳定，先本地提交并回到同一checkout（906d0aa），让Windows Git CRLF物化完成，再冻结新registry；后续只改研究/工单文本。输入集合、引用或快照改变需新版本，不能省略prior字段绕过合同。已完成attempt拒绝重跑，旧runner锁/旧running状态拒绝迁移，缓存改变或clinical promotion拒绝复用。新增7测试（含首次测试补丁错放两行导致NameError，修正后61项通过），失败日志保留。
+
+此轮4例工程产物、173 pending主候选、替代版本未完成，不解锁训练或声称准确率。继续该冻结registry推进，避免每小时重建或重复投影。用户正在运行的Slicer进程与本轮CPU任务无关，保留其交互状态。

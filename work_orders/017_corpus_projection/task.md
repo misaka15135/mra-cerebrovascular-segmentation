@@ -28,6 +28,8 @@ human_review_status默认unreviewed；只有真实复核证据才可改值，自
 - src/mra/data/grid_proxy.py
 - tests/test_grid_proxy.py
 - configs/labels/grid_proxy_v1.json
+- configs/labels/grid_proxy_v1p1.json
+- configs/labels/corpus_projection_policy_v2.json
 - artifacts/WO-017/
 
 ## 协作与预算
@@ -56,3 +58,17 @@ $env:PYTHONIOENCODING='utf-8'
 CLI为`.venv/Scripts/python.exe -m mra.data.grid_proxy --owner <持WO-017锁的owner> --geometry <既有geometry证据目录> --schema configs/labels/legacy41_v1.json --projection-policy configs/labels/projection_v1.json --policy configs/labels/grid_proxy_v1.json --output <全新目录>`，外层调用corpus_projection.stage限制600秒/8GiB并记录PID，首轮驱动完整源码留在artifact/run_pilot.py（固定历史路径，不可原样重跑已有输出）。
 
 下一owner实施新registry模式/显式证据迁移，不在旧版本中把拒绝改passed；原mask及image网格binary mask需在批处理正式输出中默认保存，原投影v1.2不改。几何保留计数含OTS等排除证据，不等于正监督条数；患者独立数/专家review/精度未知。其余198资产/329版本尚未全部处理，不能结done或启动受WO-007约束的训练。
+
+## 当前可接续入口 · corpus-v2（2026-10-09 09时）
+
+冻结输出`artifacts/WO-017/20261009-0940-native-registry/`，当前4主候选unreviewed、173 pending、2角色歧义、19无语义参考。不要重建这个registry或重跑既有病例；先按开工规则持WO-017/heartbeat锁、读registry和PID。实现/输入及冻结引用hash必须一致，可直接接续：
+
+```powershell
+$env:PYTHONPATH='src'
+$env:PYTHONIOENCODING='utf-8'
+.venv/Scripts/python.exe -m mra.data.corpus_projection process --owner <本轮owner> --manifest artifacts/WO-003/initial/manifest.json --schema configs/labels/legacy41_v1.json --projection-policy configs/labels/projection_v1.json --policy configs/labels/corpus_projection_policy_v2.json --grid-policy configs/labels/grid_proxy_v1p1.json --output artifacts/WO-017/20261009-0940-native-registry --source <registry中pending的明确路径> --source <另一pending路径>
+```
+
+每批≤2，串行CPU阶段≤600秒/RSS≤8GiB/D盘≥30GiB，新attempt不得覆盖；snapshot/reference变化只报错，不能自动强抢或修改快照。geometry严格diagnostic的exit1只有在完整report/manifest且无预算停止时可进入独立native重读核验，不伪称strict passed。已引用的两例新目录只有2个binary mask，其24代理字段由field_references绑定旧路径/hash/执行版本；新病例默认本地26文件。全部field/mask hash由validate_native_success核验。状态保持未复核、未选半径、未就绪。
+
+先完成主候选再实现/登记alternative和2例角色歧义，不能把329版本索引当329个患者或全部完成。证据final_review.json；全部源/命令/PID/阶段预算/hash在run_manifest、registry/attempts和case/process中。当前实现提交906d0aa，Git Windows换行物化在registry冻结前完成，后续仅文本更新保持接续源hash。

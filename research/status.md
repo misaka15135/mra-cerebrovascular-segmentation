@@ -10,6 +10,7 @@
 - 真实工程闭环完成：7001 MRB interpTOF原网格→plans-adapted M1→未修改旧M2/M3/M4，463324预测血管体素、24183节点、29种正标签；9项空间/标签检查、8项溯源/回读检查通过。M1分配显存峰值约3.12GiB，四阶段约4.54分钟；原trainer等价性/训练成员关系/准确率仍未知。旧auto_complete全填充使未知=0，需要作为风险保留，不代表100%正确。证据artifacts/WO-006/20261009-0558-native7001-v2/。
 - WO-017首轮增量：198资产/329版本可接续registry，新增8项测试、全部45项通过。7002仅3/12819支持顶点不在mask；PDH5T为非整数网格重采样且27/18618顶点不在原mask，两例均被严格门槛保留为需复核，未生成新proxy。9项产物/溯源核验通过；175主候选pending、2角色歧义、19无语义参考，患者数未知。证据artifacts/WO-017/20261009-0659-pilot/pilot_review.json。
 - WO-017第二增量：独立mra-native-mask-grid-proxy-v1在原mask网格投影，target/coverage/conflict/excluded共享nearest源索引转到影像网格；54项测试通过。7002保留207/219条支持曲线、12条密采样越界继续排除；PDH5T保留300条非grid曲线、61条问题曲线排除。两例48个字段回读/哈希验证通过；旧registry与严格拒绝未改，training_ready=false。PDH5T新影像mask330807与SimpleITK全体积逐体素一致，旧329316差异1491源于采样边界与微小浮点求值；失败诊断和最终复核均保留。证据artifacts/WO-017/20261009-0838-grid-native/final_review.json。
-- 下一步：把已验证原mask投影模式接入新的corpus registry版本，显式引用旧试点/拒绝和本轮字段，默认额外导出各网格binary mask；不覆盖旧attempt。继续按有界批次推进余下资产/alternative版本，患者身份与重复影像仍需核对。WO-007待完整清单后冻结评价，段级/直接体素训练仍受门槛约束。
+- WO-017第三增量：mra-corpus-projection-v2接入native-mask-grid v1.1并默认输出两个binary mask。61项测试通过；显式核验/引用7002、PDH5T旧48字段并补4个mask，7003/原train 7011新生成各26文件，共新存56个NIfTI、引用48旧字段。四例均为unreviewed；旧strict requires_review与执行版本快照保留。12项登记/源hash/8个mask grid-payload核验通过。当前4主候选proxy_generated_unreviewed、173 pending、2角色歧义、19无语义参考；329版本还有大量alternative未处理。代码906d0aa；证据artifacts/WO-017/20261009-0940-native-registry/final_review.json。
+- 下一步：在冻结v2输入/实现hash一致时直接接续pending，每批最多2例；不重复生成或新建同内容registry，不覆盖已有attempt。待主候选完成再推进alternative与两例角色歧义，冻结逐版本清单供WO-007；患者去重/专家review仍待核验，训练门槛未解除。
 - 准确率状态：只有历史报告数值，没有本轮新模型或新准确率提升。
 - 调度状态：已创建并启用当前对话每小时heartbeat，automation_id=mra；实际工具结果见automation/registration.json。

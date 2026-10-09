@@ -212,6 +212,37 @@
         "Three audit failures retained and resolved; full payload verification and numerical diagnostic distinguished.",
         "Nearest conversion may alter topology; no expert review or frozen patient split."
       ]
+    },
+    {
+      "id": "EXP-012",
+      "title": "corpus-v2显式证据迁移、代理复用与两个新主候选工程登记",
+      "status": "passed_engineering_unreviewed",
+      "ticket": "WO-017",
+      "dataset": "7002/PDH5T reused; Fudan7003 and legacy train7011 new",
+      "patient_split_hash": null,
+      "label_version": "mra-legacy41-compatible-v1",
+      "policy_version": "mra-corpus-projection-v2 / mra-native-mask-grid-proxy-v1.1 / mra-proxy-projection-v1.2",
+      "seed": null,
+      "model_weights": null,
+      "command": "python -m mra.data.corpus_projection init/process --policy configs/labels/corpus_projection_policy_v2.json --grid-policy configs/labels/grid_proxy_v1p1.json; see registry/run_manifest and case stages",
+      "output": "artifacts/WO-017/20261009-0940-native-registry/",
+      "run_manifest": "artifacts/WO-017/20261009-0940-native-registry/run_manifest.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "tests": 61,
+        "proxy_primary_cases_unreviewed": 4,
+        "pending_primary_candidates": 173,
+        "new_local_nifti_files": 56,
+        "referenced_old_proxy_fields": 48,
+        "final_checks": 12,
+        "training_ready": false
+      },
+      "limitations": [
+        "No patient deduplication, expert truth, optimal radius, or accuracy improvement.",
+        "Two reused proxies keep original execution snapshots; new masks are separate computations.",
+        "Many primary and alternative versions remain pending.",
+        "Initial unit test NameError corrected; log retained."
+      ]
     }
   ]
 }

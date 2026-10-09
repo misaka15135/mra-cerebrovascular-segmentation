@@ -40,3 +40,22 @@
 4903e3dc02013a58: retained states={'unsupported_class': 29, 'supported': 271}; rejected states={'supported': 56, 'unsupported_class': 5}
 
 - 08:51收尾：工单以ready释放，18工单/12文献一致性errors=[]，Git diff空白检查通过；各子进程结束，没有遗留GPU/CPU/下载进程，用户文档与输入未改。成果仅本地提交/合并，heartbeat/coordinator在收尾后释放。
+
+## 2026-10-09 09:40开始 Asia/Shanghai · heartbeat-20261009-0940 · 可接续native registry
+
+- 读开工文档/本工单，Git仅用户未跟踪解读文档，claims空；发现Slicer PID67484/60908为用户交互进程，保留。无训练/下载/Python任务。持heartbeat/coordinator/WO-017，work/wo-017-native-registry分支，未创建Agent。新增两个config可写路径，输入/旧产物未改。
+- 实现corpus-v2显式迁移/引用：198资产/329版本输入一致核对；旧running或runner锁、旧身份/配对变化、快照变化拒绝；保存每病例完整old row与每版本historical_states；不推断患者。历史geometry_requires_review在新版本可以pending等待独立native重读，旧拒绝与sha仍保留。接续验证精确输入键集合与引用hash，不能省略prior绕过合同。
+- native-grid-v1.1额外保存native/image两个binary mask；新病例24字段+2 mask，共26。缓存v1代理验证源、geometry/schema/投影policy/执行快照、全部24 payload hash后只引用，不重复投影；重读源/重算配对/derive两mask，记录旧投影与新mask执行版本。源hash改变拒绝，完成attempt拒绝覆盖。strict完整diagnostic exit1不会被改passed，但可由独立native门槛/逐曲线排除处理；真正运行失败/预算停止/缺report仍登记失败。
+- 测试新增7项：迁移保留负结果与patient未知、running/锁/身份/配对/快照变化拒绝、引用键不可省略、native完成不重跑、缺mask/错误anchor拒绝、缓存payload或geometry变化拒绝、clinical promotion或空输入hash拒绝。59测试首次通过；追加2项时误把原冲突测试两行移到新方法，61测试首次NameError（artifacts/WO-017-tests-20261009-0940-final.log），修正作用域后61全部通过（...-passed.log）。没有把失败日志覆盖掉。
+- 本地代码提交906d0aa并ff到master再返回工作分支，先完成Windows Git CRLF物化，再冻结registry，防止收尾checkout改变实现/新config的byte hash。旧模型与配置不修改；后续仅改研究/工单文本。
+- init完整命令：`python -m mra.data.corpus_projection init --owner heartbeat-20261009-0940 --manifest artifacts/WO-003/initial/manifest.json --schema configs/labels/legacy41_v1.json --projection-policy configs/labels/projection_v1.json --policy configs/labels/corpus_projection_policy_v2.json --grid-policy configs/labels/grid_proxy_v1p1.json --prior-registry artifacts/WO-017/20261009-0659-pilot/registry.json --reuse-grid-pilot artifacts/WO-017/20261009-0838-grid-native --output artifacts/WO-017/20261009-0940-native-registry`（使用.venv/Scripts/python.exe、PYTHONPATH=src、PYTHONIOENCODING=utf-8）。第一process同冻结配置，仅sources=7002/PDH5T；第二process仅sources=7003/label_data4train/7011。不是调参，不选择半径；原train只是文件夹声明，患者split未冻结。
+- 两例缓存引用旧48代理字段并新存4个mask；两例新投影各26文件，新registry本地NIfTI合计56、引用旧48字段，未复制旧代理或重投影。所有版本状态仍unreviewed、training_ready=false、clinical_accuracy=null。当前主候选4 proxy_generated_unreviewed、173 pending、2歧义、19无语义参考；alternative仍有大量pending，不结done。
+- Fudan82_usable/7002_TOF.mrb：mask 394112→394112；曲线总/几何保留/非grid拒绝=302/207/12；strict=requires_review，reuse=True。image各半径(半径,覆盖,冲突,排除)=[(0.3, 48760, 138, 3274), (0.6, 160773, 928, 9356), (1.0, 277615, 4789, 13246)]；阶段(PID,code,秒,RSS字节)=[(51492, 0, 32.531, 743063552)]
+- Fudan82_usable/7003_TOF.mrb：mask 371341→371341；曲线总/几何保留/非grid拒绝=287/176/16；strict=requires_review，reuse=False。image各半径(半径,覆盖,冲突,排除)=[(0.3, 43161, 105, 4498), (0.6, 141641, 728, 14399), (1.0, 242138, 3401, 20361)]；阶段(PID,code,秒,RSS字节)=[(70892, 1, 5.641, 761339904), (74044, 0, 114.172, 1277669376)]
+- Data0713_116/label_data4train/7011_TOF.mrb：mask 438839→438839；曲线总/几何保留/非grid拒绝=399/274/27；strict=requires_review，reuse=False。image各半径(半径,覆盖,冲突,排除)=[(0.3, 57918, 159, 7601), (0.6, 189784, 1071, 21628), (1.0, 310732, 5183, 28012)]；阶段(PID,code,秒,RSS字节)=[(65952, 1, 5.704, 722534400), (68032, 0, 85.828, 1273180160)]
+- Data0713_116/onlytof_data/PDH5T/PDH5T0001_TOF.mrb：mask 330054→330807；曲线总/几何保留/非grid拒绝=361/300/61；strict=requires_review，reuse=True。image各半径(半径,覆盖,冲突,排除)=[(0.3, 49194, 201, 14977), (0.6, 171284, 2137, 42165), (1.0, 231704, 8042, 48995)]；阶段(PID,code,秒,RSS字节)=[(32464, 0, 24.25, 651325440)]
+- 验证12项最终检查通过（冻结合同/snapshots、198/329、无runner或running、患者/精度声明以及四例源hash与8个binary mask grid/payload）。validate_native_success另逐报告检查本地/引用字段与源快照hash、FOV/配对和26字段集合；8个mask重新回读shape/affine/mm/uint8/0-1/count。review阶段PID56116，15.422秒、峰1102073856字节。每CPU阶段限600秒/8GiB，D盘剩约137GiB，无重GPU实验。
+- 实证artifacts/WO-017/20261009-0940-native-registry/{registry.json,summary.json,run_manifest.json,final_review.json,snapshots/,cases/,review_stage/}；原两例源/geometry/proxy/旧registry未改，cached结果保持原执行policy/快照。定向NiBabel官方sform/RAS+说明段核对已记search_log，未重复查新或升级包。
+- 下一步直接接续冻结v2的pending病例，每批≤2；先主候选，后alternative与歧义定位，再给WO-007冻结范围。数据依然代理/未专家复核，当前无新准确率和训练。工单ready释放，保持用户Slicer交互进程。
+
+- 10:00收尾：18工单/12文献一致性errors=[]，Git diff空白检查通过；本轮子进程结束，仅保留用户原有Slicer PID67484/60908。以ready释放WO-017，研究/工单文本单独本地提交，不推送。

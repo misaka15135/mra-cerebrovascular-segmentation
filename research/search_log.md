@@ -23,3 +23,7 @@
 ## 2026-10-09 08时 · WO-017最近邻网格合同
 
 定向读取[SimpleITK ResampleImageFilter官方说明](https://simpleitk.org/doxygen/latest/html/classitk_1_1simple_1_1ResampleImageFilter.html)Detailed Description段：离散类别适用nearest neighbor，默认域外值与输出spacing/origin/direction需明确。阅读层级是官方接口说明而非论文全文；工程推断是四个代理字段必须使用同一源索引，并保留域外未知。新增独立物理坐标枚举与SimpleITK交叉验证，包含非整数origin、非等距spacing和半体素边界。该资料不证明病例标签正确性，也不保证重采样拓扑保持；未重复每周完整查新。
+
+## 2026-10-09 09时 · WO-017缓存与NIfTI回读
+
+定向读取[NiBabel官方NIfTI说明](https://nipy.org/nibabel/nifti_images.html)affines/sform章节：完整affine映射至RAS+、sform需非零code；未将网站开发版当本机包升级。本轮继续用既有毫米单位/coded sform保存函数，并对新增native/image binary mask完整payload回读。缓存复用绑定历史执行快照、源/geometry/schema/投影规则和所有字段SHA，不把新输出快照冒称旧投影的执行版本。阅读层级为官方格式/API说明段，未阅读新论文，未重复全量查新；不推断专家真值。
