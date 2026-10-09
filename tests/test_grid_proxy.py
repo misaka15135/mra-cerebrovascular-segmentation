@@ -1,11 +1,14 @@
 """Independent coordinate oracle and source-mask protection on changed grids."""
 from pathlib import Path
+import json
 import sys
+import tempfile
 import unittest
 import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src'))
-from mra.data.grid_proxy import physical_gate, transfer_proxy
+from mra.data.grid_proxy import physical_gate, transfer_proxy, verified_reuse
+from mra.data.labels import sha_file
 from mra.data.labels import LabelSchema, IGNORE_INDEX
 from mra.data.projection import project_curves
 from mra.geometry.space import Grid
@@ -106,6 +109,53 @@ class GridProxy(unittest.TestCase):
         with self.assertRaises(ValueError): transfer_proxy(mask,grid,grid,ijk,out)
         out[0]['target'][0]=5; out[0]['coverage'][0]=True; out[0]['conflict'][0]=True
         with self.assertRaises(ValueError): transfer_proxy(mask,grid,grid,ijk,out)
+
+    def reused_fixture(self,folder):
+        root=Path(folder); prior=root/'proxy'; geo=root/'geometry'; prior.mkdir(); geo.mkdir()
+        schema=root/'schema'; schema.write_text('frozen-schema'); policy=root/'policy'; policy.write_text('frozen-projection')
+        snapshots={}
+        for name,path in [('schema.json',schema),('projection_policy.json',policy)]:
+            (prior/name).write_bytes(path.read_bytes()); snapshots[name]=sha_file(path)
+        for name in ('report.json','run_manifest.json'): (geo/name).write_text('{}')
+        outputs={}
+        for p in ('native','image'):
+            for r in (0.3,0.6,1.0):
+                for k in ('target','coverage','conflict','excluded'):
+                    name=f'{p}_radius_{str(r).replace(".","p")}mm_{k}.nii.gz'
+                    (prior/name).write_bytes(b'frozen-payload'); outputs[name]=sha_file(prior/name)
+        grid=Grid((2,2,2),np.eye(4))
+        report={'policy_version':'mra-native-mask-grid-proxy-v1','clinical_accuracy':None,'training_ready':False,
+            'primary_radius_mm':None,'human_review_status':'unreviewed','file_hashes':outputs,
+            'native_grid':grid.as_dict(),'image_transfer':{'image_grid':grid.as_dict()}}
+        (prior/'report.json').write_text(json.dumps(report))
+        run={'status':'passed_engineering_unreviewed','bundle_sha256':'bound-source','report_sha256':sha_file(prior/'report.json'),
+            'input_hashes':{n:sha_file(geo/n) for n in ('report.json','run_manifest.json')},
+            'snapshot_hashes':snapshots,'output_hashes':outputs}
+        (prior/'run_manifest.json').write_text(json.dumps(run))
+        return prior,geo,schema,policy,grid
+
+    def test_reuse_payload_and_geometry_input_are_bound(self):
+        for changed in ('payload','geometry'):
+            with self.subTest(changed=changed),tempfile.TemporaryDirectory() as folder:
+                prior,geo,schema,policy,grid=self.reused_fixture(folder)
+                args=(prior,geo,schema,policy,{'bundle_sha256':'bound-source'},grid,grid)
+                _,refs,record=verified_reuse(*args)
+                self.assertEqual(len(refs),24); self.assertEqual(record['executed_policy_version'],'mra-native-mask-grid-proxy-v1')
+                if changed=='payload': next(prior.glob('*.nii.gz')).write_bytes(b'changed')
+                else: (geo/'report.json').write_text('changed')
+                with self.assertRaises(ValueError): verified_reuse(*args)
+
+    def test_reuse_cannot_promote_clinical_review_or_drop_input_hashes(self):
+        for changed in ('clinical','hash_set'):
+            with self.subTest(changed=changed),tempfile.TemporaryDirectory() as folder:
+                prior,geo,schema,policy,grid=self.reused_fixture(folder)
+                run=json.loads((prior/'run_manifest.json').read_text())
+                if changed=='clinical':
+                    report=json.loads((prior/'report.json').read_text()); report['training_ready']=True
+                    (prior/'report.json').write_text(json.dumps(report)); run['report_sha256']=sha_file(prior/'report.json')
+                else: run['input_hashes']={}
+                (prior/'run_manifest.json').write_text(json.dumps(run))
+                with self.assertRaises(ValueError): verified_reuse(prior,geo,schema,policy,{'bundle_sha256':'bound-source'},grid,grid)
 
 
 if __name__=='__main__': unittest.main()

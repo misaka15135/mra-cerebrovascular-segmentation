@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "policy_version": "mra-corpus-projection-v2",
+  "pair_preference": [
+    "newVesNet.vtk",
+    "VN_skel.vtk"
+  ],
+  "image_role_override_names": [
+    "TOF_isotropic.nrrd"
+  ],
+  "image_role_override_requirements": "no canonical image candidate; unique filename; MRML Volume with matching name",
+  "stage_timeout_seconds": 600,
+  "rss_limit_bytes": 8589934592,
+  "minimum_free_disk_bytes": 32212254720,
+  "maximum_batch_cases": 2,
+  "human_review_status": "unreviewed",
+  "primary_radius_mm": null,
+  "training_ready": false,
+  "geometry_backend": "strict WO-005 diagnostic retained; independent re-read pairing gate and per-curve coverage in native mask",
+  "noninteger_mask_grid": "shared nearest source voxel cell on complete affine, no extrapolation; counts diagnostic and thin topology not guaranteed",
+  "alternative_versions": "registered separately; no patient multiplication; pending geometry until processed",
+  "backend": "native_mask_shared_nearest",
+  "migration": "explicit immutable prior registry and verified native proxy reuse; no patient grouping"
+}

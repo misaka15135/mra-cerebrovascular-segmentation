@@ -8,7 +8,8 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src'))
-from mra.data.corpus_projection import build_registry, check_contract, process_case, select_members, summarize, validate_success
+from mra.data.corpus_projection import (build_registry, check_contract, process_case,
+    select_members, summarize, validate_success, migrate_history, validate_native_success)
 from mra.data.labels import sha_file
 
 
@@ -80,6 +81,65 @@ class CorpusRegistry(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             args=SimpleNamespace(output=Path(folder),root=ROOT)
             with self.assertRaises(ValueError): process_case(row,args,self.policy)
+
+
+    def prior(self,folder,registry):
+        previous=Path(folder)/'prior'; previous.mkdir(); (previous/'snapshots').mkdir()
+        (previous/'snapshots/policy').write_text('frozen')
+        (previous/'run_manifest.json').write_text(json.dumps({'input_and_source_hashes':{'policy':sha_file(previous/'snapshots/policy')}}))
+        path=previous/'registry.json'; path.write_text(json.dumps(registry)); return path
+
+    def native(self):
+        policy=json.loads((ROOT/'configs/labels/corpus_projection_policy_v2.json').read_text(encoding='utf-8'))
+        return build_registry({'rows':[self.row()]},policy)
+
+    def test_migration_preserves_strict_rejection_without_patient_inference(self):
+        prior=build_registry({'rows':[self.row()]},self.policy)
+        prior['asset_rows'][0]['status']='geometry_requires_review'
+        prior['asset_rows'][0]['versions'][0]['geometry_status']='geometry_requires_review'
+        with tempfile.TemporaryDirectory() as folder:
+            path=self.prior(folder,prior); original=path.read_bytes(); new=self.native()
+            migrate_history(new,path,Path(folder))
+            row=new['asset_rows'][0]; self.assertEqual(row['status'],'pending')
+            self.assertEqual(row['historical_evidence']['row']['status'],'geometry_requires_review')
+            self.assertEqual(row['versions'][0]['historical_states']['geometry_status'],'geometry_requires_review')
+            self.assertIsNone(row['patient_group']); self.assertFalse(row['training_ready']); self.assertEqual(path.read_bytes(),original)
+
+    def test_migration_running_locked_or_changed_identity_is_refused(self):
+        for mode in ('running','locked','patient','pair','snapshot'):
+            with self.subTest(mode=mode),tempfile.TemporaryDirectory() as folder:
+                prior=build_registry({'rows':[self.row()]},self.policy)
+                if mode=='running': prior['asset_rows'][0]['status']='running'
+                if mode=='patient': prior['asset_rows'][0]['patient_group']='guessed'
+                if mode=='pair': prior['asset_rows'][0]['selected_members']['model']='Data/oriVesNet.vtk'
+                path=self.prior(folder,prior)
+                if mode=='locked': (path.parent/'runner.claim').mkdir()
+                if mode=='snapshot': (path.parent/'snapshots/policy').write_text('changed')
+                with self.assertRaises(ValueError): migrate_history(self.native(),path,Path(folder))
+
+    def test_contract_reference_cannot_be_omitted(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path=Path(folder); (path/'snapshots').mkdir(); source=path/'source'; source.write_text('v2')
+            (path/'run_manifest.json').write_text(json.dumps({'input_and_source_hashes':{'policy':sha_file(source),'prior_registry':'frozen'}}))
+            with self.assertRaises(ValueError): check_contract(path,{'policy':source})
+
+    def test_native_completed_case_is_not_repeated(self):
+        row=self.native()['asset_rows'][0]; row['status']='proxy_generated_unreviewed'
+        policy=json.loads((ROOT/'configs/labels/corpus_projection_policy_v2.json').read_text(encoding='utf-8'))
+        with tempfile.TemporaryDirectory() as folder:
+            with self.assertRaises(ValueError): process_case(row,SimpleNamespace(output=Path(folder),root=ROOT),policy)
+
+    def test_native_missing_masks_or_false_pairing_is_refused(self):
+        with tempfile.TemporaryDirectory() as folder:
+            p=Path(folder)
+            base={'clinical_accuracy':None,'training_ready':False,'primary_radius_mm':None,'human_review_status':'unreviewed',
+                'physical_pairing':{'checks':{'anchor_pairing':False,'roundtrip':True,'nonempty_mask':True}},
+                'image_transfer':{'source_foreground_centres_outside_target':0}}
+            for mask_exported in (False,True):
+                report={**base,'binary_mask_exported':mask_exported}
+                (p/'report.json').write_text(json.dumps(report))
+                (p/'run_manifest.json').write_text(json.dumps({'status':'passed_engineering_unreviewed','report_sha256':sha_file(p/'report.json')}))
+                with self.assertRaises(ValueError): validate_native_success(p)
 
 
 if __name__=='__main__': unittest.main()

@@ -156,13 +156,55 @@ def save_field(output, grid, ijk, values, name, fill, dtype):
     return sha_file(path)
 
 
+def verified_reuse(directory, geometry, schema, projection_policy, pairing, native_grid, image_grid):
+    """Admit an explicit cached proxy only after binding its inputs and payloads.
+
+    Reuse never changes the old report, clinical review, policy, or execution hash.
+    Binary masks will be independently derived with the current grid kernel.
+    """
+    report=json.loads((directory/'report.json').read_text(encoding='utf-8'))
+    run=json.loads((directory/'run_manifest.json').read_text(encoding='utf-8'))
+    if (report.get('policy_version') not in ('mra-native-mask-grid-proxy-v1','mra-native-mask-grid-proxy-v1.1')
+        or report.get('clinical_accuracy') is not None or report.get('training_ready') is not False
+        or report.get('primary_radius_mm') is not None or report.get('human_review_status')!='unreviewed'
+        or run.get('status')!='passed_engineering_unreviewed'):
+        raise ValueError('Cannot reuse unverified or clinically promoted proxy')
+    if (set(run['input_hashes'])!={'report.json','run_manifest.json'}
+        or run['bundle_sha256']!=pairing['bundle_sha256'] or sha_file(directory/'report.json')!=run['report_sha256']
+        or any(sha_file(geometry/n)!=h for n,h in run['input_hashes'].items())
+        or sha_file(schema)!=run['snapshot_hashes']['schema.json']
+        or sha_file(projection_policy)!=run['snapshot_hashes']['projection_policy.json']):
+        raise ValueError('Cached proxy input binding changed')
+    if (not all(sha_file(directory/n)==h for n,h in run['snapshot_hashes'].items())
+        or not all(sha_file(directory/n)==h for n,h in run['output_hashes'].items())):
+        raise ValueError('Cached proxy snapshot or payload changed')
+    expected={f'{prefix}_radius_{str(r).replace(".","p")}mm_{key}.nii.gz'
+        for prefix in ('native','image') for r in (0.3,0.6,1.0) for key in FIELDS}
+    if not expected.issubset(run['output_hashes']) or report['file_hashes']!=run['output_hashes']:
+        raise ValueError('Cached proxy field set incomplete')
+    for prior,current in [(report['native_grid'],native_grid),(report['image_transfer']['image_grid'],image_grid)]:
+        if (prior['shape']!=list(current.shape) or not np.allclose(prior['ijk_to_world_ras_mm'],current.affine_ras,atol=1e-10,rtol=0)):
+            raise ValueError('Cached proxy grid changed')
+    references={n:{'path':str((directory/n).resolve()),'sha256':run['output_hashes'][n]} for n in sorted(expected)}
+    record={'directory':str(directory.resolve()),'report_sha256':sha_file(directory/'report.json'),
+        'run_manifest_sha256':sha_file(directory/'run_manifest.json'),'executed_policy_version':report['policy_version'],
+        'executed_snapshot_hashes':run['snapshot_hashes'],'computation':'verified reuse, no curve projection repeated'}
+    return report,references,record
+
+
 def run(args):
     from mra.data.corpus_projection import owned, atomic_json
     owned(args.root,args.owner)
     policy = json.loads(args.policy.read_text(encoding='utf-8'))
-    expected = {'policy_version':'mra-native-mask-grid-proxy-v1', 'clinical_accuracy':None,
+    expected = {'clinical_accuracy':None,
         'training_ready':False,'primary_radius_mm':None,'human_review_status':'unreviewed'}
     if any(policy.get(k) != v for k,v in expected.items()): raise ValueError('Invalid engineering grid policy')
+    if policy['policy_version'] not in ('mra-native-mask-grid-proxy-v1','mra-native-mask-grid-proxy-v1.1'):
+        raise ValueError('Unsupported grid policy')
+    with_masks=policy['policy_version']=='mra-native-mask-grid-proxy-v1.1'
+    reuse=getattr(args,'reuse_proxy',None)
+    if with_masks and policy.get('save_binary_grid_masks') is not True: raise ValueError('v1.1 requires binary grid masks')
+    if reuse and not with_masks: raise ValueError('Explicit reuse only supported with binary mask export')
     frozen = json.loads(args.projection_policy.read_text(encoding='utf-8'))
     if (frozen['policy_version'] != 'mra-proxy-projection-v1.2' or frozen['primary_radius_mm'] is not None
         or frozen['automatic_background_supervision'] or frozen['mask_connectivity'] != 6):
@@ -182,11 +224,24 @@ def run(args):
         'patient_split':None,'seed':None,'model_weights':None,'clinical_accuracy':None,'status':'running'}
     atomic_json(args.output/'run_manifest.json',manifest)
     mask,grid,image,refs,schema,pairing = load_native(args)
-    ijk,outcomes,native = project_curves(mask,grid,refs,schema,frozen['radii_mm'],
-        frozen['max_curve_sample_step_mm'],frozen['ray_sample_step_mm'])
-    target_ijk,converted,transfer = transfer_proxy(mask,grid,image,ijk,outcomes)
+    field_references={}; reuse_record=None
+    if reuse:
+        old,field_references,reuse_record=verified_reuse(reuse,args.geometry,args.schema,args.projection_policy,pairing,grid,image)
+        ijk=np.argwhere(mask)
+        target_ijk,_,new_transfer=transfer_proxy(mask,grid,image,ijk,[])
+        native=old['native_projection']; transfer=old['image_transfer']; outcomes=[]; converted=[]
+        if (new_transfer['source_mask_voxels']!=transfer['source_mask_voxels']
+            or new_transfer['target_mask_voxels']!=transfer['target_mask_voxels']):
+            raise ValueError('Cached proxy and recomputed binary masks differ')
+    else:
+        ijk,outcomes,native = project_curves(mask,grid,refs,schema,frozen['radii_mm'],
+            frozen['max_curve_sample_step_mm'],frozen['ray_sample_step_mm'])
+        target_ijk,converted,transfer = transfer_proxy(mask,grid,image,ijk,outcomes)
     file_hashes = {}
     for prefix,g,coords,results in [('native',grid,ijk,outcomes),('image',image,target_ijk,converted)]:
+        if with_masks:
+            name=prefix+'_mask'
+            file_hashes[name+'.nii.gz']=save_field(args.output,g,coords,np.ones(len(coords),dtype=np.uint8),name,0,np.uint8)
         for result in results:
             token = str(result['radius_mm']).replace('.','p')
             for key in FIELDS:
@@ -196,14 +251,16 @@ def run(args):
     report = {'policy_version':policy['policy_version'],'label_version':schema.document['label_version'],
         'physical_pairing':pairing,'native_grid':grid.as_dict(),'native_projection':native,
         'image_transfer':transfer,'clinical_accuracy':None,'primary_radius_mm':None,'training_ready':False,
-        'human_review_status':'unreviewed','file_hashes':file_hashes,
+        'human_review_status':'unreviewed','file_hashes':file_hashes,'field_references':field_references,
+        'proxy_reuse':reuse_record,'binary_mask_exported':with_masks,
         'limitations':['Curve-derived proxy only; no dense expert truth or accuracy.',
             'Nearest grid conversion can remove thin structures or create adjacency; no topology guarantee.',
             'Historical strict rejection remains unchanged; per-curve exclusion still requires review.',
             'No patient deduplication or frozen evaluation split.']}
     atomic_json(args.output/'report.json',report)
     manifest.update(status='passed_engineering_unreviewed',bundle_sha256=pairing['bundle_sha256'],
-        output_hashes=file_hashes,report_sha256=sha_file(args.output/'report.json'))
+        output_hashes=file_hashes,field_references=field_references,proxy_reuse=reuse_record,
+        report_sha256=sha_file(args.output/'report.json'))
     atomic_json(args.output/'run_manifest.json',manifest)
     print(json.dumps({'pairing':pairing['checks'],'native_radii':native['radius_sensitivity'],
         'image_transfer':transfer,'saved_fields':len(file_hashes),'clinical_accuracy':None},ensure_ascii=False,indent=2))
@@ -216,6 +273,7 @@ def main():
     for name in ('geometry','schema','policy','projection-policy','output'):
         p.add_argument('--'+name,type=Path,required=True)
     p.add_argument('--owner',required=True)
+    p.add_argument('--reuse-proxy',type=Path)
     args=p.parse_args(); args.root=args.root.resolve()
     return run(args)
 
