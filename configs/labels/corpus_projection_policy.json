@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "policy_version": "mra-corpus-projection-v1",
+  "pair_preference": ["newVesNet.vtk", "VN_skel.vtk"],
+  "image_role_override_names": ["TOF_isotropic.nrrd"],
+  "image_role_override_requirements": "no canonical image candidate; unique filename; MRML Volume with matching name",
+  "stage_timeout_seconds": 600,
+  "rss_limit_bytes": 8589934592,
+  "minimum_free_disk_bytes": 32212254720,
+  "maximum_batch_cases": 2,
+  "human_review_status": "unreviewed",
+  "primary_radius_mm": null,
+  "training_ready": false,
+  "geometry_backend": "strict existing WO-005 validator; rejection retained, not a clinical label error",
+  "noninteger_mask_grid": "may need separate resampling validation; do not waive no_crop_loss on this pilot",
+  "alternative_versions": "registered separately; no patient multiplication; pending geometry until processed"
+}

@@ -110,6 +110,48 @@
       ],
       "run_manifest": "artifacts/WO-004/20261009-0458-proxy7001-v1p2/run_manifest.json",
       "verification": "artifacts/WO-004/20261009-0458-proxy7001-v1p2/verification.json"
+    },
+    {
+      "id": "EXP-010",
+      "title": "全语料登记与两例严格空间门槛迁移",
+      "status": "bounded_engineering_audit_completed_with_two_gate_rejections",
+      "ticket": "WO-017",
+      "dataset": "198 asset rows / 329 named pair versions; actual attempts Fudan7002 and onlytof PDH5T0001; not independent patient counts",
+      "patient_split_hash": null,
+      "label_version": "mra-legacy41-compatible-v1",
+      "projection_policy": "mra-proxy-projection-v1.2",
+      "corpus_policy": "mra-corpus-projection-v1",
+      "seed": null,
+      "model_weights": null,
+      "command": ".venv/Scripts/python.exe -m mra.data.corpus_projection process --owner heartbeat-20261009-0659 --manifest artifacts/WO-003/initial/manifest.json --schema configs/labels/legacy41_v1.json --projection-policy configs/labels/projection_v1.json --policy configs/labels/corpus_projection_policy.json --output artifacts/WO-017/20261009-0659-pilot --source Fudan82_usable/7002_TOF.mrb --source Data0713_116/onlytof_data/PDH5T/PDH5T0001_TOF.mrb",
+      "output": "artifacts/WO-017/20261009-0659-pilot/",
+      "metrics": {
+        "clinical_accuracy": null,
+        "independent_patient_count": null,
+        "training_ready": false,
+        "unit_tests_passed_total": 45,
+        "artifact_and_provenance_checks_passed": 9,
+        "attempted_cases": 2,
+        "geometry_requires_review": 2,
+        "new_proxy_volumes_generated": 0,
+        "pending_primary_candidates": 175,
+        "ambiguous_image_mask_assets": 2,
+        "no_semantic_reference_assets": 19,
+        "case_7002_supported_points_outside_mask": 3,
+        "case_7002_supported_unique_points": 12819,
+        "case_PDH5T_supported_points_outside_mask": 27,
+        "case_PDH5T_supported_unique_points": 18618,
+        "case_PDH5T_mask_voxels_before_after_alignment": [330054, 329316],
+        "geometry_stage_peak_rss_bytes": [768573440, 669065216]
+      },
+      "limitations": [
+        "Full corpus geometry/coverage remains unfinished; alternatives pending. Patient identity and true accuracy unknown.",
+        "7002 integer crop passes physical gates but three reference points outside mask fail the old all-points rule.",
+        "PDH5T has noninteger mask/image grid relation; voxel-count and point-sampling changes require separate resampling validation.",
+        "Neither rejection proves clinical annotation error; no proxy output generated, no radius or threshold chosen."
+      ],
+      "run_manifest": "artifacts/WO-017/20261009-0659-pilot/run_manifest.json",
+      "verification": "artifacts/WO-017/20261009-0659-pilot/pilot_review.json"
     }
   ]
 }

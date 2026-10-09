@@ -15,3 +15,7 @@
 ## 2026-10-09 06时 · WO-006定向接口核查
 
 为缺失自定义trainer的推理适配，读取已安装nnunetv2 2.6.2中官方模型加载、manual_initialization、单例numpy预测及SimpleITKIO相关源码段；并打开[官方v2.6.2推理源码](https://raw.githubusercontent.com/MIC-DKFZ/nnUNet/v2.6.2/nnunetv2/inference/predict_from_raw_data.py)、[官方使用说明](https://raw.githubusercontent.com/MIC-DKFZ/nnUNet/master/documentation/how_to_use_nnunet.md)。阅读层级为推理接口/配置约束的源代码段与说明，未读新论文。版本执行以本机锁定2.6.2为准。猜测旧manual_training_and_inference.md链接404，没有将该链接作证据。工程动作是严格架构适配和原reader轴顺序核验，性能效果仍未知，未开展全量查新或将master文档变化当成本机升级。
+
+## 2026-10-09 · WO-017数据格式核查
+
+定向阅读[官方Slicer .seg.nrrd规格](https://slicer.readthedocs.io/en/latest/developer_guide/modules/segmentations.html)Image data/Metadata段，核对层轴、空单体素、reference extent offset和LabelValue。用于约束mask/影像网格解析；实际两例重采样差异仍须工程验证，不从文档推断其临床标签正确性。未阅读新论文，没有重复全量查新。

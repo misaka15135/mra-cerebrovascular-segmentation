@@ -30,3 +30,18 @@ human_review_status默认unreviewed；只有真实复核证据才可改值，自
 ## 协作与预算
 
 通过tools/work_orders.py原子认领，单owner独占上述路径；共享研究状态须持coordinator锁。首轮CPU单实例，目标峰值RAM小于8GB，D盘至少30GiB余量。长任务记录PID、日志、进度和预算，下一轮接续而非重复启动。单例超过预算或不能确定配对立即登记，避免批量盲跑。缺少专家复核只阻塞受影响数据的训练就绪，仍可完成有证据的工程登记。
+
+## 首轮登记与接续入口
+
+2026-10-09初始registry已包含198资产/329命名版本；这是资产索引，不是患者计数。两个实际病例在严格WO-005门槛下均需复核，未生成新代理覆盖，不结done。
+
+```powershell
+$env:PYTHONPATH='src'
+$env:PYTHONIOENCODING='utf-8'
+.venv\Scripts\python.exe -m mra.data.corpus_projection init --owner <本轮owner> --manifest artifacts/WO-003/initial/manifest.json --schema configs/labels/legacy41_v1.json --projection-policy configs/labels/projection_v1.json --policy configs/labels/corpus_projection_policy.json --output artifacts/WO-017/<新的run-id>
+.venv\Scripts\python.exe -m mra.data.corpus_projection process --owner <本轮owner> --manifest artifacts/WO-003/initial/manifest.json --schema configs/labels/legacy41_v1.json --projection-policy configs/labels/projection_v1.json --policy configs/labels/corpus_projection_policy.json --output artifacts/WO-017/<run-id> --source <明确source_path> --source <另一个source_path>
+```
+
+已存在registry只有输入/配置/实现/环境及快照hash全部一致时才允许接续pending病例，单批最多2例。已有attempt或running目录不能覆盖；锁无自动过期。实现/规则修改必须新建版本，保留并显式引用历史证据，不能把历史拒绝改成通过。
+
+下一增量：区分完整物理配对与逐曲线mask覆盖；在独立版本上验证原mask网格代理投影和标签/coverage到影像网格的最近邻转换。先用合成非整数crop、轴间距/旋转和局部曲线越界验证，不凭本次病例结果调阈值。7002的3个顶点不在mask与PDH5T的非整数重采样分别登记，不统一判人工错误；不盲目将所有门槛改成True。保持未复核、未知、冲突及排除区域的合同。

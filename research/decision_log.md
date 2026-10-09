@@ -77,3 +77,11 @@ WO-004结单范围明确为标签后端及单例试点，新增WO-017承接全�
 保持原patch/spacing/normalization、关闭TTA（原部署配置已关闭），CPU累积、GPU单tile，避免8GB机器大logits驻留。Windows SimpleITK中文路径失败后，采用经输入hash核对的私有本地ASCII暂存和官方reader/writer；不自行换轴或把方向矩阵丢弃，不上传数据。7001使用既有MRB interpTOF导出，原训练成员关系未知，只作工程闭环，不作独立测试。
 
 旧M2/M3/M4按原源码/部署参数运行，spacing-scaled x_mm、gated左右与全局voxel传播的已知风险作为基线局限保留；另输出完整RAS坐标便于后续修正。避免在复现阶段悄悄换成新的组件保护、截断阈值或学习新参数。适配结果可核查产物后才能结单，未生成新准确率。
+
+## DEC-016 · 2026-10-09 · 全语料门槛与负结果接续
+
+198资产/329命名版本只作为工程registry，患者身份与独立数量null；主候选优先newVesNet/VN_skel，alternative登记pending而非重复患者。TOF_isotropic影像角色只在唯一名称和MRML Volume/name一致且无其他影像候选时补充，保留原manifest与自动工程审核类型，不冒称专家复核。
+
+7002整数crop无损，只有3/12819参考顶点不在mask；PDH5T非整数网格重采样330054→329316，曲线mask采样变化且27/18618顶点不在原mask。两例都被原严格门槛拒绝，本轮不生成proxy、不改历史report。它们说明全点覆盖与体素数不变的单例条件不能直接当全语料通用证据，不证明人工标注错误或新精度下降。
+
+下一有界增量在新版本验证：完整物理配对为独立门槛，逐曲线覆盖继续产生保守排除；探索在原mask网格投影、再将target/coverage/conflict同步nearest转换至影像网格，保留-100和未知语义。先合成非整数crop、非等距与旋转、局部越界、邻近不连通例，不凭本次病例选择放宽阈值。源/规则/实现hash变更需新registry并显式引用旧证据，不能静默重写或重跑已存在attempt。WO-017保持未完成、WO-007仍等待冻结清单。

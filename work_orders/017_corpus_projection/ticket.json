@@ -2,11 +2,14 @@
   "schema_version": 1,
   "id": "WO-017",
   "title": "全语料空间配对、代理覆盖与曲线排除登记",
-  "status": "todo",
+  "status": "ready",
   "priority": 0,
   "role": "data_geometry",
   "owner": null,
-  "dependencies": ["WO-004", "WO-005"],
+  "dependencies": [
+    "WO-004",
+    "WO-005"
+  ],
   "write_paths": [
     "src/mra/data/corpus_projection.py",
     "configs/labels/corpus_projection_policy.json",
@@ -14,6 +17,20 @@
     "artifacts/WO-017/"
   ],
   "resource": "cpu_corpus_projection",
-  "evidence": "",
-  "blocker": ""
+  "evidence": "artifacts/WO-017/20261009-0659-pilot/pilot_review.json",
+  "blocker": "",
+  "progress": {
+    "registry_asset_rows": 198,
+    "named_pair_versions": 329,
+    "initial_backend_tests": "45_passed_total",
+    "actual_cases_attempted": 2,
+    "geometry_requires_review": 2,
+    "new_proxy_volumes_generated": 0,
+    "pending_primary_candidates": 175,
+    "ambiguous_image_mask_assets": 2,
+    "no_semantic_reference_assets": 19,
+    "training_ready": false,
+    "next": "separate_physical_pairing_from_curve_coverage_and_validate_noninteger_resampling_in_new_version"
+  },
+  "updated_utc": "2026-10-09T00:34:49.130203+00:00"
 }
