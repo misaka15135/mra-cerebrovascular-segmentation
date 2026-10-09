@@ -22,18 +22,18 @@
     "configs/labels/grid_proxy_v1p1.json"
   ],
   "resource": "cpu_corpus_projection",
-  "evidence": "artifacts/WO-017/20261009-1736-cohort/completion_evidence.json",
+  "evidence": "artifacts/WO-017/20261009-1836-cohort/completion_evidence.json",
   "blocker": "",
   "progress": {
     "registry_asset_rows": 198,
     "named_pair_versions": 329,
     "backend_tests": "61_passed_total",
-    "primary_cases_attempted": 116,
-    "proxy_primary_cases_unreviewed": 116,
-    "pending_primary_candidates": 61,
+    "primary_cases_attempted": 136,
+    "proxy_primary_cases_unreviewed": 136,
+    "pending_primary_candidates": 41,
     "ambiguous_image_mask_assets": 2,
     "no_semantic_reference_assets": 19,
-    "new_local_nifti_files_this_registry": 2968,
+    "new_local_nifti_files_this_registry": 3488,
     "referenced_old_proxy_fields": 48,
     "new_curve_projection_cases_this_round": 20,
     "cached_projection_reuse_cases_this_round": 0,
@@ -61,7 +61,7 @@
         "all_corpus_completed": false
       }
     },
-    "last_increment_evidence": "artifacts/WO-017/20261009-1736-cohort/completion_evidence.json",
+    "last_increment_evidence": "artifacts/WO-017/20261009-1836-cohort/completion_evidence.json",
     "new_local_nifti_files_this_round": 520,
     "duplicate_content_audit": {
       "same_basename_pairs_audited": 4,
@@ -115,7 +115,25 @@
       "evidence": "artifacts/WO-017/20261009-1736-cohort/identity_metadata_review_v2.json",
       "component_evidence": "artifacts/WO-017/20261009-1736-cohort/constraint_components_review.json",
       "production_split_ready": false
+    },
+    "exact_content_census": {
+      "asset_index_rows": 198,
+      "mrb_images": 179,
+      "verified_complete_fingerprints": 20,
+      "reused_seed_fingerprints": 8,
+      "new_complete_fingerprints": 12,
+      "pending_mrb_fingerprints": 159,
+      "unsupported_nifti_identity_backend": 19,
+      "equal_content_groups": 4,
+      "audit_checks": 19,
+      "verification_checks": 19,
+      "three_actual_types_full_array_sha_verified": true,
+      "all_checks_passed": true,
+      "independent_patient_count": null,
+      "evidence": "artifacts/WO-017/20261009-1836-cohort/content_fingerprints.json",
+      "verification": "artifacts/WO-017/20261009-1836-cohort/content_verification_review.json",
+      "production_split_ready": false
     }
   },
-  "updated_utc": "2026-10-09T10:17:10.520323+00:00"
+  "updated_utc": "2026-10-09T11:20:48.241901+00:00"
 }

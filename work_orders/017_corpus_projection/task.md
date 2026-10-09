@@ -61,7 +61,7 @@ CLI为`.venv/Scripts/python.exe -m mra.data.grid_proxy --owner <持WO-017锁的o
 
 ## 当前可接续入口 · corpus-v2（2026-10-09 09时）
 
-冻结输出`artifacts/WO-017/20261009-0940-native-registry/`，截至2026-10-09 18时当前116主候选unreviewed、61 pending、2角色歧义、19无语义参考；逐轮证据见log.md和ticket.json。不要重建这个registry或重跑既有病例；先按开工规则持WO-017/heartbeat锁、读registry和PID。实现/输入及冻结引用hash必须一致，可直接接续：
+冻结输出`artifacts/WO-017/20261009-0940-native-registry/`，截至2026-10-09 19时当前136主候选unreviewed、41 pending、2角色歧义、19无语义参考；逐轮证据见log.md和ticket.json。不要重建这个registry或重跑既有病例；先按开工规则持WO-017/heartbeat锁、读registry和PID。实现/输入及冻结引用hash必须一致，可直接接续：
 
 ```powershell
 $env:PYTHONPATH='src'
@@ -72,3 +72,11 @@ $env:PYTHONIOENCODING='utf-8'
 每批≤2，串行CPU阶段≤600秒/RSS≤8GiB/D盘≥30GiB，新attempt不得覆盖；snapshot/reference变化只报错，不能自动强抢或修改快照。geometry严格diagnostic的exit1只有在完整report/manifest且无预算停止时可进入独立native重读核验，不伪称strict passed。已引用的两例新目录只有2个binary mask，其24代理字段由field_references绑定旧路径/hash/执行版本；新病例默认本地26文件。全部field/mask hash由validate_native_success核验。状态保持未复核、未选半径、未就绪。
 
 先完成主候选再实现/登记alternative和2例角色歧义，不能把329版本索引当329个患者或全部完成。证据final_review.json；全部源/命令/PID/阶段预算/hash在run_manifest、registry/attempts和case/process中。当前实现提交906d0aa，Git Windows换行物化在registry冻结前完成，后续仅文本更新保持接续源hash。
+
+## 内容身份索引接续交接 · 2026-10-09第十一增量
+
+artifacts/WO-017/20261009-1836-cohort/content_fingerprints.json是独立内容索引：198行中20份MRB完整指纹已核验（8旧结果重验包SHA/引用、12新解码），159 MRB pending、19独立NIfTI身份后端未实现。不是新患者数或corpus-v2标签状态；主候选和内容检查的pending必须分开记录。
+
+先按本工单接续标签主候选，同时可将有界内容解码排在其最终复核之后串行进行。下一owner须在新执行版本/新目录实现显式prior-index迁移：保留每行及失败，按pending选择小批量，缓存须重验完整source/member/decoder/几何依赖/实际软件版本；不能原样重跑本轮一次性content_audit.py或重复已解码12例，不改corpus-v2冻结实现/config。当前8MiB块stream helper以完整SHA绑定，三种真实标量独立全数组回读通过；read_level/2公开快照/118软件版本在组合证据。
+
+CRC+size在已知四对中漏掉7126/7127，不是排除重复的过滤器，CRC一致也不是完整内容证明。已认证4组必须同split，affine差异不解除约束，不融合标注；不同完整hash/组件仍不证明不同患者。WO-007继承所有适用影像/版本/patch的must-link闭包，再核实身份作用域。NIfTI未参与时保留无语义/后端状态，不作背景、不统一阻塞已有MRB监督。研究解释见research/20261009_content_identity_audit.md、DEC-026。

@@ -66,3 +66,6 @@
 
 2026-10-09第十增量：WO-017第十增量：冻结v2接续20主候选，selected={'proxy_generated_unreviewed': 20}，新增520个NIfTI；累计116主候选unreviewed、61 pending；90项最终核验通过，保留2角色歧义/19无语义参考与4组同内容拆分约束。179 MRB场景/TOF头身份元数据审计未检出所识别的身份字段，独立患者数仍null；18项元数据合同及19项传递约束检查通过。198资产形成194暂定约束组件，不是194患者，未赋split或合并标注；DEC-025、research/20261009_patient_grouping_audit.md。证据artifacts/WO-017/20261009-1736-cohort/completion_evidence.json；已有训练数据存在，未训练或产生新准确率。
 WO-007接入must-link传递闭包守卫并扩展全语料影像内容去重；临床患者作用域/匿名对应关系未核实前，不同文件或约束组件不自动成为不同患者。元数据审计只覆盖所选179场景/TOF头，不是所有材料全局身份缺失证明。保留test10/held-out17回归用途、版本独立与已有监督可用性。
+
+2026-10-09第十一增量：WO-017第十一增量：冻结v2接续20主候选，selected={'proxy_generated_unreviewed': 20}，新增520个NIfTI；累计136主候选unreviewed、41 pending，90项最终核验通过。完整体素指纹索引20/179（8旧缓存经包SHA重验、12新流式解码，四来源各3）；159 MRB pending、19 NIfTI内容后端未实现。CRC+size筛查只找回4对既有同内容中的2对，不能据CRC不同放行独立划分。内容审计19项/复核19项通过，3种真实标量type全数组SHA一致；4组同内容，患者数/split仍null。DEC-026、research/20261009_content_identity_audit.md；证据artifacts/WO-017/20261009-1836-cohort/completion_evidence.json。未训练或产生新准确率。
+WO-007的同内容筛查不能以CRC/包hash不同为独立患者证据；完整decoded-byte/type/endian/shape指纹与患者作用域分开。内容索引可交接后续实现新版本接续：按pending选择小批量、重验缓存source/member/decoder依赖，不原样重跑本轮一次性runner。保留原四约束，NIfTI身份后端缺口不抹去既有MRB标注数据或统一阻塞其弱监督可行性。

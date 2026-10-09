@@ -1063,6 +1063,128 @@
         "No allocation or annotation merge; patient mapping/acquisition aliases remain unresolved.",
         "Artifact-only guard, not integrated into production split writer."
       ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "seed": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1836-cohort/",
+      "label_version": "mra-legacy41-compatible-v1",
+      "id": "EXP-027",
+      "title": "冻结corpus-v2二十主候选接续和40mask完整核验",
+      "dataset": [
+        "Fudan82_usable/7098_TOF.mrb",
+        "Fudan82_usable/7099_TOF.mrb",
+        "Fudan82_usable/7100_TOF.mrb",
+        "Fudan82_usable/7101_TOF.mrb",
+        "Fudan82_usable/7103_TOF.mrb",
+        "Fudan82_usable/7104_TOF.mrb",
+        "Fudan82_usable/7105_TOF.mrb",
+        "Fudan82_usable/7106_TOF.mrb",
+        "Fudan82_usable/7107_TOF.mrb",
+        "Fudan82_usable/7108_TOF.mrb",
+        "Data0713_116/label_data4train/7156_TOF.mrb",
+        "Data0713_116/label_data4train/7157_TOF.mrb",
+        "Data0713_116/label_data4train/7158_TOF.mrb",
+        "Data0713_116/label_data4train/7159_TOF.mrb",
+        "Data0713_116/label_data4train/7160_TOF.mrb",
+        "Data0713_116/label_data4train/7161_TOF.mrb",
+        "Data0713_116/label_data4train/7162_TOF.mrb",
+        "Data0713_116/label_data4train/7163_TOF.mrb",
+        "Data0713_116/label_data4train/7164_TOF.mrb",
+        "Data0713_116/label_data4train/7165_TOF.mrb"
+      ],
+      "policy_version": "mra-corpus-projection-v2/native-mask-grid-v1.1/projection-v1.2",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1836-cohort/run_cohort.py; queued run_followup.py",
+      "run_manifest": "artifacts/WO-017/20261009-1836-cohort/cohort_manifest.json",
+      "verification": "artifacts/WO-017/20261009-1836-cohort/final_review.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "selected_statuses": {
+          "proxy_generated_unreviewed": 20
+        },
+        "registry_statuses": {
+          "proxy_generated_unreviewed": 136,
+          "pending": 41,
+          "ambiguous_or_missing_image_mask": 2,
+          "no_semantic_reference": 19
+        },
+        "new_files": 520,
+        "checks": 90
+      },
+      "limitations": [
+        "Primary/alternative inventory incomplete and unreviewed.",
+        "No radius/split/model selected; no patient independence claim."
+      ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "seed": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1836-cohort/",
+      "label_version": "mra-legacy41-compatible-v1",
+      "id": "EXP-028",
+      "title": "179 TOF成员CRC负面诊断与20完整指纹有界内容索引",
+      "dataset": [
+        "Fudan82_usable/7001_TOF.mrb",
+        "Fudan82_usable/7002_TOF.mrb",
+        "Fudan82_usable/7003_TOF.mrb",
+        "Fudan82_usable/7126_TOF.mrb",
+        "Fudan82_usable/7127_TOF.mrb",
+        "Fudan82_usable/7128_TOF.mrb",
+        "Fudan82_usable/7142_TOF.mrb",
+        "Data0713_116/label_data4train/7011_TOF.mrb",
+        "Data0713_116/label_data4train/7012_TOF.mrb",
+        "Data0713_116/label_data4train/7013_TOF.mrb",
+        "Data0713_116/label_data4train/7126_TOF.mrb",
+        "Data0713_116/label_data4train/7127_TOF.mrb",
+        "Data0713_116/label_data4train/7128_TOF.mrb",
+        "Data0713_116/label_data4train/7142_TOF.mrb",
+        "Data0713_116/label_data4tst/1000002772_TOF_TOF.mrb",
+        "Data0713_116/label_data4tst/1000023178_TOF_TOF.mrb",
+        "Data0713_116/label_data4tst/1000036398_TOF_TOF.mrb",
+        "Data0713_116/onlytof_data/PDH5T/PDH5T0001_TOF.mrb",
+        "Data0713_116/onlytof_data/PDH5T/PDH5T0002_TOF_llx.mrb",
+        "Data0713_116/onlytof_data/PDH5T/PDH5T0003_TOF_test.mrb"
+      ],
+      "policy_version": "artifact-only initial content cache; unchanged1142 stream fingerprint, no normalization",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1836-cohort/run_content_audit.py; queued run_content_verification.py",
+      "run_manifest": "artifacts/WO-017/20261009-1836-cohort/content_audit_process_manifest.json",
+      "verification": "artifacts/WO-017/20261009-1836-cohort/content_verification_review.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "counts": {
+          "new_complete_fingerprint_verified_source": 12,
+          "pending": 159,
+          "reused_complete_fingerprint_verified_source": 8,
+          "unsupported_standalone_nifti_identity_backend": 19
+        },
+        "equal_content_groups": 4,
+        "audit_checks": 19,
+        "verification_checks": 19,
+        "new_fingerprints": 12,
+        "seed_reused": 8,
+        "full_array_numeric_types": 3,
+        "audit_seconds": 63.25,
+        "audit_peak_rss_bytes": 75427840,
+        "verification_seconds": 7.157000000006519,
+        "verification_peak_rss_bytes": 1870622720
+      },
+      "limitations": [
+        "20 complete decoded fingerprints, not all179 MRB or198 assets deduplicated.",
+        "Different decoded hashes do not establish different patients; resampling/endian/type changes not numerically normalized.",
+        "CRC/size is a candidate only and misses at least two known equal-content pairs here.",
+        "Existing four constraints retained; no frozen source/registry/config altered or annotation merged.",
+        "19 standalone NIfTI remain identity-backend unsupported, not missing training data or semantic background.",
+        "Only three new-image payloads independently decoded in full; remaining complete fingerprints use unchanged previously tested stream backend.",
+        "Twenty assets fingerprinted, 159 pending and19 NIfTI backend unsupported; no clinical or patient independence inference."
+      ]
     }
   ]
 }
