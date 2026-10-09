@@ -428,6 +428,125 @@
         "Forty-channel permutation alone is not evidence that RSAT or unpaired classes have valid mirrored anatomical semantics.",
         "No clinical data transformed; later model experiments must be same split/backbone/budget."
       ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1344-cohort/",
+      "label_version": "mra-legacy41-compatible-v1",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "selected_statuses": {
+          "proxy_generated_unreviewed": 20
+        },
+        "registry_statuses": {
+          "proxy_generated_unreviewed": 56,
+          "pending": 121,
+          "ambiguous_or_missing_image_mask": 2,
+          "no_semantic_reference": 19
+        },
+        "new_files": 520,
+        "checks": 90
+      },
+      "id": "EXP-018",
+      "title": "冻结corpus-v2二十主候选接续",
+      "dataset": [
+        "Fudan82_usable/7047_TOF.mrb",
+        "Fudan82_usable/7049_TOF.mrb",
+        "Fudan82_usable/7050_TOF.mrb",
+        "Fudan82_usable/7051_TOF.mrb",
+        "Fudan82_usable/7052_TOF.mrb",
+        "Fudan82_usable/7053_TOF.mrb",
+        "Fudan82_usable/7054_TOF.mrb",
+        "Fudan82_usable/7055_TOF.mrb",
+        "Fudan82_usable/7056_TOF.mrb",
+        "Fudan82_usable/7057_TOF.mrb",
+        "Data0713_116/label_data4train/7029_TOF.mrb",
+        "Data0713_116/label_data4train/7030_TOF.mrb",
+        "Data0713_116/label_data4train/7032_TOF.mrb",
+        "Data0713_116/label_data4train/7033_TOF.mrb",
+        "Data0713_116/label_data4train/7034_TOF.mrb",
+        "Data0713_116/label_data4train/7035_TOF.mrb",
+        "Data0713_116/label_data4train/7036_TOF.mrb",
+        "Data0713_116/label_data4train/7037_TOF.mrb",
+        "Data0713_116/label_data4train/7121_TOF.mrb",
+        "Data0713_116/label_data4train/7122_TOF.mrb"
+      ],
+      "seed": null,
+      "policy_version": "mra-corpus-projection-v2/native-mask-grid-v1.1/projection-v1.2",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1344-cohort/run_cohort.py; queued run_followup.py review",
+      "run_manifest": "artifacts/WO-017/20261009-1344-cohort/cohort_manifest.json",
+      "verification": "artifacts/WO-017/20261009-1344-cohort/final_review.json",
+      "limitations": [
+        "Primary/alternative engineering inventory remains incomplete and unreviewed.",
+        "7056 engineering only; no tuning or independent-test claim."
+      ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1344-cohort/",
+      "label_version": "mra-legacy41-compatible-v1",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "checks": 21,
+        "raw_CE_all_ignored_is_NaN": true,
+        "raw_compound_all_ignored": -1.0,
+        "guarded_all_ignored": -0.0,
+        "nonempty_loss": 3.4413626845857515,
+        "all_40_dice": -0.8713211404175976,
+        "drop_channel0_dice": -0.881166237329557,
+        "ACOMM_dice": 0.48736236085118034
+      },
+      "id": "EXP-019",
+      "title": "40语义通道masked损失、空病例与梯度合同",
+      "dataset": "synthetic float64 CPU logits/masks and existing41-name schema",
+      "seed": 20261009,
+      "policy_version": "artifact-only contract; no background automatically inserted",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1344-cohort/masked_loss_probe.py via 600sec/8GiB stage",
+      "run_manifest": "artifacts/WO-017/20261009-1344-cohort/masked_loss_process.json",
+      "verification": "artifacts/WO-017/20261009-1344-cohort/masked_loss_review.json",
+      "limitations": [
+        "Alternative future voxel head with background needs a distinct mapping; old channel0 is ACOMM.",
+        "RSAT review flag retained; no clinical name correction or release of review-required labels.",
+        "No optimizer steps, clinical training, topology loss or patient split.",
+        "All-ignore branch tested CPU float64; AMP/deep supervision/DDP/optimizer skip semantics remain future acceptance."
+      ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1344-cohort/",
+      "label_version": "mra-legacy41-compatible-v1",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "checks": 3,
+        "zero_gradient_decay_delta": 0.0010000000000000009,
+        "zero_gradient_momentum_delta": 0.006700582446581116
+      },
+      "id": "EXP-020",
+      "title": "全空监督AdamW零梯度与显式skip的标量诊断",
+      "dataset": "one synthetic scalar; no clinical model",
+      "seed": null,
+      "policy_version": "artifact-only empty optimizer guard contract",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1344-cohort/empty_optimizer_probe.py via 600sec/8GiB stage",
+      "run_manifest": "artifacts/WO-017/20261009-1344-cohort/empty_optimizer_process.json",
+      "verification": "artifacts/WO-017/20261009-1344-cohort/empty_optimizer_review.json",
+      "source_provenance_correction": "artifacts/WO-017/20261009-1344-cohort/empty_optimizer_source_review.json",
+      "limitations": [
+        "Three synthetic scalar optimizer steps, no clinical/model training.",
+        "AMP scaler/scheduler/DDP skip scheduling remains unimplemented; must define before production.",
+        "A differentiable zero loss alone does not authorize calling optimizer.step for an all-ignored batch."
+      ]
     }
   ]
 }

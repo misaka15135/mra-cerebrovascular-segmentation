@@ -22,20 +22,20 @@
     "configs/labels/grid_proxy_v1p1.json"
   ],
   "resource": "cpu_corpus_projection",
-  "evidence": "artifacts/WO-017/20261009-1243-cohort/completion_evidence.json",
+  "evidence": "artifacts/WO-017/20261009-1344-cohort/completion_evidence.json",
   "blocker": "",
   "progress": {
     "registry_asset_rows": 198,
     "named_pair_versions": 329,
     "backend_tests": "61_passed_total",
-    "primary_cases_attempted": 36,
-    "proxy_primary_cases_unreviewed": 36,
-    "pending_primary_candidates": 141,
+    "primary_cases_attempted": 56,
+    "proxy_primary_cases_unreviewed": 56,
+    "pending_primary_candidates": 121,
     "ambiguous_image_mask_assets": 2,
     "no_semantic_reference_assets": 19,
-    "new_local_nifti_files_this_registry": 888,
+    "new_local_nifti_files_this_registry": 1408,
     "referenced_old_proxy_fields": 48,
-    "new_curve_projection_cases_this_round": 16,
+    "new_curve_projection_cases_this_round": 20,
     "cached_projection_reuse_cases_this_round": 0,
     "training_ready": false,
     "next": "resume_frozen_v2_pending_cases_in_bounded_batches_then_register_alternatives_and_role_ambiguities",
@@ -61,8 +61,8 @@
         "all_corpus_completed": false
       }
     },
-    "last_increment_evidence": "artifacts/WO-017/20261009-1243-cohort/completion_evidence.json",
-    "new_local_nifti_files_this_round": 416,
+    "last_increment_evidence": "artifacts/WO-017/20261009-1344-cohort/completion_evidence.json",
+    "new_local_nifti_files_this_round": 520,
     "duplicate_content_audit": {
       "same_basename_pairs_audited": 4,
       "exact_same_physical_image_pairs": 2,
@@ -76,7 +76,19 @@
       "all_passed": true,
       "production_ready": false,
       "evidence": "artifacts/WO-017/20261009-1243-cohort/mirror_contract_review.json"
+    },
+    "masked_loss_contract_probe": {
+      "checks": 21,
+      "all_passed": true,
+      "production_ready": false,
+      "evidence": "artifacts/WO-017/20261009-1344-cohort/masked_loss_review.json"
+    },
+    "empty_optimizer_probe": {
+      "checks": 3,
+      "all_passed": true,
+      "production_ready": false,
+      "evidence": "artifacts/WO-017/20261009-1344-cohort/empty_optimizer_source_review.json"
     }
   },
-  "updated_utc": "2026-10-09T05:14:42.630348+00:00"
+  "updated_utc": "2026-10-09T06:21:21.943127+00:00"
 }

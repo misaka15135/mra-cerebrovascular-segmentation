@@ -56,3 +56,5 @@
 2026-10-09第五增量：017累计20主候选proxy未复核、157待处理；四组同名影像审计得4对同影像内容候选（2对物理矩阵精确相同），作为007泄漏绑组证据，不认定患者独立数。已有训练标注可用；弱监督训练范围验收见05_data_readiness.md，无需先补齐全部人工密集多类真值。017仍需完成剩余状态清单，未提前解除训练依赖。
 
 2026-10-09第六增量：WO-017第六增量：冻结v2接续16主候选，selected={'proxy_generated_unreviewed': 16}，新增416个NIfTI；累计36主候选unreviewed、141 pending；74项最终核验通过，保留2角色歧义/19无语义参考及原4组同内容泄漏约束。14项命名左右镜像合成检查通过，默认关闭镜像增强/TTA，研究依据见research/20261009_mirror_augmentation_audit.md；没有生产增强、训练或新准确率。证据artifacts/WO-017/20261009-1243-cohort/completion_evidence.json。
+
+2026-10-09第七增量：WO-017第七增量：冻结v2接续20主候选，selected={'proxy_generated_unreviewed': 20}，新增520个NIfTI；累计56主候选unreviewed、121 pending；90项最终核验通过，保留2角色歧义/19无语义参考与4组原同内容泄漏约束。21项masked标签/梯度/空输入检查、3项空optimizer检查通过，旧model0=ACOMM及全空batch跳过更新要求已记录DEC-022，尚未接入生产。研究依据research/20261009_masked_loss_audit.md，证据artifacts/WO-017/20261009-1344-cohort/completion_evidence.json；未训练或产生新准确率。

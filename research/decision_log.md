@@ -121,3 +121,9 @@ target/coverage/conflict/excluded使用同一最近源索引，域外target保�
 采用默认关闭训练镜像及推理mirror TTA，原因是现有41类含明确左右名，而普通torch.flip不交换类别、斜切数组轴不等于患者RAS左右轴。被动数组/affine重排保持患者坐标和标签不变；积极RAS镜像须物理重采样及明确双侧类别映射，TTA还需逆通道置换。14项合成检查通过只确认合同，未转换临床影像或实现生产增强。17双侧名称配对由字典枚举，RSAT/OTS/grid/未知明确拒绝，未配对类别不推断中线或临床含义。
 
 原文选段与本机源码SHA见research/20261009_mirror_augmentation_audit.md。WO-009/010/012待WO-007后以相同split/backbone/seed/预算消融；不因选段代码推断挑战训练设置或声称精度提升。冻结源、环境、半径和先前4对同影像泄漏约束不改。
+
+## DEC-022 · 2026-10-09 · 显式语义通道与空监督更新合同
+
+旧40语义头的model0为ACOMM，采用显式legacy→model映射和包含该类的Dice合同；若WO-012新头引入背景，另立映射并再决定do_bg，不直接沿用旧字典或nnU-Net参数习惯。21合成检查确认ignore位置零梯度、padding/空病例分母不扰动；原CE全空NaN和组合Dice常数-1保留，guard不是生产trainer已完成。RSAT原名及review flag保留，不自动释放或改标签。
+
+3标量AdamW检查证明可微0不等于不更新：衰减/历史动量仍改参数。后续WO-012遇全空batch须显式跳过更新并定义AMP/scheduler/DDP计步，深监督各尺度需共享覆盖/排除合同。先masked DiceCE再WO-013拓扑项，依赖保持。来源阅读更正、SHA及实测见research/20261009_masked_loss_audit.md；没有新临床训练、阈值或准确率。

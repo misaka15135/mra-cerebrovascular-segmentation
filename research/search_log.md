@@ -39,3 +39,7 @@
 ## 2026-10-09 12时 · 命名类别镜像核查
 
 完整读取官方固定提交NoMirroring小文件与本机batchgeneratorsv2 0.3.6镜像方法；原始来源链接/SHA/范围见research/20261009_mirror_augmentation_audit.md。14项合成合同检查通过：普通flip不换类，被动重排与积极RAS镜像不同，斜切数组轴不是患者左右轴。该选段阅读不证明官方所有训练设置，也不是论文全文；未升级环境或重复每周查新。默认为关闭镜像及mirror TTA，后续WO-009/010/012同预算消融须完整物理和类别逆映射。未进行临床影像增强或训练。
+
+## 2026-10-09 13时 · 稀疏loss与空batch核查
+
+读取PyTorch2.3官方CE整数/ignore公式及本机nnunet2.6.2 loss选段，21项合成映射/零梯度/空输入/Dice分母核验通过。AdamW文档网页访问Internal Error，改读官方v2.3.1源码算法和single-tensor选段及本机源码，3标量optimizer检查通过；阅读层级/SHA/出处更正在research/20261009_masked_loss_audit.md及source_review。空batch不能只返回0后继续optimizer.step；旧model0为ACOMM，不按背景忽略。未训练、升级依赖或重复每周查新，生产AMP/DDP/deep-supervision待验收。
