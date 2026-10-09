@@ -47,3 +47,7 @@
 ## 2026-10-09 14时 · 深监督稀疏标签合同
 
 本机batchgenerators0.3.6 transform/nnunet2.6.2 wrapper小文件全读，trainer权重/scale选段；PyTorch2.3 interpolate网页Internal Error，改读官方v2.3.1 functional interpolate说明及本机说明。22项合成检查包含nearest-exact细支相位、排除标记遗漏、分类线性插值、保守整数块合同和zip不等长；来源/SHA/范围见20261009_deep_supervision_audit.md。第一弱监督体素baseline规划全分辨率loss，深监督同骨干并记录aux成本后独立消融。未阅读全文或训练、未升级/重复周查新，不由合成结果断言临床提升。
+
+## 2026-10-09 · 输入来源与重采样模块定向核查
+
+只读179 MRB场景/TOF头、四包SHA样本及198来源补充；固定Slicer v5.12.4参数XML全文、C++63–181行选段，官方Volumes概览/信息/显示选段及短Resample文档，未编译/运行模块、未全文论文或重复周查新。两网页web工具可读、urllib下载403；固定XML/C++下载成功并存SHA，失败/阅读层级见artifacts/WO-017/20261009-1544-cohort/provenance_review.json。采集输入与kernel不因场景参数而认证；DEC-024对应WO-007来源冻结及WO-012同已存输入的model-grid消融，真实raw对照等待可对应采集来源。

@@ -701,6 +701,236 @@
         "Block affine is geometric cell-centre metadata, not equivalence to nearest representative or patient-coordinate inference.",
         "No GPU/AMP/DDP/optimizer or patient validation; fixed inactive-head weight policy is illustrative, not adopted."
       ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "seed": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1544-cohort/",
+      "label_version": "mra-legacy41-compatible-v1",
+      "id": "EXP-023",
+      "title": "冻结corpus-v2二十候选接续，保存回归/同内容隔离约束",
+      "dataset": [
+        "Fudan82_usable/7068_TOF.mrb",
+        "Fudan82_usable/7069_TOF.mrb",
+        "Fudan82_usable/7070_TOF.mrb",
+        "Fudan82_usable/7071_TOF.mrb",
+        "Fudan82_usable/7072_TOF.mrb",
+        "Fudan82_usable/7073_TOF.mrb",
+        "Fudan82_usable/7074_TOF.mrb",
+        "Fudan82_usable/7075_TOF.mrb",
+        "Fudan82_usable/7076_TOF.mrb",
+        "Fudan82_usable/7077_TOF.mrb",
+        "Data0713_116/label_data4train/7133_TOF.mrb",
+        "Data0713_116/label_data4train/7134_TOF.mrb",
+        "Data0713_116/label_data4train/7135_TOF.mrb",
+        "Data0713_116/label_data4train/7136_TOF.mrb",
+        "Data0713_116/label_data4train/7137_TOF.mrb",
+        "Data0713_116/label_data4train/7138_TOF.mrb",
+        "Data0713_116/label_data4train/7139_TOF.mrb",
+        "Data0713_116/label_data4train/7140_TOF.mrb",
+        "Data0713_116/label_data4train/7141_TOF.mrb",
+        "Data0713_116/label_data4train/7142_TOF.mrb"
+      ],
+      "policy_version": "mra-corpus-projection-v2/native-mask-grid-v1.1/projection-v1.2",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1544-cohort/run_cohort.py; queued run_followup.py review",
+      "run_manifest": "artifacts/WO-017/20261009-1544-cohort/cohort_manifest.json",
+      "verification": "artifacts/WO-017/20261009-1544-cohort/final_review.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "selected_statuses": {
+          "proxy_generated_unreviewed": 20
+        },
+        "registry_statuses": {
+          "proxy_generated_unreviewed": 96,
+          "pending": 81,
+          "ambiguous_or_missing_image_mask": 2,
+          "no_semantic_reference": 19
+        },
+        "new_files": 520,
+        "checks": 90
+      },
+      "limitations": [
+        "Primary/alternative engineering inventory remains incomplete and unreviewed.",
+        "Held-out engineering registration never selects model, radius or rule; same-content sources remain bound."
+      ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "seed": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1544-cohort/",
+      "label_version": "mra-legacy41-compatible-v1",
+      "id": "EXP-024",
+      "title": "179场景保存输入溯源与198资产来源补充",
+      "dataset": "179 existing MRB scene/header metadata plus 19 standalone NIfTI role entries; four complete bundle hash samples; parser synthetic guard cases",
+      "policy_version": "artifact-only read-only provenance census; raw/kernel verification remains false",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1544-cohort/run_provenance.py; provenance_index.py; provenance_geometry_check.py",
+      "run_manifest": "artifacts/WO-017/20261009-1544-cohort/provenance_process.json",
+      "verification": "artifacts/WO-017/20261009-1544-cohort/provenance_geometry_review.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "census_checks": 9,
+        "index_checks": 4,
+        "metadata_hash_checks": 184,
+        "input_kinds": {
+          "saved_interp_tof": 159,
+          "saved_tof_volume": 10,
+          "standalone_nifti_untraced": 19,
+          "saved_tof_isotropic": 10
+        },
+        "groups": {
+          "Data0713_116/label_data4train": {
+            "bundles": 77,
+            "images": 77,
+            "names": {
+              "interpTOF.nrrd": 77
+            },
+            "types": {
+              "float": 77
+            },
+            "shapes": {
+              "733x733x327": 76,
+              "800x800x328": 1
+            },
+            "spacing_mm_ranges": {
+              "min": [
+                0.300000011920928,
+                0.30000001192092757,
+                0.3000000119209276
+              ],
+              "max": [
+                0.30000001192093034,
+                0.3000000119209307,
+                0.3000000119209305
+              ]
+            },
+            "scenes": 77,
+            "bundles_with_linked_cli_parameters": 0,
+            "bundles_with_missing_input_records": 0,
+            "linked_cli_interpolation_counts": {},
+            "image_parent_transform_references": 0
+          },
+          "Data0713_116/label_data4tst": {
+            "bundles": 10,
+            "images": 10,
+            "names": {
+              "TOF.nrrd": 10
+            },
+            "types": {
+              "short": 6,
+              "unsigned short": 4
+            },
+            "shapes": {
+              "512x512x104": 3,
+              "516x640x104": 1,
+              "512x512x151": 1,
+              "512x512x112": 1,
+              "436x512x133": 3,
+              "512x512x136": 1
+            },
+            "spacing_mm_ranges": {
+              "min": [
+                0.3437500000000003,
+                0.3437500000000005,
+                0.5033324360847472
+              ],
+              "max": [
+                0.4688000082969667,
+                0.4688000082969668,
+                0.8000000119209298
+              ]
+            },
+            "scenes": 10,
+            "bundles_with_linked_cli_parameters": 0,
+            "bundles_with_missing_input_records": 0,
+            "linked_cli_interpolation_counts": {},
+            "image_parent_transform_references": 0
+          },
+          "Data0713_116/onlytof_data": {
+            "bundles": 10,
+            "images": 10,
+            "names": {
+              "TOF_isotropic.nrrd": 10
+            },
+            "types": {
+              "unsigned short": 10
+            },
+            "shapes": {
+              "668x768x301": 10
+            },
+            "spacing_mm_ranges": {
+              "min": [
+                0.29944017529487565,
+                0.29944017529487565,
+                0.29944017529487565
+              ],
+              "max": [
+                0.2994401752948763,
+                0.2994401752948763,
+                0.2994401752948763
+              ]
+            },
+            "scenes": 10,
+            "bundles_with_linked_cli_parameters": 2,
+            "bundles_with_missing_input_records": 2,
+            "linked_cli_interpolation_counts": {
+              "linear": 6
+            },
+            "image_parent_transform_references": 0
+          },
+          "Fudan82_usable": {
+            "bundles": 82,
+            "images": 82,
+            "names": {
+              "interpTOF.nrrd": 82
+            },
+            "types": {
+              "float": 82
+            },
+            "shapes": {
+              "733x733x327": 81,
+              "800x800x328": 1
+            },
+            "spacing_mm_ranges": {
+              "min": [
+                0.3000000119209282,
+                0.3000000119209282,
+                0.3000000119209276
+              ],
+              "max": [
+                0.3000000119209299,
+                0.30000001192093007,
+                0.3000000119209301
+              ]
+            },
+            "scenes": 82,
+            "bundles_with_linked_cli_parameters": 69,
+            "bundles_with_missing_input_records": 69,
+            "linked_cli_interpolation_counts": {
+              "hamming": 6906,
+              "linear": 24
+            },
+            "image_parent_transform_references": 0
+          }
+        },
+        "seconds": 12.452999999979511,
+        "peak_rss_bytes": 77430784
+      },
+      "limitations": [
+        "No DICOM-like filename does not exclude extensionless DICOM, a different folder, or missing acquisition source.",
+        "179 assets are not independent patients; no new split or expert truth.",
+        "Saved CLI parameters and IDs do not certify successful execution, provenance of the current output payload, or historical acquisition settings.",
+        "TOF.nrrd or unsigned short does not establish acquired-raw status; TOF_isotropic derivation also unverified.",
+        "Header affines are local RAS with no parent transform applied; use existing full geometry backend for actual world-space pairing.",
+        "No voxel payload comparison, interpolation equivalence, clinical model training, or inference here."
+      ]
     }
   ]
 }

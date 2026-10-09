@@ -133,3 +133,9 @@ target/coverage/conflict/excluded使用同一最近源索引，域外target保�
 采用WO-012首个弱监督体素baseline拟关闭深监督、保留全分辨率masked DiceCE；原因是实际nearest-exact只取代表点，22合成检查显示细支/排除可能因相位丢失，wrapper不等长可静默zip截短。不是证明深监督一般错误或临床精度下降，也未修改生产模型。未来同数据/split/backbone/seed的深监督配置需记录auxhead额外参数/资源，严格验证head/target/weights等长、各尺度支持/未知/冲突/排除和空head分母。
 
 保守cell-consensus只为artifact合同，完整同类覆盖才正监督、混合/部分覆盖或排除变ignore；非整除或fractional scale未实现，未当最佳方法。几何块中心与nearest代表点分开；model0=ACOMM合同不变。研究/SHA/实测见research/20261009_deep_supervision_audit.md，AMP/DDP与患者验证仍待验收；无临床训练或新准确率。
+
+## DEC-024 · 2026-10-09 · 保存网格与原始采集分开验收
+
+179场景/TOF头审计与198资产来源索引确认Fudan/旧train来源159份均为保存interpTOF；旧test/onlytof保存类型和网格不同，原采集到保存版本的可复现关系尚未认证。7001缺失输入节点的hamming参数不认证当年执行；未知kernel/原始采集状态保持null/false。WO-006工程实测范围仍为interp输入，既有监督不因采集追溯缺口统一阻塞。
+
+WO-007绑定来源索引并按患者/同内容组冻结；WO-012在同一已存输入上做model-grid最小消融，计划与强度统计只由开发数据取得，完整记录前后affine/插值/逆映射。真实raw/interp对照须取得可对应的原采集资料，禁止由降采样interp制造raw。来源分层不等于扫描仪域或患者独立；WO-014原始输入端到端宣称另验收。依据及固定公开源码SHA见research/20261009_input_provenance_audit.md；未改冻结源/标签/半径或训练。

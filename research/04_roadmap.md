@@ -60,3 +60,6 @@
 2026-10-09第七增量：WO-017第七增量：冻结v2接续20主候选，selected={'proxy_generated_unreviewed': 20}，新增520个NIfTI；累计56主候选unreviewed、121 pending；90项最终核验通过，保留2角色歧义/19无语义参考与4组原同内容泄漏约束。21项masked标签/梯度/空输入检查、3项空optimizer检查通过，旧model0=ACOMM及全空batch跳过更新要求已记录DEC-022，尚未接入生产。研究依据research/20261009_masked_loss_audit.md，证据artifacts/WO-017/20261009-1344-cohort/completion_evidence.json；未训练或产生新准确率。
 
 2026-10-09第八增量：WO-017第八增量：冻结v2接续20主候选，selected={'proxy_generated_unreviewed': 20}，新增520个NIfTI；累计76主候选unreviewed、101 pending；90项最终核验通过，保留2角色歧义/19无语义参考与4组原同内容泄漏约束。22项深监督/代表点/排除/多head合同合成检查通过，首个弱监督体素baseline拟只用全分辨率loss，深监督另作有预算记录的消融；DEC-023、research/20261009_deep_supervision_audit.md。证据artifacts/WO-017/20261009-1444-cohort/completion_evidence.json；未接入生产增强/损失或训练，无新准确率。
+
+2026-10-09第九增量：WO-017第九增量：冻结v2接续20主候选，selected={'proxy_generated_unreviewed': 20}，新增520个NIfTI；累计96主候选unreviewed、81 pending；90项最终核验通过，保留2角色歧义/19无语义参考与4组同内容拆分约束。179 MRB场景/TOF头来源审计、198资产补充索引完成：159份interp保存影像，采集原始性/实际kernel仍未认证；9审计/4索引/184头及hash补充检查通过。DEC-024、research/20261009_input_provenance_audit.md；证据artifacts/WO-017/20261009-1544-cohort/completion_evidence.json。既有训练数据存在，未训练或产生新准确率。
+原采集与保存网格分开验收：WO-006已有实测为interp输入工程闭环。WO-007须绑定198来源索引并冻结内容/患者组；WO-012的保存网格/model-grid处理对照使用同一已存影像、同监督/划分/骨干/seed，配置只由开发数据决定。真实raw/interp对照另需可对应采集原文件，不能降采样interp冒称raw；这不统一阻塞已有曲线/弱监督训练，具体消融见来源审计与DEC-024。

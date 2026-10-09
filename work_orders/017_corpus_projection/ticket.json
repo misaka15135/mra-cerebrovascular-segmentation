@@ -22,18 +22,18 @@
     "configs/labels/grid_proxy_v1p1.json"
   ],
   "resource": "cpu_corpus_projection",
-  "evidence": "artifacts/WO-017/20261009-1444-cohort/completion_evidence.json",
+  "evidence": "artifacts/WO-017/20261009-1544-cohort/completion_evidence.json",
   "blocker": "",
   "progress": {
     "registry_asset_rows": 198,
     "named_pair_versions": 329,
     "backend_tests": "61_passed_total",
-    "primary_cases_attempted": 76,
-    "proxy_primary_cases_unreviewed": 76,
-    "pending_primary_candidates": 101,
+    "primary_cases_attempted": 96,
+    "proxy_primary_cases_unreviewed": 96,
+    "pending_primary_candidates": 81,
     "ambiguous_image_mask_assets": 2,
     "no_semantic_reference_assets": 19,
-    "new_local_nifti_files_this_registry": 1928,
+    "new_local_nifti_files_this_registry": 2448,
     "referenced_old_proxy_fields": 48,
     "new_curve_projection_cases_this_round": 20,
     "cached_projection_reuse_cases_this_round": 0,
@@ -61,7 +61,7 @@
         "all_corpus_completed": false
       }
     },
-    "last_increment_evidence": "artifacts/WO-017/20261009-1444-cohort/completion_evidence.json",
+    "last_increment_evidence": "artifacts/WO-017/20261009-1544-cohort/completion_evidence.json",
     "new_local_nifti_files_this_round": 520,
     "duplicate_content_audit": {
       "same_basename_pairs_audited": 4,
@@ -95,7 +95,16 @@
       "production_ready": false,
       "first_weak_voxel_baseline_DS_planned": false,
       "evidence": "artifacts/WO-017/20261009-1444-cohort/deep_supervision_review.json"
+    },
+    "input_provenance_audit": {
+      "mrb_scene_headers": 179,
+      "asset_index_rows": 198,
+      "checks": 197,
+      "all_passed": true,
+      "original_acquisition_relationship_verified": false,
+      "evidence": "artifacts/WO-017/20261009-1544-cohort/input_provenance_index.json",
+      "geometry_evidence": "artifacts/WO-017/20261009-1544-cohort/provenance_geometry_review.json"
     }
   },
-  "updated_utc": "2026-10-09T07:23:54.446879+00:00"
+  "updated_utc": "2026-10-09T09:33:29.101482+00:00"
 }
