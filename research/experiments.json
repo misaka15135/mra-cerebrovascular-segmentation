@@ -931,6 +931,138 @@
         "Header affines are local RAS with no parent transform applied; use existing full geometry backend for actual world-space pairing.",
         "No voxel payload comparison, interpolation equivalence, clinical model training, or inference here."
       ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "seed": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1736-cohort/",
+      "label_version": "mra-legacy41-compatible-v1",
+      "id": "EXP-025",
+      "title": "冻结corpus-v2二十候选接续与40mask完整核验",
+      "dataset": [
+        "Fudan82_usable/7078_TOF.mrb",
+        "Fudan82_usable/7079_TOF.mrb",
+        "Fudan82_usable/7080_TOF.mrb",
+        "Fudan82_usable/7090_TOF.mrb",
+        "Fudan82_usable/7092_TOF.mrb",
+        "Fudan82_usable/7093_TOF.mrb",
+        "Fudan82_usable/7094_TOF.mrb",
+        "Fudan82_usable/7095_TOF.mrb",
+        "Fudan82_usable/7096_TOF.mrb",
+        "Fudan82_usable/7097_TOF.mrb",
+        "Data0713_116/label_data4train/7143_TOF.mrb",
+        "Data0713_116/label_data4train/7144_TOF.mrb",
+        "Data0713_116/label_data4train/7145_TOF.mrb",
+        "Data0713_116/label_data4train/7147_TOF.mrb",
+        "Data0713_116/label_data4train/7148_TOF.mrb",
+        "Data0713_116/label_data4train/7149_TOF.mrb",
+        "Data0713_116/label_data4train/7150_TOF.mrb",
+        "Data0713_116/label_data4train/7152_TOF.mrb",
+        "Data0713_116/label_data4train/7154_TOF.mrb",
+        "Data0713_116/label_data4train/7155_TOF.mrb"
+      ],
+      "policy_version": "mra-corpus-projection-v2/native-mask-grid-v1.1/projection-v1.2",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1736-cohort/run_cohort.py; queued run_followup.py review",
+      "run_manifest": "artifacts/WO-017/20261009-1736-cohort/cohort_manifest.json",
+      "verification": "artifacts/WO-017/20261009-1736-cohort/final_review.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "selected_statuses": {
+          "proxy_generated_unreviewed": 20
+        },
+        "registry_statuses": {
+          "proxy_generated_unreviewed": 116,
+          "pending": 61,
+          "ambiguous_or_missing_image_mask": 2,
+          "no_semantic_reference": 19
+        },
+        "new_files": 520,
+        "checks": 90
+      },
+      "limitations": [
+        "Primary/alternative engineering inventory remains incomplete/unreviewed.",
+        "No threshold/split/model selected; no patient independence claim."
+      ]
+    },
+    {
+      "ticket": "WO-017",
+      "patient_split_hash": null,
+      "model_weights": null,
+      "seed": null,
+      "status": "passed_engineering_unreviewed",
+      "output": "artifacts/WO-017/20261009-1736-cohort/",
+      "label_version": "mra-legacy41-compatible-v1",
+      "id": "EXP-026",
+      "title": "179场景身份字段范围审计与198资产同内容must-link传递闭包",
+      "dataset": "179 MRB scene XML/selected saved TOF headers; existing198 asset manifest/four exact-content edges; synthetic guards",
+      "policy_version": "artifact-only identity-key census and same-split guard; production integration pending",
+      "command": ".venv/Scripts/python.exe artifacts/WO-017/20261009-1736-cohort/run_identity_audit_v2.py; constraint_components.py",
+      "run_manifest": "artifacts/WO-017/20261009-1736-cohort/identity_metadata_process_v2.json",
+      "verification": "artifacts/WO-017/20261009-1736-cohort/constraint_components_review.json",
+      "metrics": {
+        "clinical_accuracy": null,
+        "training_ready": false,
+        "identity_checks": 18,
+        "component_checks": 19,
+        "groups": {
+          "Data0713_116/label_data4train": {
+            "bundles": 77,
+            "scenes": 77,
+            "image_headers": 77,
+            "bundles_with_candidate_fields": 0,
+            "bundles_with_nonempty_patient_id": 0,
+            "bundles_with_any_nonempty_identifying_metadata": 0,
+            "verified_independent_patients": null
+          },
+          "Data0713_116/label_data4tst": {
+            "bundles": 10,
+            "scenes": 10,
+            "image_headers": 10,
+            "bundles_with_candidate_fields": 0,
+            "bundles_with_nonempty_patient_id": 0,
+            "bundles_with_any_nonempty_identifying_metadata": 0,
+            "verified_independent_patients": null
+          },
+          "Data0713_116/onlytof_data": {
+            "bundles": 10,
+            "scenes": 10,
+            "image_headers": 10,
+            "bundles_with_candidate_fields": 0,
+            "bundles_with_nonempty_patient_id": 0,
+            "bundles_with_any_nonempty_identifying_metadata": 0,
+            "verified_independent_patients": null
+          },
+          "Fudan82_usable": {
+            "bundles": 82,
+            "scenes": 82,
+            "image_headers": 82,
+            "bundles_with_candidate_fields": 0,
+            "bundles_with_nonempty_patient_id": 0,
+            "bundles_with_any_nonempty_identifying_metadata": 0,
+            "verified_independent_patients": null
+          }
+        },
+        "verified_independent_patients": null,
+        "provisional_constraint_components": 194,
+        "seconds": 28.155999999959022,
+        "peak_rss_bytes": 75378688
+      },
+      "limitations": [
+        "Scope is179 MRB scene XML and selected saved TOF NRRD headers, not original DICOM, all external documents or19 standalone NIfTI identity metadata.",
+        "No named key/present UID or lack thereof certifies patient identity or independence; no group assignment or new split.",
+        "Scene item IDs and folder/model names are application references, not clinical patient IDs.",
+        "Only candidate field presence/category/length is saved; no identifier value exported or used in an internet query.",
+        "Scene hashes bind all179 metadata snapshots to the previous evidence; whole bundle hashes and image payloads not re-read here.",
+        "Patient ID needs issuer/context verification; image UID is opaque and identifies its assigned object, not inferable patient number.",
+        "Only four pre-existing exact-content pairs; not exhaustive image/patient deduplication.",
+        "Different components are not evidence of different patients.",
+        "No allocation or annotation merge; patient mapping/acquisition aliases remain unresolved.",
+        "Artifact-only guard, not integrated into production split writer."
+      ]
     }
   ]
 }

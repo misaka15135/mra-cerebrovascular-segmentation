@@ -63,3 +63,6 @@
 
 2026-10-09第九增量：WO-017第九增量：冻结v2接续20主候选，selected={'proxy_generated_unreviewed': 20}，新增520个NIfTI；累计96主候选unreviewed、81 pending；90项最终核验通过，保留2角色歧义/19无语义参考与4组同内容拆分约束。179 MRB场景/TOF头来源审计、198资产补充索引完成：159份interp保存影像，采集原始性/实际kernel仍未认证；9审计/4索引/184头及hash补充检查通过。DEC-024、research/20261009_input_provenance_audit.md；证据artifacts/WO-017/20261009-1544-cohort/completion_evidence.json。既有训练数据存在，未训练或产生新准确率。
 原采集与保存网格分开验收：WO-006已有实测为interp输入工程闭环。WO-007须绑定198来源索引并冻结内容/患者组；WO-012的保存网格/model-grid处理对照使用同一已存影像、同监督/划分/骨干/seed，配置只由开发数据决定。真实raw/interp对照另需可对应采集原文件，不能降采样interp冒称raw；这不统一阻塞已有曲线/弱监督训练，具体消融见来源审计与DEC-024。
+
+2026-10-09第十增量：WO-017第十增量：冻结v2接续20主候选，selected={'proxy_generated_unreviewed': 20}，新增520个NIfTI；累计116主候选unreviewed、61 pending；90项最终核验通过，保留2角色歧义/19无语义参考与4组同内容拆分约束。179 MRB场景/TOF头身份元数据审计未检出所识别的身份字段，独立患者数仍null；18项元数据合同及19项传递约束检查通过。198资产形成194暂定约束组件，不是194患者，未赋split或合并标注；DEC-025、research/20261009_patient_grouping_audit.md。证据artifacts/WO-017/20261009-1736-cohort/completion_evidence.json；已有训练数据存在，未训练或产生新准确率。
+WO-007接入must-link传递闭包守卫并扩展全语料影像内容去重；临床患者作用域/匿名对应关系未核实前，不同文件或约束组件不自动成为不同患者。元数据审计只覆盖所选179场景/TOF头，不是所有材料全局身份缺失证明。保留test10/held-out17回归用途、版本独立与已有监督可用性。

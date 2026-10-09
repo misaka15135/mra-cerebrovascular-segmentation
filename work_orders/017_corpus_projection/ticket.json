@@ -22,18 +22,18 @@
     "configs/labels/grid_proxy_v1p1.json"
   ],
   "resource": "cpu_corpus_projection",
-  "evidence": "artifacts/WO-017/20261009-1544-cohort/completion_evidence.json",
+  "evidence": "artifacts/WO-017/20261009-1736-cohort/completion_evidence.json",
   "blocker": "",
   "progress": {
     "registry_asset_rows": 198,
     "named_pair_versions": 329,
     "backend_tests": "61_passed_total",
-    "primary_cases_attempted": 96,
-    "proxy_primary_cases_unreviewed": 96,
-    "pending_primary_candidates": 81,
+    "primary_cases_attempted": 116,
+    "proxy_primary_cases_unreviewed": 116,
+    "pending_primary_candidates": 61,
     "ambiguous_image_mask_assets": 2,
     "no_semantic_reference_assets": 19,
-    "new_local_nifti_files_this_registry": 2448,
+    "new_local_nifti_files_this_registry": 2968,
     "referenced_old_proxy_fields": 48,
     "new_curve_projection_cases_this_round": 20,
     "cached_projection_reuse_cases_this_round": 0,
@@ -61,7 +61,7 @@
         "all_corpus_completed": false
       }
     },
-    "last_increment_evidence": "artifacts/WO-017/20261009-1544-cohort/completion_evidence.json",
+    "last_increment_evidence": "artifacts/WO-017/20261009-1736-cohort/completion_evidence.json",
     "new_local_nifti_files_this_round": 520,
     "duplicate_content_audit": {
       "same_basename_pairs_audited": 4,
@@ -104,7 +104,18 @@
       "original_acquisition_relationship_verified": false,
       "evidence": "artifacts/WO-017/20261009-1544-cohort/input_provenance_index.json",
       "geometry_evidence": "artifacts/WO-017/20261009-1544-cohort/provenance_geometry_review.json"
+    },
+    "identity_grouping_audit": {
+      "mrb_scenes_and_tof_headers": 179,
+      "identity_checks": 18,
+      "constraint_checks": 19,
+      "all_passed": true,
+      "verified_independent_patients": null,
+      "provisional_constraint_components": 194,
+      "evidence": "artifacts/WO-017/20261009-1736-cohort/identity_metadata_review_v2.json",
+      "component_evidence": "artifacts/WO-017/20261009-1736-cohort/constraint_components_review.json",
+      "production_split_ready": false
     }
   },
-  "updated_utc": "2026-10-09T09:33:29.101482+00:00"
+  "updated_utc": "2026-10-09T10:17:10.520323+00:00"
 }
