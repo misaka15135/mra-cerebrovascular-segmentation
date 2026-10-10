@@ -48,3 +48,5 @@ WO-007第一增量：生产划分守卫接入已冻结198资产/329版本与4个
 输入固定为artifacts/WO-017/20261010-1524-role-freeze/scope_v2/frozen_initial_scope.json；策略configs/splits/engineering_proposal_v1.json；提案artifacts/WO-007/20261010-1524-grouping/proposal_v2/partition_proposal.json。生产load_partition核验scope/policy/实现SHA、完整must-link闭包、角色优先级、各源版本/派生provenance及确定性分配；禁止患者/精度/训练晋级。正式患者独立消费显式失败，不把临时验证称独立测试。后续影像/中心线/patch/左右镜像增强都继承同source/component/use；临时划分不融合同影像的标注版本。
 DEC-030隔离整个Fudan来源是完整held-out17成员缺失的保守替代，不是断言所有Fudan均测试。后续有身份/17成员证据须新冻结版本。训练均值/类别权重/规则/校准仅用development_train，模型选择与预定半径选择只看development_validation，二者患者独立性尚未认证，收益仅可称工程可行性；historical_regression和quarantine_disclosed_cohort不用于任何调参。
 当前评价协议未完整冻结，长度/类/体素/校准/空支持政策、病例或约束组bootstrap尚待实现；training_ready=false。WO-007继续ready，下一增量完成数值合成验证和监督/统计合同，然后才能交接模型工单。不是新增模型评价或准确率证据。
+
+2026-10-10本轮提交后合同核验与恢复：提交f4262b4后Git将新split_guard.py/config换行为CRLF，load_partition按合同拒绝旧v2提案。SHA和LF归一字节证明仅换行变化；保留拒绝记录，按最终实际字节重新生成proposal_v3，16项核验通过，分配逐字段与v2相同。23项测试代码语义经换行等价SHA绑定，不重复已通过单元测试。当前唯一提案为artifacts/WO-007/20261010-1524-grouping/proposal_v3/partition_proposal.json，完成增量依据binding_recovery/completion_evidence.json。 未重投影/重解码临床数据，WO-017范围不变；WO-007仍ready，数值指标/协议下一增量。

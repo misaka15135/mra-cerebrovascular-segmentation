@@ -19,9 +19,9 @@
     "artifacts/WO-007/"
   ],
   "resource": null,
-  "evidence": "artifacts/WO-007/20261010-1524-grouping/completion_evidence.json",
+  "evidence": "artifacts/WO-007/20261010-1524-grouping/binding_recovery/completion_evidence.json",
   "blocker": "",
-  "updated_utc": "2026-10-10T07:44:19.472140+00:00",
+  "updated_utc": "2026-10-10T07:47:31.401930+00:00",
   "progress": {
     "increment": "production_must_link_and_provisional_engineering_partition",
     "tests": 23,
@@ -35,8 +35,9 @@
     "historical_regression_assets": 10,
     "identity_verified": false,
     "training_ready": false,
-    "evidence": "artifacts/WO-007/20261010-1524-grouping/verification.json",
-    "proposal": "artifacts/WO-007/20261010-1524-grouping/proposal_v2/partition_proposal.json",
-    "next": "numeric_metrics_unknown_empty_support_group_bootstrap_and_engineering_protocol_hash_freeze"
+    "evidence": "artifacts/WO-007/20261010-1524-grouping/binding_recovery/verification.json",
+    "proposal": "artifacts/WO-007/20261010-1524-grouping/proposal_v3/partition_proposal.json",
+    "next": "numeric_metrics_unknown_empty_support_group_bootstrap_and_engineering_protocol_hash_freeze",
+    "binding_recovery": "artifacts/WO-007/20261010-1524-grouping/post_merge_binding_failure.json"
   }
 }
