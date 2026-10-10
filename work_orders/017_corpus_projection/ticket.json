@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "WO-017",
   "title": "全语料空间配对、代理覆盖与曲线排除登记",
-  "status": "ready",
+  "status": "done",
   "priority": 0,
   "role": "data_geometry",
   "owner": null,
@@ -22,14 +22,14 @@
     "configs/labels/grid_proxy_v1p1.json"
   ],
   "resource": "cpu_corpus_projection",
-  "evidence": "artifacts/WO-017/20261010-1428-cohort/completion_evidence.json",
+  "evidence": "artifacts/WO-017/20261010-1524-role-freeze/completion_evidence.json",
   "blocker": "",
   "progress": {
     "registry_asset_rows": 198,
     "named_pair_versions": 329,
     "backend_tests": "61_passed_total",
     "primary_cases_attempted": 177,
-    "proxy_primary_cases_unreviewed": 176,
+    "proxy_primary_cases_unreviewed": 178,
     "pending_primary_candidates": 0,
     "ambiguous_image_mask_assets": 2,
     "no_semantic_reference_assets": 19,
@@ -38,7 +38,7 @@
     "new_curve_projection_cases_this_round": 17,
     "cached_projection_reuse_cases_this_round": 0,
     "training_ready": false,
-    "next": "execute_two_source_explicit_role_contract_in_new_version_then_freeze_all_version_geometry_states_for_WO007",
+    "next": "WO007_grouping_and_evaluation_protocol",
     "prior_increment_progress": {
       "registry_asset_rows": 198,
       "named_pair_versions": 329,
@@ -61,8 +61,8 @@
         "all_corpus_completed": false
       }
     },
-    "last_increment_evidence": "artifacts/WO-017/20261010-1428-cohort/completion_evidence.json",
-    "new_local_nifti_files_this_round": 416,
+    "last_increment_evidence": "artifacts/WO-017/20261010-1524-role-freeze/completion_evidence.json",
+    "new_local_nifti_files_this_round": 52,
     "duplicate_content_audit": {
       "same_basename_pairs_audited": 4,
       "exact_same_physical_image_pairs": 2,
@@ -165,7 +165,10 @@
       "all_checks_passed": true,
       "applied_to_registry": false,
       "evidence": "artifacts/WO-017/20261010-1428-cohort/mask_role_contract.json",
-      "verification": "artifacts/WO-017/20261010-1428-cohort/role_contract_review.json"
+      "verification": "artifacts/WO-017/20261010-1428-cohort/role_contract_review.json",
+      "applied_to_new_execution": true,
+      "new_execution": "artifacts/WO-017/20261010-1524-role-freeze/role_execution",
+      "cases_generated": 2
     },
     "fov_failure_diagnosis": {
       "cases": 1,
@@ -175,7 +178,18 @@
       "evidence": "artifacts/WO-017/20261010-1428-cohort/fov_failure_review.json",
       "foreground_centres_outside_image_cells": 366,
       "next": "retain_refusal_and_freeze_exclusion; any_partial_FOV_policy_needs_separate_development_precommit"
-    }
+    },
+    "active_execution": null,
+    "engineering_acceptance_completed": true,
+    "frozen_initial_scope": {
+      "path": "artifacts/WO-017/20261010-1524-role-freeze/scope_v2/frozen_initial_scope.json",
+      "sha256": "28ff65349dbe96b63390e6b054e7341129be9c30fcb6007e7aa721700c3c3554",
+      "assets": 198,
+      "versions": 329,
+      "checks": 50,
+      "training_ready": false
+    },
+    "total_local_nifti_files": 4580
   },
-  "updated_utc": "2026-10-10T07:06:34.419629+00:00"
+  "updated_utc": "2026-10-10T07:35:52.667903+00:00"
 }

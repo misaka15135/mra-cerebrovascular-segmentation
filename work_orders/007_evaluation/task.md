@@ -26,3 +26,8 @@ split检查阻止泄漏；已披露17例作回归；病例bootstrap；unknown与
 ## 预算与停止
 
 重GPU任务一次一个；训练先短跑并记录峰值、PID/checkpoint/日志。验证伤害不小于修正、持续无收益或超过预算则记录负结果；不盲目扩展。认领未完成依赖须失败。
+
+## 第一实施增量交接
+
+WO-007第一增量：生产划分守卫接入已冻结198资产/329版本与4个同内容must-link，194约束组件；23项单元测试、16项实际清单/消费校验通过。58/15临时开发分配共73份train来源；Fudan82及4份同影像train别名共86资产隔离，test10仅回归，10份onlytof MRB暂不分配、19无语义NIfTI排除。组件不是患者，训练协议和数值评价仍待完成。
+生产实现src/mra/evaluation/split_guard.py，固定配置configs/splits/engineering_proposal_v1.json；唯一当前提案proposal_v2/partition_proposal.json和verification.json。首版提案在源码最终绑定与Git换行物化之前形成，保留历史，不供消费；v2使用实际Windows字节冻结。严格患者独立接口拒绝、training_ready=false。下一步数值评价与明确弱监督训练合同，工单尚未满足完整验收，不结done。

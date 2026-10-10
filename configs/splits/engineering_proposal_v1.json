@@ -1,0 +1,13 @@
+{
+  "policy_version": "mra-provisional-engineering-split-v1",
+  "seed": 20261010,
+  "validation_fraction": 0.2,
+  "development_source_groups": ["Data0713_116/label_data4train"],
+  "quarantined_source_groups": ["Fudan82_usable"],
+  "quarantine_reason": "Full disclosed Fudan fold0 held-out17 membership unavailable. Entire parent cohort and exact-content aliases excluded from development until a source-bound list exists.",
+  "historical_test_use": "historical_regression",
+  "remaining_labeled_onlytof_use": "engineering_unassigned",
+  "patient_identity_verified": false,
+  "independent_patient_count": null,
+  "training_ready": false
+}

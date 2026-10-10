@@ -41,3 +41,10 @@ Macro指标主表对固定label集合计算并注明无支持类处理，同时�
 固定命名器分别输入reference/automatic mask与graph，测量接口损失；固定mask/graph分别换候选器、解码器、回填器。oracle使用参考只用于诊断上界，不能作自动方法成绩。左/右镜像时交换类别且保持共享规则，旋转/改变spacing后的物理位置与预测要一致。对7056/7070等已披露难例只作回归，不作独立发现集。
 
 每个实验写不可变 `run_manifest.json`、逐病例/逐类别表、混淆矩阵和失败日志。数据许可/密集真值不足不能通过换分母或代理标签来掩盖。
+
+## 5. 2026-10-10第一实施增量：临时工程划分提案
+
+WO-007第一增量：生产划分守卫接入已冻结198资产/329版本与4个同内容must-link，194约束组件；23项单元测试、16项实际清单/消费校验通过。58/15临时开发分配共73份train来源；Fudan82及4份同影像train别名共86资产隔离，test10仅回归，10份onlytof MRB暂不分配、19无语义NIfTI排除。组件不是患者，训练协议和数值评价仍待完成。
+输入固定为artifacts/WO-017/20261010-1524-role-freeze/scope_v2/frozen_initial_scope.json；策略configs/splits/engineering_proposal_v1.json；提案artifacts/WO-007/20261010-1524-grouping/proposal_v2/partition_proposal.json。生产load_partition核验scope/policy/实现SHA、完整must-link闭包、角色优先级、各源版本/派生provenance及确定性分配；禁止患者/精度/训练晋级。正式患者独立消费显式失败，不把临时验证称独立测试。后续影像/中心线/patch/左右镜像增强都继承同source/component/use；临时划分不融合同影像的标注版本。
+DEC-030隔离整个Fudan来源是完整held-out17成员缺失的保守替代，不是断言所有Fudan均测试。后续有身份/17成员证据须新冻结版本。训练均值/类别权重/规则/校准仅用development_train，模型选择与预定半径选择只看development_validation，二者患者独立性尚未认证，收益仅可称工程可行性；historical_regression和quarantine_disclosed_cohort不用于任何调参。
+当前评价协议未完整冻结，长度/类/体素/校准/空支持政策、病例或约束组bootstrap尚待实现；training_ready=false。WO-007继续ready，下一增量完成数值合成验证和监督/统计合同，然后才能交接模型工单。不是新增模型评价或准确率证据。

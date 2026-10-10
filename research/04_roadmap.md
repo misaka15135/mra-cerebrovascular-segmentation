@@ -80,3 +80,13 @@ WO-007的同内容筛查不能以CRC/包hash不同为独立患者证据；完整
 全MRB精确内容指纹已完成。下一步落实两场景源绑定角色执行版本，处理alternative状态/排除依据并冻结交接清单；不依赖补齐全部密集专家GT才能研究弱监督，也不据不同hash认证患者独立。
 
 LIT-014/WO-018预留vesselFM二类分割接口对照：原官方writer合成探针丢失origin/direction，默认all权重含作者评价集；先固定base/revision及上游来源、独立环境和空间回写，再在首个段级基线后测固定命名器收益。官方128³/batch8不是8GB实测，未下载权重或替换当前主线。
+
+## 2026-10-10 · WO-017工程交接完成
+
+WO-017工程验收完成：两例源绑定正式Segmentation在独立新版本生成52个NIfTI并全字段回读；共178份主候选代理未复核，1份视野拒绝、19份无语义参考，198资产/329版本均有状态。150份非默认曲线版本明确排除初始监督、待几何复核；179 MRB内容指纹和4个同内容must-link约束保留。供WO-007的范围及排除清单已冻结SHA，50项最终检查通过；仍未冻结患者split、半径或训练协议，没有新模型精度。
+唯一交接清单：artifacts/WO-017/20261010-1524-role-freeze/scope_v2/frozen_initial_scope.json，SHA256 28ff65349dbe96b63390e6b054e7341129be9c30fcb6007e7aa721700c3c3554；completion_evidence.json及scope_v2/scope_verification.json为完成依据。旧v2歧义/拒绝记录不改；新版2例执行独立。按DEC-029无需为未选alternative重复生成全体积，但其状态、成员绑定、排除原因必须保留。下一就绪WO-007；unknown/未标注/排除不可当背景。
+
+## 2026-10-10 · WO-007划分守卫
+
+WO-007第一增量：生产划分守卫接入已冻结198资产/329版本与4个同内容must-link，194约束组件；23项单元测试、16项实际清单/消费校验通过。58/15临时开发分配共73份train来源；Fudan82及4份同影像train别名共86资产隔离，test10仅回归，10份onlytof MRB暂不分配、19无语义NIfTI排除。组件不是患者，训练协议和数值评价仍待完成。
+生产实现src/mra/evaluation/split_guard.py，固定配置configs/splits/engineering_proposal_v1.json；唯一当前提案proposal_v2/partition_proposal.json和verification.json。首版提案在源码最终绑定与Git换行物化之前形成，保留历史，不供消费；v2使用实际Windows字节冻结。严格患者独立接口拒绝、training_ready=false。下一步数值评价与明确弱监督训练合同，工单尚未满足完整验收，不结done。
