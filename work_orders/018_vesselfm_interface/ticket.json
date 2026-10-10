@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "WO-018",
+  "title": "vesselFM固定权重与三维空间接口对照",
+  "status": "todo",
+  "priority": 2,
+  "role": "model",
+  "owner": null,
+  "dependencies": [
+    "WO-006",
+    "WO-007",
+    "WO-008"
+  ],
+  "write_paths": [
+    "src/mra/models/vesselfm_adapter.py",
+    "tools/vesselfm_probe.py",
+    "configs/vesselfm/",
+    "environment/vesselfm/",
+    "tests/test_vesselfm_adapter.py",
+    "artifacts/WO-018/",
+    "software/vesselfm-env/"
+  ],
+  "resource": "gpu",
+  "evidence": "",
+  "blocker": ""
+}

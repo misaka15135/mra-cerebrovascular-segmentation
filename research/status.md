@@ -1,7 +1,7 @@
-# 当前状态 · 2026-10-09
+# 当前状态 · 2026-10-10
 
 - 用户目标/授权：准确率优先、模型不限；离开期间自主选择并记录。
-- 已完成：两代方案与代码审计，六份文档本地提取，完整198资产manifest（179 MRB/19 NIfTI）、NRRD/语义候选角色与4组同名包SHA256核对；研究协议/路线/12条文献记录、18工单及独占协作工具。Slicer5.12.4安装与7001场景隐藏解析通过。
+- 已完成：两代方案与代码审计，六份文档本地提取，完整198资产manifest（179 MRB/19 NIfTI）、NRRD/语义候选角色与4组同名包SHA256核对；研究协议/路线/14条文献记录、19工单及独占协作工具。Slicer5.12.4安装与7001场景隐藏解析通过。
 - 环境已完成：Python3.10.20、torch2.3.1+cu121、nnunetv2 2.6.2，118个包兼容性检查与完整版本快照；4070 CUDA张量/PyG SAGE前向、旧GNN/分割权重加载、原M2→M3→M4合成流程通过。原M1 trainer入口仍缺失，但独立plans架构适配已完成真实单例推理，不等于原trainer复现。
 - 数据可用性澄清：现有Fudan82、train77、test10及onlytof中的10个命名MRB已经在本地；pending仅指新格式转换/空间核验未完成，不是没有标注。缺十月源码/权重影响WO-002复现，不阻止利用既有标注建立新模型。语义中心线监督可直接服务图/段模型，覆盖代理可用于按WO-007冻结的弱监督体素训练；无需先补齐全部人工密集多类体素真值。独立精度宣称仍需合适参考与隔离评价。
 - 真实缺口：十月S0/E019、Dataset117 epoch596、Common-38、冻结split和原ThreeLoss训练器未见；旧源仓库公开访问失败。WO-002仅此项blocked。
@@ -22,6 +22,8 @@
 - WO-017第十一增量：冻结v2接续20主候选，selected={'proxy_generated_unreviewed': 20}，新增520个NIfTI；累计136主候选unreviewed、41 pending，90项最终核验通过。完整体素指纹索引20/179（8旧缓存经包SHA重验、12新流式解码，四来源各3）；159 MRB pending、19 NIfTI内容后端未实现。CRC+size筛查只找回4对既有同内容中的2对，不能据CRC不同放行独立划分。内容审计19项/复核19项通过，3种真实标量type全数组SHA一致；4组同内容，患者数/split仍null。DEC-026、research/20261009_content_identity_audit.md；证据artifacts/WO-017/20261009-1836-cohort/completion_evidence.json。未训练或产生新准确率。
 - WO-017第十二增量：冻结v2接续4份主候选，104个新增NIfTI及8个mask完整回读通过，累计140主候选unreviewed、37 pending；26项最终检查通过。内容索引从20接续到44/179份（20旧结果重验源SHA且未重解码、24新解码），135 MRB pending、19 NIfTI后端未实现；11项迁移保护和16项增量核验通过，4个同内容组保留同split约束。实际118包/冻结源未变；未训练、未选半径或拆分、无新准确率。证据artifacts/WO-017/20261009-1936-cohort/completion_evidence.json。
 - WO-017第十三增量：冻结v2接续20主候选，520个NIfTI/40个mask完整回读及90项检查通过；累计160主候选unreviewed、17 pending（test8/onlytof9），Fudan和旧train主候选工程转换完成。内容索引86/179（44旧重验、42新解码），93 MRB pending、19 NIfTI后端未实现；17项增量核验通过，4个同内容约束组。两歧义scene四mask已完整比较，2对二值整数裁剪alias；8实际检查与9项保护测试通过，冻结选择器未改。329版本/198资产输入绑定清单完成，alternative保持未核验。无新训练或准确率。证据artifacts/WO-017/20261009-2036-cohort/completion_evidence.json。
-- 下一步：在冻结v2输入/实现hash一致时直接接续pending，每批最多2例；不重复生成或新建同内容registry，不覆盖已有attempt。待主候选完成再推进alternative与两例角色歧义，冻结逐版本清单供WO-007；患者去重/专家review仍待核验，训练门槛未解除。
+- WO-017第十四增量：剩余17份非歧义主候选全部登记，其中16份新proxy；416个新增NIfTI及32个binary mask完整回读，77项最终核验通过。冻结v2累计176份主候选unreviewed、0 pending，保留2掩码歧义/19无语义参考。MRB内容指纹179/179完成（86旧缓存重验未重解码、93新流式解码），17项增量核验通过，4个同内容约束组；19独立NIfTI身份后端仍未实现。两歧义场景显式角色合同提案与15项拒绝保护已核验，未应用到旧registry。329版本输入清单更新，148 alternative geometry仍未核验；未训练、未选半径或split、无新准确率。证据artifacts/WO-017/20261010-1428-cohort/completion_evidence.json。 1000036398保留native_processing_requires_review：366/254996个源前景中心超出TOF视野，未重试/松门槛或生成不完整proxy；7项只读失败诊断通过。
+- 本轮定向查新：vesselFM官方源码/模型卡及权重来源补充LIT-014；6项合成writer检查确认输出丢失origin/direction，中文路径写入失败与ASCII恢复留证；WO-018设计固定base权重/完整空间回写/8GB探针及分割到命名对照。未下载权重、未安装其依赖或运行模型，首个段级主线不变。
+- 下一步：在新执行版本应用已验证的两场景角色合同，保留冻结v2歧义历史；将非默认版本明确登记为需geometry复核且排除初始监督（DEC-029），冻结供WO-007的全资产/版本输入范围。179 MRB指纹已齐备，19独立NIfTI身份后端另行登记。未知患者身份/专家真值不得由代理成功推断；训练协议仍待冻结。
 - 准确率状态：只有历史报告数值，没有本轮新模型或新准确率提升。
 - 调度状态：已创建并启用当前对话每小时heartbeat，automation_id=mra；实际工具结果见automation/registration.json。

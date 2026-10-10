@@ -22,3 +22,4 @@
 | WO-015 | [2026方法深读与持续查新](015_literature_update/task.md) | ready | 3 | WO-000 | research |
 | WO-016 | [3D Slicer安装与场景核验](016_slicer/task.md) | done | 1 | WO-000 | engineering |
 | WO-017 | [全语料空间配对、代理覆盖与曲线排除登记](017_corpus_projection/task.md) | ready | 0 | WO-004, WO-005 | data_geometry |
+| WO-018 | [vesselFM固定权重与三维空间接口对照](018_vesselfm_interface/task.md) | todo | 2 | WO-006, WO-007, WO-008 | model |

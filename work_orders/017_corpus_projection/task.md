@@ -88,3 +88,8 @@ CRC+size在已知四对中漏掉7126/7127，不是排除重复的过滤器，CRC
 ## 第十三增量交接
 
 最新内容索引artifacts/WO-017/20261009-2036-cohort/content_fingerprints.json：86完整/93 MRB pending/19 NIfTI身份后端未实现，stream实现与1936逐字节一致。Fudan82/train77主候选已经工程转换，余test8/onlytof9；test仍按既定回归/工程登记用途，不调阈值。version_scope_inventory.json对198资产/329版本绑定全部179 MRB包SHA及live模型/markup成员CRC+size，未选alternative的geometry仍未核验；该清单不解除WO-017验收。mask_role_review.json比较两份歧义scene的Segmentation与ScalarVolume完整数据、整数crop及额外前景；即使是alias也须新显式角色合同，不能修改冻结v2选择器。辅助控制器读取中文JSON须encoding=utf-8；本轮v1等待器曾预防性停止（未启动重任务），v2及recovery证据保留。
+
+## 第十四增量交接
+
+WO-017第十四增量：剩余17份非歧义主候选全部登记，其中16份新proxy；416个新增NIfTI及32个binary mask完整回读，77项最终核验通过。冻结v2累计176份主候选unreviewed、0 pending，保留2掩码歧义/19无语义参考。MRB内容指纹179/179完成（86旧缓存重验未重解码、93新流式解码），17项增量核验通过，4个同内容约束组；19独立NIfTI身份后端仍未实现。两歧义场景显式角色合同提案与15项拒绝保护已核验，未应用到旧registry。329版本输入清单更新，148 alternative geometry仍未核验；未训练、未选半径或split、无新准确率。证据artifacts/WO-017/20261010-1428-cohort/completion_evidence.json。 1000036398保留native_processing_requires_review：366/254996个源前景中心超出TOF视野，未重试/松门槛或生成不完整proxy；7项只读失败诊断通过。
+下一轮唯一主内容索引为本轮content_fingerprints.json：179 MRB全部完成，禁止重复解码；患者关系仍未知。mask_role_contract.json仅两个源SHA绑定、正式Segmentation/唯一原rank曲线选择的提案，role_contract_review.json核验完整affine/parent、官方声明Layer/LabelValue、旧实际binary crop alias与15项负保护。未实施到冻结v2，下一执行需新输出/版本/hash；旧source与原歧义历史不改。148未选alternative明确为需geometry复核且排除首个监督范围（DEC-029），不能把输入绑定改称已验证。

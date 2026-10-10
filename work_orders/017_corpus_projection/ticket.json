@@ -22,23 +22,23 @@
     "configs/labels/grid_proxy_v1p1.json"
   ],
   "resource": "cpu_corpus_projection",
-  "evidence": "artifacts/WO-017/20261009-2036-cohort/completion_evidence.json",
+  "evidence": "artifacts/WO-017/20261010-1428-cohort/completion_evidence.json",
   "blocker": "",
   "progress": {
     "registry_asset_rows": 198,
     "named_pair_versions": 329,
     "backend_tests": "61_passed_total",
-    "primary_cases_attempted": 160,
-    "proxy_primary_cases_unreviewed": 160,
-    "pending_primary_candidates": 17,
+    "primary_cases_attempted": 177,
+    "proxy_primary_cases_unreviewed": 176,
+    "pending_primary_candidates": 0,
     "ambiguous_image_mask_assets": 2,
     "no_semantic_reference_assets": 19,
-    "new_local_nifti_files_this_registry": 4112,
+    "new_local_nifti_files_this_registry": 4528,
     "referenced_old_proxy_fields": 48,
-    "new_curve_projection_cases_this_round": 20,
+    "new_curve_projection_cases_this_round": 17,
     "cached_projection_reuse_cases_this_round": 0,
     "training_ready": false,
-    "next": "resume_frozen_v2_pending_cases_in_bounded_batches_then_register_alternatives_and_role_ambiguities",
+    "next": "execute_two_source_explicit_role_contract_in_new_version_then_freeze_all_version_geometry_states_for_WO007",
     "prior_increment_progress": {
       "registry_asset_rows": 198,
       "named_pair_versions": 329,
@@ -61,8 +61,8 @@
         "all_corpus_completed": false
       }
     },
-    "last_increment_evidence": "artifacts/WO-017/20261009-2036-cohort/completion_evidence.json",
-    "new_local_nifti_files_this_round": 520,
+    "last_increment_evidence": "artifacts/WO-017/20261010-1428-cohort/completion_evidence.json",
+    "new_local_nifti_files_this_round": 416,
     "duplicate_content_audit": {
       "same_basename_pairs_audited": 4,
       "exact_same_physical_image_pairs": 2,
@@ -119,10 +119,10 @@
     "exact_content_census": {
       "asset_index_rows": 198,
       "mrb_images": 179,
-      "verified_complete_fingerprints": 86,
-      "reused_seed_fingerprints": 44,
-      "new_complete_fingerprints": 42,
-      "pending_mrb_fingerprints": 93,
+      "verified_complete_fingerprints": 179,
+      "reused_seed_fingerprints": 86,
+      "new_complete_fingerprints": 93,
+      "pending_mrb_fingerprints": 0,
       "unsupported_nifti_identity_backend": 19,
       "equal_content_groups": 4,
       "audit_checks": "prior11_unchanged_implementation_guards_not_repeated",
@@ -130,8 +130,8 @@
       "three_actual_types_full_array_sha_verified": "prior1836_only_not_repeated",
       "all_checks_passed": true,
       "independent_patient_count": null,
-      "evidence": "artifacts/WO-017/20261009-2036-cohort/content_fingerprints.json",
-      "verification": "artifacts/WO-017/20261009-2036-cohort/content_verification_review.json",
+      "evidence": "artifacts/WO-017/20261010-1428-cohort/content_fingerprints.json",
+      "verification": "artifacts/WO-017/20261010-1428-cohort/content_verification_review.json",
       "production_split_ready": false,
       "current_increment_full_array_reread": false
     },
@@ -150,14 +150,32 @@
       "mrb_container_hashes": 179,
       "checks": 7,
       "states": {
-        "proxy_generated_unreviewed": 160,
+        "proxy_generated_unreviewed": 176,
         "unselected_alternative_unverified": 148,
         "role_ambiguous_review_required": 4,
-        "pending": 17
+        "native_processing_requires_review": 1
       },
       "alternative_geometry_verified": false,
-      "evidence": "artifacts/WO-017/20261009-2036-cohort/version_scope_inventory.json"
+      "evidence": "artifacts/WO-017/20261010-1428-cohort/version_scope_inventory.json"
+    },
+    "mask_role_contract": {
+      "cases": 2,
+      "negative_guards": 15,
+      "actual_checks": 4,
+      "all_checks_passed": true,
+      "applied_to_registry": false,
+      "evidence": "artifacts/WO-017/20261010-1428-cohort/mask_role_contract.json",
+      "verification": "artifacts/WO-017/20261010-1428-cohort/role_contract_review.json"
+    },
+    "fov_failure_diagnosis": {
+      "cases": 1,
+      "checks": 7,
+      "all_checks_passed": true,
+      "retry_performed": false,
+      "evidence": "artifacts/WO-017/20261010-1428-cohort/fov_failure_review.json",
+      "foreground_centres_outside_image_cells": 366,
+      "next": "retain_refusal_and_freeze_exclusion; any_partial_FOV_policy_needs_separate_development_precommit"
     }
   },
-  "updated_utc": "2026-10-09T13:21:13.330238+00:00"
+  "updated_utc": "2026-10-10T07:06:34.419629+00:00"
 }
