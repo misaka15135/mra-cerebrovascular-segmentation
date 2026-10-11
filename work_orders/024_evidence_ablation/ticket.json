@@ -2,10 +2,10 @@
   "schema_version": 1,
   "id": "WO-024",
   "title": "按实际误差选择一个改进并做公平消融",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "role": "model",
-  "owner": null,
+  "owner": "position-20261012",
   "dependencies": [
     "WO-023"
   ],
@@ -15,12 +15,15 @@
     "tools/analyze_outcome_errors.py",
     "tests/test_outcome_refinement.py",
     "research/ablation_selection_v2.md",
-    "artifacts/WO-024/"
+    "artifacts/WO-024/",
+    "src/mra/training/outcome_runner.py",
+    "src/mra/inference/outcome_predict.py"
   ],
   "resource": "gpu",
   "evidence": null,
   "blocker": "",
   "lifecycle": "active",
   "plan_version": "outcome-v2",
-  "created_utc": "2026-10-11T07:54:38.898193+00:00"
+  "created_utc": "2026-10-11T07:54:38.898193+00:00",
+  "updated_utc": "2026-10-11T23:42:42.817770+00:00"
 }

@@ -15,7 +15,7 @@ import torch
 from mra.data.training_inputs import load_manifest,prepare_case,verified,save_json
 from mra.data.labels import sha_file
 from mra.data.patches import CasePatches
-from mra.models.outcome_unet import OutcomeUNet
+from mra.models.refinement_v2.position_model import build_model,ras_channels
 from mra.training.outcome_losses import multitask_loss
 from mra.inference.outcome_predict import predict_image,export_prediction
 from mra.evaluation.outcome_metrics import curve_naming,binary_metrics,proxy_metrics,case_mean
@@ -79,7 +79,7 @@ def evaluate_model(model,doc,cache_root,output,patch=64,deadline=None):
         print('Validation image-only inference',row['case_id'],flush=True)
         def progress(n,total):
             if deadline and time.monotonic()>=deadline:raise TimeoutError('Validation budget reached')
-        try:result=predict_image(model,image,patch,progress=progress)
+        try:result=predict_image(model,image,patch,progress=progress,affine=row['image_grid']['ijk_to_world_ras_mm'])
         except TimeoutError:break
         metrics=evaluate_case(result,row,cache,root,cmap)
         physical=export_prediction(result,row['image_grid']['ijk_to_world_ras_mm'],cmap,output/row['case_id'])
@@ -114,7 +114,8 @@ def train(args):
     torch.backends.cudnn.benchmark=False
     torch.use_deterministic_algorithms(True,warn_only=True)
     model_config={'num_classes':len(cmap['classes']),'base':16}
-    model=OutcomeUNet(**model_config).cuda();optimizer=torch.optim.AdamW(model.parameters(),lr=args.lr,weight_decay=1e-4)
+    if args.variant!='image-only':model_config['variant']=args.variant
+    model=build_model(model_config).cuda();optimizer=torch.optim.AdamW(model.parameters(),lr=args.lr,weight_decay=1e-4)
     scaler=torch.cuda.amp.GradScaler();torch.cuda.reset_peak_memory_stats()
     initial_step=0;best_metric=None;bad_evaluations=0
     if args.resume:
@@ -134,7 +135,7 @@ def train(args):
         'classmap_sha256':doc['classmap']['sha256'],'software':{'python':platform.python_version(),'torch':torch.__version__,'cuda':torch.version.cuda,'numpy':np.__version__},
         'gpu':torch.cuda.get_device_name(),'training_cases':[{'case_id':x['case_id'],'constraint_group':x['constraint_group']} for x in rows],
         'mode':args.mode,'patient_independence_verified':False,'accuracy_claim':'none; fixed-patch pilot is not validation',
-        'code_hashes':{str(Path(f).relative_to(root)):sha_file(Path(f)) for f in [__file__,root/'src/mra/models/outcome_unet.py',root/'src/mra/training/outcome_losses.py',root/'src/mra/data/training_inputs.py',root/'src/mra/data/patches.py',root/'src/mra/evaluation/outcome_metrics.py',root/'src/mra/inference/outcome_predict.py']}}
+        'code_hashes':{str(Path(f).relative_to(root)):sha_file(Path(f)) for f in [__file__,root/'src/mra/models/outcome_unet.py',root/'src/mra/models/refinement_v2/position_model.py',root/'src/mra/training/outcome_losses.py',root/'src/mra/data/training_inputs.py',root/'src/mra/data/patches.py',root/'src/mra/evaluation/outcome_metrics.py',root/'src/mra/inference/outcome_predict.py']}}
     run['arguments']={k:str(v) if isinstance(v,Path) else v for k,v in run['arguments'].items()}
     save_json(args.output/'run_manifest.json',run)
     snapshot=args.output/'source_snapshot';snapshot.mkdir()
@@ -142,6 +143,7 @@ def train(args):
         target=snapshot/Path(filename).name;shutil.copy2(root/filename,target)
         if sha_file(target)!=digest:raise ValueError('Source changed while starting run')
     start=time.monotonic();records=[];samplers=OrderedDict();fixed=[];step=initial_step;skipped=0
+    row_by_case={row['case_id']:row for row in rows}
     def release_oldest_sampler():
         _,old=samplers.popitem(last=False)
         # Patches own copied arrays, so closing the source mapping cannot invalidate a batch.
@@ -178,7 +180,12 @@ def train(args):
                 if time.monotonic()-start>args.max_seconds:break
                 step=candidate_step
                 sample=fixed[(step-1)%len(fixed)] if fixed else sampler(rows[((step-1)//args.patches_per_case)%len(rows)]).sample(rng)
-                image=torch.from_numpy(sample['image'][None]).cuda()
+                channels=sample['image']
+                if getattr(model,'position_channels',False):
+                    grid=row_by_case[sample['case_id']]['image_grid']
+                    coords=ras_channels(channels.shape[1:],sample['affine_ras_mm'],grid['shape'],grid['ijk_to_world_ras_mm'],sample['valid'])
+                    channels=np.concatenate((channels,coords),axis=0)
+                image=torch.from_numpy(channels[None]).cuda()
                 mask=torch.from_numpy(sample['mask'][None]).cuda()
                 semantic=torch.from_numpy(sample['semantic'][None]).cuda()
                 valid=torch.from_numpy(sample['valid'][None]).cuda()
@@ -232,6 +239,7 @@ def main():
     p.add_argument('--patch',type=int,default=64);p.add_argument('--patches-per-case',type=int,default=64)
     p.add_argument('--seed',type=int,default=20261011);p.add_argument('--lr',type=float,default=1e-3)
     p.add_argument('--resume',type=Path)
+    p.add_argument('--variant',choices=['image-only','ras-position'],default='image-only')
     p.add_argument('--validation-interval',type=int,default=0)
     train(p.parse_args())
 

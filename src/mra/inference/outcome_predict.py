@@ -4,7 +4,7 @@ import json
 import numpy as np
 import torch
 import nibabel as nib
-from mra.models.outcome_unet import OutcomeUNet
+from mra.models.refinement_v2.position_model import build_model,ras_channels
 
 def starts(n,size,step):
     if n<=size:return [0]
@@ -14,17 +14,19 @@ def starts(n,size,step):
 
 def load_model(checkpoint,device='cuda'):
     state=torch.load(checkpoint,map_location=device)
-    model=OutcomeUNet(**state['model_config']).to(device);model.load_state_dict(state['model'])
+    model=build_model(state['model_config']).to(device);model.load_state_dict(state['model'])
     model.eval();return model,state
 
 @torch.inference_mode()
-def predict_image(model,image,patch_size=64,overlap=.25,device='cuda',progress=None):
+def predict_image(model,image,patch_size=64,overlap=.25,device='cuda',progress=None,affine=None):
     """Binary Gaussian mean; anatomy from most central tile, avoiding 40 full volumes.
 
     Central-tile semantic stitching is explicit; not class-probability averaging.
     Normalized image is the sole model input. Never crop using reference labels.
     """
     if image.ndim!=3 or patch_size<4 or not 0<=overlap<1:raise ValueError('Invalid inference grid/window')
+    positioned=getattr(model,'position_channels',False)
+    if positioned and affine is None:raise ValueError('RAS-position inference requires full image affine')
     shape=image.shape;step=max(1,int(patch_size*(1-overlap)))
     axis=np.exp(-.5*((np.arange(patch_size)-(patch_size-1)/2)/(patch_size/4))**2).astype(np.float32)
     weight=axis[:,None,None]*axis[None,:,None]*axis[None,None,:]
@@ -38,7 +40,14 @@ def predict_image(model,image,patch_size=64,overlap=.25,device='cuda',progress=N
                 size=tuple(min(patch_size,n-a) for n,a in zip(shape,(i,j,k)))
                 dst=tuple(slice(a,a+b) for a,b in zip((i,j,k),size));src=tuple(slice(0,b) for b in size)
                 patch=np.zeros((patch_size,)*3,np.float32);patch[src]=image[dst]
-                tensor=torch.from_numpy(patch[None,None]).to(device)
+                channels=patch[None]
+                if positioned:
+                    patch_affine=np.asarray(affine,dtype=float).copy()
+                    patch_affine[:3,3]+=patch_affine[:3,:3]@np.array([i,j,k])
+                    valid=np.zeros(patch.shape,bool);valid[src]=True
+                    coords=ras_channels(patch.shape,patch_affine,image.shape,affine,valid)
+                    channels=np.concatenate((channels,coords),axis=0)
+                tensor=torch.from_numpy(channels[None]).to(device)
                 with torch.autocast(device_type='cuda',enabled=str(device).startswith('cuda')):
                     out=model(tensor)
                 bp=out['vessel'].float().sigmoid()[0,0].cpu().numpy()[src]
