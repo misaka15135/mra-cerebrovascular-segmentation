@@ -19,9 +19,9 @@
     "artifacts/WO-007/"
   ],
   "resource": null,
-  "evidence": "artifacts/WO-007/20261010-1524-grouping/binding_recovery/completion_evidence.json",
+  "evidence": "artifacts/WO-007/20261011-write-access-recovery/recovery_evidence.json",
   "blocker": "",
-  "updated_utc": "2026-10-10T07:47:31.401930+00:00",
+  "updated_utc": "2026-10-11T07:35:54.899694+00:00",
   "progress": {
     "increment": "production_must_link_and_provisional_engineering_partition",
     "tests": 23,
@@ -38,6 +38,12 @@
     "evidence": "artifacts/WO-007/20261010-1524-grouping/binding_recovery/verification.json",
     "proposal": "artifacts/WO-007/20261010-1524-grouping/proposal_v3/partition_proposal.json",
     "next": "numeric_metrics_unknown_empty_support_group_bootstrap_and_engineering_protocol_hash_freeze",
-    "binding_recovery": "artifacts/WO-007/20261010-1524-grouping/post_merge_binding_failure.json"
+    "binding_recovery": "artifacts/WO-007/20261010-1524-grouping/post_merge_binding_failure.json",
+    "permission_recovery": {
+      "date": "2026-10-11",
+      "evidence": "artifacts/WO-007/20261011-write-access-recovery/recovery_evidence.json",
+      "metrics_implemented": false,
+      "next": "numeric_metrics_unknown_empty_support_group_bootstrap_and_engineering_protocol_hash_freeze"
+    }
   }
 }

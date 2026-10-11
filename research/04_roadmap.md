@@ -92,3 +92,5 @@ WO-007第一增量：生产划分守卫接入已冻结198资产/329版本与4个
 生产实现src/mra/evaluation/split_guard.py，固定配置configs/splits/engineering_proposal_v1.json；唯一当前提案proposal_v2/partition_proposal.json和verification.json。首版提案在源码最终绑定与Git换行物化之前形成，保留历史，不供消费；v2使用实际Windows字节冻结。严格患者独立接口拒绝、training_ready=false。下一步数值评价与明确弱监督训练合同，工单尚未满足完整验收，不结done。
 
 2026-10-10本轮提交后合同核验与恢复：提交f4262b4后Git将新split_guard.py/config换行为CRLF，load_partition按合同拒绝旧v2提案。SHA和LF归一字节证明仅换行变化；保留拒绝记录，按最终实际字节重新生成proposal_v3，16项核验通过，分配逐字段与v2相同。23项测试代码语义经换行等价SHA绑定，不重复已通过单元测试。当前唯一提案为artifacts/WO-007/20261010-1524-grouping/proposal_v3/partition_proposal.json，完成增量依据binding_recovery/completion_evidence.json。 未重投影/重解码临床数据，WO-017范围不变；WO-007仍ready，数值指标/协议下一增量。
+
+2026-10-11写权限恢复：16:31已认领轮次遭read-only策略中断，后续唤醒仅只读；未产出新的评价实现/训练。恢复过程显式核对原owner及无活动训练/下载进程、输入绑定哈希，记录后返回WO-007 ready并释放遗留锁。研究优先级不变，下一步完成数值评价与工程训练协议；不称已验证患者隔离或精度提升。
