@@ -14,7 +14,8 @@
     "tools/evaluate_outcome.py",
     "artifacts/WO-023/",
     "src/mra/training/outcome_runner.py",
-    "artifacts/WO-020/20261011-first-inputs/cache/"
+    "artifacts/WO-020/20261011-first-inputs/cache/",
+    "tools/analyze_outcome.py"
   ],
   "resource": "gpu",
   "evidence": null,

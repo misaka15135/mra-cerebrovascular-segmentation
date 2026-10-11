@@ -20,3 +20,9 @@ Start-Process -WindowStyle Hidden启动venv launcher12344，真实worker68516；
 用户授权继续停止任务，先核验无python训练worker、缓存没有缺cache.json目录；延续本owner GPU claim并通过工具显式刷新heartbeat/coordinator短锁。其他WO-015未提交改动和用户文档不触碰。旧worker安全停止前1416步，最近checkpoint1400步；恢复将重做16步，旧日志不删。病例sampler改为LRU最多2个，淘汰显式关闭memmap，完整开发验证前清空；模型/损失/seed/split/protocol不变。直接执行源码内LRU函数验证容量、命中顺序、映射关闭、已复制batch有效、清空共5项通过，证据resume_preflight.json。原运行已消耗661.953s，恢复预登记6538s和剩余222280步，累计活动训练/缓存/验证预算不超过原7200s（进程初始化另记）；后台隐藏启动，保留GPU锁，后续只检查实际进程/日志。尚无完整15例验证或准确率提升。
 
 恢复已核验：launcher50344/真实worker47612，现场1600步，新latest.pt在1600步可读取，SHA256 18bfe8ee5639e2343d6ee8eac119be3cd957c57593cdb31e775b3c0b001b12e8；CPU现场2183340032B、GPU峰值0.383GiB。网络/optimizer/scaler/RNG由原1400检查点恢复，seed和manifest/protocol校验通过。source_snapshot绑定提交1aa843639b9a912fd574e11b697177f26ef3f36b。证据artifacts/WO-023/20261011-train58-supervisor/resume_evidence.json；新stdout/stderr使用resume前缀，旧日志/检查点完整保留。用户额度紧张，本轮不等待训练结束，不重跑全量测试或查新；GPUclaim跨后台保留，短锁释放。
+
+## 2026-10-11 23:42 Asia/Shanghai · train-20261011 · 首轮预算训练结束，启动固定输出误差审计
+
+实际worker退出且runtime/summary为completed_budgeted_run，最新checkpoint SHA与summary一致。终步20033，本接续18633实际优化步；累计wall约7200.813s，最后patch/检查导致超过7200s约0.813s，如实保留。5次完整15例验证（3728/7456/11184/14912/18640），预登记Top1选14912步best，病例等权曲线Top1 0.2901457313；非独立精度，不与两例单probe跨数据比较技术收益。
+
+无需补推理/重训，复用best对应的完整原网格输出作CPU误差分析；预算900s，输出病例/类/曲线毫米混淆、漏分/unknown/同名对侧错误、二值/覆盖与hash。远端命名组不能替代实测小管径，未测明确null/false。源码tools/analyze_outcome.py，手算分解/双侧混淆/空支持测试与compile通过，并将导出NIfTI采样Top1逐例与训练评价一致性作为实际运行验收。原输入只读，其他工单/用户改动未触碰，不重复查新。训练完成证据training_completion.json；后台分析保留WO-023锁，尚未结done，待报告完成验收。
