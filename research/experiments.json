@@ -1716,13 +1716,27 @@
         "cuda": "12.1",
         "numpy": "1.26.2"
       },
-      "worker_pid": 68516,
+      "worker_pid": 47612,
       "budget_seconds": 7200,
-      "weights_sha256": null,
-      "run_manifest": "artifacts/WO-023/20261011-train58/run_manifest.json",
-      "evidence": "artifacts/WO-023/20261011-train58-supervisor/startup_evidence.json",
+      "weights_sha256": "18bfe8ee5639e2343d6ee8eac119be3cd957c57593cdb31e775b3c0b001b12e8",
+      "run_manifest": "artifacts/WO-023/20261011-train58-resume/run_manifest.json",
+      "evidence": "artifacts/WO-023/20261011-train58-supervisor/resume_evidence.json",
       "clinical_accuracy": null,
-      "accuracy_improvement": null
+      "accuracy_improvement": null,
+      "previous_runs": [
+        {
+          "worker_pid": 68516,
+          "run_manifest": "artifacts/WO-023/20261011-train58/run_manifest.json",
+          "stopped_observed_step": 1416,
+          "resume_checkpoint_step": 1400,
+          "checkpoint_sha256": "67996a64399b5848a887cbf1082cac6717c0a7dcec0703eda8dfac1faebf8124"
+        }
+      ],
+      "remaining_budget_seconds": 6538,
+      "observed_step": 1600,
+      "resume_checkpoint_step": 1400,
+      "cache_policy": "LRU two mapped cases; clear before full validation",
+      "weights_step": 1600
     }
   ]
 }

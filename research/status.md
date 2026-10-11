@@ -10,7 +10,7 @@
 - WO-020/021已验收：58/15可消费训练manifest、显式40类表、2训练+1验证cache、最小数值指标与工程训练release已实施；原scope/proposal未修改。
 - WO-022新模型已实际训练：两例200步完成，权重/optimizer/RNG/source快照保存，恢复续训5步成功；同8patch平均loss5.076→2.516，GPU峰值0.382GiB。整幅733×733×327开发影像输出与affine回读通过。
 - 初步单开发例Top1约2.20%、二值Dice约4.89%，短跑泛化很差，不是精度提升。下一步WO-023扩大58/15训练，依据完整开发集评价选epoch，不调历史测试。
-- WO-023已开始后台正式训练：worker68516、launcher12344；本轮现场613步/10例已进入optimizer，configured58/15，预算7200s、每3728步完整开发验证。runtime/log/checkpoint见ticket.progress；GPU锁保留，下一小时只检查接续。
+- WO-023后台训练已从1400步恢复：旧worker已停止、1416步日志保留，重做16步；新worker47612、launcher50344，现场已到1600步，checkpoint1600步。LRU最多2病例，CPU现场约2.03GiB、GPU分配峰值0.383GiB；剩余6538s（原7200s扣除已运行662s），每3728步完整开发验证。新runtime/log/checkpoint见ticket.progress与resume_evidence；GPU锁保留，活跃时仅必要健康检查，不重复启动。
 - WO-019已验收：旧计划及状态快照保存，8项协作测试通过，126项计划/输入绑定/实际调度读回检查通过。小时任务mra保持ACTIVE和原周期/线程，已改按新工单推进；当时next为WO-020/021，现优先接续运行中的WO-023。
 
 以下保留历史阶段事实；其中旧“下一步/主线/训练依赖”已由当前计划替代。

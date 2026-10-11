@@ -22,19 +22,20 @@
   "lifecycle": "active",
   "plan_version": "outcome-v2",
   "created_utc": "2026-10-11T07:54:38.898193+00:00",
-  "updated_utc": "2026-10-11T13:28:36.238580+00:00",
+  "updated_utc": "2026-10-11T13:31:19.875694+00:00",
   "progress": {
-    "increment": "actual_58_case_training_started",
-    "worker_pid": 68516,
-    "launcher_pid": 12344,
-    "observed_steps_at_startup": 613,
-    "runtime": "artifacts/WO-023/20261011-train58/runtime.json",
-    "log": "artifacts/WO-023/20261011-train58/metrics.jsonl",
-    "stdout": "artifacts/WO-023/20261011-train58-supervisor/stdout.log",
-    "stderr": "artifacts/WO-023/20261011-train58-supervisor/stderr.log",
-    "checkpoint": "artifacts/WO-023/20261011-train58/latest.pt",
-    "budget_seconds": 7200,
-    "evidence": "artifacts/WO-023/20261011-train58-supervisor/startup_evidence.json",
-    "next": "Check real worker PID/runtime; preserve GPU claim while alive. On completion inspect complete 15-case validation and resume/evaluate as needed; do not relaunch."
+    "increment": "checkpoint_resumed_with_bounded_case_cache",
+    "worker_pid": 47612,
+    "launcher_pid": 50344,
+    "observed_steps_at_startup": 1600,
+    "runtime": "artifacts/WO-023/20261011-train58-resume/runtime.json",
+    "log": "artifacts/WO-023/20261011-train58-resume/metrics.jsonl",
+    "stdout": "artifacts/WO-023/20261011-train58-supervisor/resume-stdout.log",
+    "stderr": "artifacts/WO-023/20261011-train58-supervisor/resume-stderr.log",
+    "checkpoint": "artifacts/WO-023/20261011-train58-resume/latest.pt",
+    "budget_seconds": 6538,
+    "prior_active_seconds": 661.9529999999795,
+    "evidence": "artifacts/WO-023/20261011-train58-supervisor/resume_evidence.json",
+    "next": "While worker alive only check health; no duplicate launch. At completion inspect full 15-case validation; if incomplete continue evaluation under a separate recorded budget. Retain GPU claim until worker ends."
   }
 }
