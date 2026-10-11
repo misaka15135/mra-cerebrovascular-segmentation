@@ -1647,6 +1647,82 @@
       "training_ready": false,
       "failure_evidence": "artifacts/WO-007/20261010-1524-grouping/post_merge_binding_failure.json",
       "scope_sha256": "28ff65349dbe96b63390e6b054e7341129be9c30fcb6007e7aa721700c3c3554"
+    },
+    {
+      "id": "EXP-041",
+      "title": "自主双头3D U-Net两例200步/恢复与原网格推理",
+      "status": "passed_engineering_poor_development_probe",
+      "ticket": "WO-022",
+      "seed": 20261011,
+      "dataset": "2 development_train cases and 1 separate development_validation input-only probe",
+      "manifest_sha256": "88356d10b9a024f5a637b332661b086f01fe3f6bca6ca1e6b8590ab39625e123",
+      "protocol_sha256": "2350f3e89b0543160881896c264c03bf243d45f025be826e0baa774aaa3b2539",
+      "weights_sha256": "7d92bdba6a718ba14f46256250aae32ee4da89be40cc90a983b7d6121891869b",
+      "software": {
+        "python": "3.10.20",
+        "torch": "2.3.1+cu121",
+        "cuda": "12.1",
+        "numpy": "1.26.2"
+      },
+      "steps": 200,
+      "resume_steps": 5,
+      "results": {
+        "all_checks_passed": true,
+        "actual_training_steps": 200,
+        "resume_steps": 5,
+        "last_resumed_step": 205,
+        "pilot_patch_coordinates_restored": true,
+        "same_patch_training_loss": {
+          "same_fixed_8_patches_first_cycle_loss": 5.076122045516968,
+          "same_fixed_8_patches_last_cycle_loss": 2.5162927210330963
+        },
+        "pilot_checkpoint_sha256": "7d92bdba6a718ba14f46256250aae32ee4da89be40cc90a983b7d6121891869b",
+        "peak_cuda_allocated_gib": 0.38161134719848633,
+        "native_inference_verification": "D:\\TongJi_Bache\\RIKA\\neural_science\\MRA脑血管自动分割与解剖标注\\artifacts\\WO-022\\20261011-full-probe\\verification.json",
+        "single_development_probe": "D:\\TongJi_Bache\\RIKA\\neural_science\\MRA脑血管自动分割与解剖标注\\artifacts\\WO-022\\20261011-full-probe\\development_probe_metrics.json",
+        "single_development_top1": 0.021996390034160988,
+        "single_development_binary_dice": 0.04891834401294965,
+        "unit_tests": {
+          "data": 4,
+          "metrics": 6,
+          "model": 4
+        },
+        "independent_accuracy": null,
+        "accuracy_improvement": null,
+        "limitations": [
+          "Fixed-patch overfit is not generalization.",
+          "Only one development inference probe; no tuning from probe.",
+          "PyTorch CUDA operations emitted non-determinism warnings; not bitwise training reproducible.",
+          "Semantic central-tile stitching rather than full class-probability average."
+        ]
+      },
+      "evidence": "artifacts/WO-022/20261011-full-probe/completion_evidence.json",
+      "clinical_accuracy": null,
+      "accuracy_improvement": null
+    },
+    {
+      "id": "EXP-042",
+      "title": "58train/15validation首轮自主影像模型训练",
+      "status": "running",
+      "ticket": "WO-023",
+      "seed": 20261011,
+      "dataset": "58/15 provisional engineering constraint groups",
+      "patient_independence_verified": false,
+      "manifest_sha256": "88356d10b9a024f5a637b332661b086f01fe3f6bca6ca1e6b8590ab39625e123",
+      "protocol_sha256": "024566b67a6251e21493e85bb3e05323adab5c2bcbbc23d72d0beea2ba18138e",
+      "software": {
+        "python": "3.10.20",
+        "torch": "2.3.1+cu121",
+        "cuda": "12.1",
+        "numpy": "1.26.2"
+      },
+      "worker_pid": 68516,
+      "budget_seconds": 7200,
+      "weights_sha256": null,
+      "run_manifest": "artifacts/WO-023/20261011-train58/run_manifest.json",
+      "evidence": "artifacts/WO-023/20261011-train58-supervisor/startup_evidence.json",
+      "clinical_accuracy": null,
+      "accuracy_improvement": null
     }
   ]
 }

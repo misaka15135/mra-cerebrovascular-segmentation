@@ -9,3 +9,8 @@
 预先配置configs/outcome_v2/runs/first58.json：seed20261011，64³/batch1/base16，AdamW1e-3；每例64patch，58例3728步为一轮、最多60轮223680步，含缓存/验证的wall-clock上限7200s；每3728步原网格image-only评价15例、curve Top1等权选best（同分保留早轮）、10次无改善停。预算到只保存已有checkpoint；验证不完整不参与best选择，不伪造全15成绩。
 
 独立数据输入/最小协议/模型分别本地提交f36a264、231f7e4、4ed538a，临床原输入和冻结scope/partition不改；首启动链同一branch逐单提交。正式worker启动前合并master、重新签与稳定字节相符的工程协议（同逻辑口径、历史协议保留），登记run_manifest/PID/日志/checkpoint/code快照。gpu claim跨唤醒保留；下一小时只检查worker/runtime，不重复启动。
+
+
+## 2026-10-11 · 正式后台训练已启动并核验
+
+Start-Process -WindowStyle Hidden启动venv launcher12344，真实worker68516；UTF-8/PYTHONPATH=src。命令tools/train_outcome.py --manifest artifacts/WO-020/20261011-first-inputs/training_manifest.json --protocol artifacts/WO-023/20261011-train58-supervisor/engineering_protocol.json --cache artifacts/WO-020/20261011-first-inputs/cache --output artifacts/WO-023/20261011-train58 --ticket WO-023 --owner train-20261011 --mode train --cases 58 --steps 223680 --max-seconds 7200 --validation-interval 3728。现场已观察613实际优化步、10训练病例，不把configured58写成已完成58。latest.pt已存在，runtime=running；CPU逐例懒缓存期间最后step不更新属于正常，先看stdout和PID。完整15例验证在每3728步，当前未完成验证，不假填新开发精度。stdout/stderr和startup_evidence路径见ticket.progress，GPU工单锁跨唤醒保留，heartbeat/coordinator短锁本轮收尾后释放。源代码提交e3706a9与source_snapshot绑定；post-merge旧scope/partition消费通过，新协议另存23/supervisor，21原协议保留。

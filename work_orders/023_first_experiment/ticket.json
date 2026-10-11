@@ -20,5 +20,19 @@
   "lifecycle": "active",
   "plan_version": "outcome-v2",
   "created_utc": "2026-10-11T07:54:38.898193+00:00",
-  "updated_utc": "2026-10-11T08:26:00.795571+00:00"
+  "updated_utc": "2026-10-11T08:33:31.187250+00:00",
+  "progress": {
+    "increment": "actual_58_case_training_started",
+    "worker_pid": 68516,
+    "launcher_pid": 12344,
+    "observed_steps_at_startup": 613,
+    "runtime": "artifacts/WO-023/20261011-train58/runtime.json",
+    "log": "artifacts/WO-023/20261011-train58/metrics.jsonl",
+    "stdout": "artifacts/WO-023/20261011-train58-supervisor/stdout.log",
+    "stderr": "artifacts/WO-023/20261011-train58-supervisor/stderr.log",
+    "checkpoint": "artifacts/WO-023/20261011-train58/latest.pt",
+    "budget_seconds": 7200,
+    "evidence": "artifacts/WO-023/20261011-train58-supervisor/startup_evidence.json",
+    "next": "Check real worker PID/runtime; preserve GPU claim while alive. On completion inspect complete 15-case validation and resume/evaluate as needed; do not relaunch."
+  }
 }
