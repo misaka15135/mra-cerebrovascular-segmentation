@@ -14,5 +14,9 @@
   ],
   "resource": null,
   "evidence": "",
-  "blocker": "本地缺十月实现/权重/38类字典/冻结划分及ThreeLoss训练器，公开仓库无法访问；不影响新建基线。"
+  "blocker": "本地缺十月实现/权重/38类字典/冻结划分及ThreeLoss训练器，公开仓库无法访问；不影响新建基线。",
+  "lifecycle": "reference",
+  "superseded_by": [],
+  "updated_utc": "2026-10-11T07:54:38.898193+00:00",
+  "retirement_reason": "用户2026-10-11明确历史材料仅供参考、无需复现；转结果导向outcome-v2。保留真实执行状态与全部证据。"
 }

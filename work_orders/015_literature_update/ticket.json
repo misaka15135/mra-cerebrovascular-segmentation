@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "WO-015",
-  "title": "2026方法深读与持续查新",
+  "title": "按当前误差查新并转最小实验",
   "status": "todo",
   "priority": 3,
   "role": "research",
@@ -16,5 +16,8 @@
   ],
   "resource": null,
   "evidence": "",
-  "blocker": ""
+  "blocker": "",
+  "plan_version": "outcome-v2",
+  "lifecycle": "active",
+  "updated_utc": "2026-10-11T07:54:38.898193+00:00"
 }

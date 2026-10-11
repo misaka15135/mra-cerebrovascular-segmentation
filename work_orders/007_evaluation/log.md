@@ -21,3 +21,8 @@ DEC-030是自主保守选择。held-out17完整病例表缺失只限制独立评
 ## 2026-10-11 · 写权限恢复与原owner中断清理
 
 16:31原owner heartbeat-20261010-1631已认领后执行策略变为read-only。随后唤醒仅只读核查，无法落盘实现/日志或释放锁；数值评价、bootstrap和训练协议没有完成，不把唤醒次数计作工作进展。现在写权限恢复，CIM核验未见python/pythonw/curl/Slicer进程，scope/partition3绑定哈希不变。按原owner完成ready并生成看板，随后解除原coordinator/heartbeat锁；非自动过期强抢，不覆盖用户未跟踪文档。恢复证据artifacts/WO-007/20261011-write-access-recovery/recovery_evidence.json。下一增量仍为数值指标/unknown空类/整约束组重采样及工程协议冻结，training_ready=false，无新模型准确率。
+
+
+## 2026-10-11 · 重规划迁移
+
+此工单退出自动调度，历史task/status/evidence均保留，不伪结done。 lifecycle=superseded；承接工单=WO-020, WO-021。共享协调owner=replan-20261011；旧快照research/history/20261011_before_outcome_v2/tickets.json。

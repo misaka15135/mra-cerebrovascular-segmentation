@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "WO-021",
+  "title": "实现最小数值评价并签工程训练协议",
+  "status": "todo",
+  "priority": 0,
+  "role": "evaluation",
+  "owner": null,
+  "dependencies": [
+    "WO-019",
+    "WO-004",
+    "WO-005",
+    "WO-017"
+  ],
+  "write_paths": [
+    "src/mra/evaluation/outcome_metrics.py",
+    "tools/freeze_engineering_protocol.py",
+    "configs/outcome_v2/evaluation/",
+    "tests/test_outcome_metrics.py",
+    "research/engineering_protocol_v2.md",
+    "artifacts/WO-021/"
+  ],
+  "resource": null,
+  "completion_dependencies": ["WO-020"],
+  "evidence": null,
+  "blocker": "",
+  "lifecycle": "active",
+  "plan_version": "outcome-v2",
+  "created_utc": "2026-10-11T07:54:38.898193+00:00"
+}

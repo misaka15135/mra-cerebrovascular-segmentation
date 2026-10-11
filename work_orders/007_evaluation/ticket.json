@@ -21,7 +21,7 @@
   "resource": null,
   "evidence": "artifacts/WO-007/20261011-write-access-recovery/recovery_evidence.json",
   "blocker": "",
-  "updated_utc": "2026-10-11T07:35:54.899694+00:00",
+  "updated_utc": "2026-10-11T07:54:38.898193+00:00",
   "progress": {
     "increment": "production_must_link_and_provisional_engineering_partition",
     "tests": 23,
@@ -45,5 +45,11 @@
       "metrics_implemented": false,
       "next": "numeric_metrics_unknown_empty_support_group_bootstrap_and_engineering_protocol_hash_freeze"
     }
-  }
+  },
+  "lifecycle": "superseded",
+  "superseded_by": [
+    "WO-020",
+    "WO-021"
+  ],
+  "retirement_reason": "用户2026-10-11明确历史材料仅供参考、无需复现；转结果导向outcome-v2。保留真实执行状态与全部证据。"
 }

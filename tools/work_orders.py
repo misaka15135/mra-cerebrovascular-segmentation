@@ -65,8 +65,12 @@ def selection_lock(root, owner):
     finally:
         release(root, "selection", owner)
 
+def active(ticket):
+    """Lifecycle is orthogonal to execution status; retirement never fakes done."""
+    return ticket.get("lifecycle", "active") == "active"
+
 def ready(root, ticket, tickets):
-    return ticket["status"] in {"todo", "ready"} and all(
+    return active(ticket) and ticket["status"] in {"todo", "ready"} and all(
         tickets[d][1]["status"] == "done" for d in ticket["dependencies"]
     ) and not lock_path(root, ticket["id"]).exists()
 
@@ -100,6 +104,9 @@ def finish(root, ticket_id, owner, status, evidence, reason=""):
         if meta["owner"] != owner or ticket.get("owner") != owner:
             raise RuntimeError("Only the owner can finish a ticket")
         if status == "done":
+            tickets = read_tickets(root)
+            if any(tickets[d][1]["status"] != "done" for d in ticket.get("completion_dependencies", [])):
+                raise RuntimeError("Completion dependency is not done; implementation may proceed but delivery cannot be signed")
             if not evidence or not (root / evidence).exists():
                 raise RuntimeError("Done requires existing local evidence")
         if status == "blocked" and not reason:
@@ -111,11 +118,23 @@ def finish(root, ticket_id, owner, status, evidence, reason=""):
 def board(root):
     tickets = read_tickets(root)
     rows = ["# 工单看板", "", "`ticket.json` 是状态事实源；此表由 `tools/work_orders.py board` 生成。协作规则见 [WORKFLOW](WORKFLOW.md)。", "",
-            "| ID | 工单 | 状态 | 优先级 | 依赖 | 角色 |", "| --- | --- | --- | --- | --- | --- |"]
-    for tid, (path, t) in sorted(tickets.items()):
-        state = "ready" if ready(root, t, tickets) else t["status"]
-        rows.append(f"| {tid} | [{t['title']}]({path.parent.name}/task.md) | {state} | {t['priority']} | {', '.join(t['dependencies']) or '—'} | {t['role']} |")
-    (root / "work_orders/README.md").write_text("\n".join(rows) + "\n", encoding="utf-8")
+            "当前路线： [outcome-v2](../research/04_roadmap.md)。先读活动队列；历史材料仅作参考。", ""]
+    sections = [
+        ("活动队列", lambda t: active(t) and t["status"] != "done"),
+        ("已完成基础与交付", lambda t: active(t) and t["status"] == "done"),
+        ("历史参考与被替代工单（不调度）", lambda t: not active(t)),
+    ]
+    for title, include in sections:
+        rows.extend([f"## {title}", "", "| ID | 工单 | 状态 | 优先级 | 依赖 | 角色 | 生命周期 |", "| --- | --- | --- | --- | --- | --- | --- |", ])
+        for tid, (path, t) in sorted(tickets.items()):
+            if include(t):
+                state = "ready" if ready(root, t, tickets) else t["status"]
+                deps = ', '.join(t['dependencies']) or '—'
+                if t.get('completion_dependencies'):
+                    deps += '; 签收: ' + ', '.join(t['completion_dependencies'])
+                rows.append(f"| {tid} | [{t['title']}]({path.parent.name}/task.md) | {state} | {t['priority']} | {deps} | {t['role']} | {t.get('lifecycle', 'active')} |")
+        rows.append("")
+    (root / "work_orders/README.md").write_text("\n".join(rows).rstrip() + "\n", encoding="utf-8")
 
 def main():
     parser = argparse.ArgumentParser()

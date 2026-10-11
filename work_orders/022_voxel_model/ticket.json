@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "WO-022",
+  "title": "搭建自主轻量双头三维网络与推理入口",
+  "status": "todo",
+  "priority": 0,
+  "role": "model",
+  "owner": null,
+  "dependencies": [
+    "WO-020",
+    "WO-021"
+  ],
+  "write_paths": [
+    "src/mra/models/outcome_unet.py",
+    "src/mra/training/outcome_losses.py",
+    "src/mra/training/outcome_runner.py",
+    "src/mra/inference/outcome_predict.py",
+    "tools/train_outcome.py",
+    "tools/predict_outcome.py",
+    "configs/outcome_v2/model/",
+    "tests/test_outcome_model.py",
+    "artifacts/WO-022/"
+  ],
+  "resource": "gpu",
+  "evidence": null,
+  "blocker": "",
+  "lifecycle": "active",
+  "plan_version": "outcome-v2",
+  "created_utc": "2026-10-11T07:54:38.898193+00:00"
+}

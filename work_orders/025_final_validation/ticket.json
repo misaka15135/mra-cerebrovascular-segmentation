@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "WO-025",
+  "title": "冻结候选并交付全自动三维标注与验证边界",
+  "status": "todo",
+  "priority": 1,
+  "role": "evaluation",
+  "owner": null,
+  "dependencies": [
+    "WO-023",
+    "WO-024"
+  ],
+  "write_paths": [
+    "src/mra/inference/delivery_v2/",
+    "tools/export_outcome_delivery.py",
+    "configs/outcome_v2/release/",
+    "tests/test_outcome_delivery.py",
+    "research/final_validation_v2.md",
+    "artifacts/WO-025/"
+  ],
+  "resource": "gpu",
+  "evidence": null,
+  "blocker": "",
+  "lifecycle": "active",
+  "plan_version": "outcome-v2",
+  "created_utc": "2026-10-11T07:54:38.898193+00:00"
+}

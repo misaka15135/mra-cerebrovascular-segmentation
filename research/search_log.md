@@ -51,3 +51,9 @@
 ## 2026-10-09 · 输入来源与重采样模块定向核查
 
 只读179 MRB场景/TOF头、四包SHA样本及198来源补充；固定Slicer v5.12.4参数XML全文、C++63–181行选段，官方Volumes概览/信息/显示选段及短Resample文档，未编译/运行模块、未全文论文或重复周查新。两网页web工具可读、urllib下载403；固定XML/C++下载成功并存SHA，失败/阅读层级见artifacts/WO-017/20261009-1544-cohort/provenance_review.json。采集输入与kernel不因场景参数而认证；DEC-024对应WO-007来源冻结及WO-012同已存输入的model-grid消融，真实raw对照等待可对应采集来源。
+
+
+## 2026-10-11 · outcome-v2定向核查
+
+查询3D U-Net learning dense volumetric segmentation sparse annotation arxiv；打开原作者arXiv:1606.06650摘要（https://arxiv.org/abs/1606.06650），仅摘要阅读。新双头路线为自主假设，不借肾脏实验分数论证MRA命名。补LIT-015。不是全量每周查新，完整查新仍2026-10-16。
+调度核查官方https://developers.openai.com/codex/app/automations（重定向https://learn.chatgpt.com/docs/automations?surface=app），用于更新现有mra任务，不创建重复调度。无研究数据上传。

@@ -7,6 +7,10 @@
   "destination": "current_thread",
   "created_on_client_date": "2026-10-09",
   "timezone": "Asia/Shanghai",
-  "tool_result": "Created automation in the app; automationId=mra; status=ACTIVE",
-  "prompt_source": "automation/prompt.md"
+  "tool_result": "Updated automation in the app; automationId=mra; status=ACTIVE",
+  "prompt_source": "automation/prompt.md",
+  "plan_version": "outcome-v2",
+  "updated_utc": "2026-10-11T07:57:34.128244+00:00",
+  "prompt_verified_by_local_readback": true,
+  "evidence": "artifacts/WO-019/20261011-outcome-v2/verification.json"
 }

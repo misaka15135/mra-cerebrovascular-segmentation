@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "WO-023",
+  "title": "完成首轮真实训练与开发集误差报告",
+  "status": "todo",
+  "priority": 0,
+  "role": "experiment",
+  "owner": null,
+  "dependencies": [
+    "WO-022"
+  ],
+  "write_paths": [
+    "configs/outcome_v2/runs/",
+    "tools/evaluate_outcome.py",
+    "artifacts/WO-023/"
+  ],
+  "resource": "gpu",
+  "evidence": null,
+  "blocker": "",
+  "lifecycle": "active",
+  "plan_version": "outcome-v2",
+  "created_utc": "2026-10-11T07:54:38.898193+00:00"
+}

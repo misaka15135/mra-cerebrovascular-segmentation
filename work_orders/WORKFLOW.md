@@ -37,3 +37,11 @@
 | coordinator | work_orders/与共享状态 | 依赖/锁/合并/每小时调度 |
 
 新文件接口建议含schema_version；变更须附迁移说明并标记受影响工单。只为后续协作预留角色，不代表本轮已启动多个Agent。
+
+
+## outcome-v2 生命周期与调度（2026-10-11）
+
+执行状态仍为todo/ready/in_progress/blocked/done；新增独立lifecycle=active/reference/superseded。缺省active兼容旧工单。
+reference/superseded保留原status/evidence，不自动认领、不算已完成；新活动工单不能靠退休旧依赖“假放行”。恢复旧工单必须持coordinator显式修改lifecycle并记录理由。
+看板分别列活动队列、已完成基础、历史参考。next/claim只消费active且依赖done的工单。每个工单自己的task/ticket/log是默认责任路径，ticket.write_paths声明实现/产物独占范围。
+WO-021可先独立开发指标，completion_dependencies=[WO-020]由工具在finish done时强制检查，签协议须绑定WO-020真实交付，不能因两个工单同时ready而跳过绑定。普通dependencies约束开工，completion_dependencies额外约束签收；未满足签收条件可继续实现或finish ready交回队列，不能伪结done。公共看板/决策/状态统一coordinator；GPU工单resource=gpu，只能单重任务。

@@ -47,5 +47,51 @@ class TicketClaims(unittest.TestCase):
         with self.assertRaises(ValueError):
             work.acquire(self.root, "valid", "")
 
+    def test_retired_ready_ticket_cannot_be_claimed(self):
+        path, ticket = work.read_tickets(self.root)["WO-A"]
+        for lifecycle in ("reference", "superseded"):
+            ticket.update(status="ready", lifecycle=lifecycle)
+            work.write_json(path, ticket)
+            with self.assertRaises(RuntimeError):
+                work.claim(self.root, "WO-A", "alice")
+            self.assertFalse(work.lock_path(self.root, "WO-A").exists())
+            self.assertEqual(work.read_tickets(self.root)["WO-A"][1]["status"], "ready")
+
+    def test_retiring_blocker_does_not_fake_dependency_completion(self):
+        path, ticket = work.read_tickets(self.root)["WO-A"]
+        ticket.update(status="blocked", lifecycle="reference", blocker="old source absent")
+        work.write_json(path, ticket)
+        with self.assertRaises(RuntimeError):
+            work.claim(self.root, "WO-C", "alice")
+        self.assertEqual(work.read_tickets(self.root)["WO-A"][1]["blocker"], "old source absent")
+
+    def test_parallel_work_can_start_but_signoff_requires_upstream_delivery(self):
+        path, ticket = work.read_tickets(self.root)["WO-B"]
+        ticket.update(write_paths=["metrics"], completion_dependencies=["WO-A"])
+        work.write_json(path, ticket)
+        work.claim(self.root, "WO-B", "metrics-owner")
+        proof = self.root / "proof.json"
+        proof.write_text("{}", encoding="utf-8")
+        with self.assertRaises(RuntimeError):
+            work.finish(self.root, "WO-B", "metrics-owner", "done", "proof.json")
+        self.assertTrue(work.lock_path(self.root, "WO-B").exists())
+        work.claim(self.root, "WO-A", "data-owner")
+        work.finish(self.root, "WO-A", "data-owner", "done", "proof.json")
+        work.finish(self.root, "WO-B", "metrics-owner", "done", "proof.json")
+
+    def test_board_separates_history_and_next_has_only_active_tickets(self):
+        for tid, (path, ticket) in work.read_tickets(self.root).items():
+            ticket.update(title=tid, priority=0, role="test")
+            if tid == "WO-B":
+                ticket.update(lifecycle="superseded")
+            work.write_json(path, ticket)
+        work.board(self.root)
+        rendered = (self.root / "work_orders/README.md").read_text(encoding="utf-8")
+        live, history = rendered.split("## 历史参考与被替代工单")
+        self.assertNotIn("[WO-B]", live)
+        self.assertIn("[WO-B]", history)
+        tickets = work.read_tickets(self.root)
+        self.assertEqual([tid for tid, (_, t) in tickets.items() if work.ready(self.root, t, tickets)], ["WO-A"])
+
 if __name__ == "__main__":
     unittest.main()
