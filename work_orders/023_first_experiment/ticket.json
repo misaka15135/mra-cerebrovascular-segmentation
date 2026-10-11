@@ -2,10 +2,10 @@
   "schema_version": 1,
   "id": "WO-023",
   "title": "完成首轮真实训练与开发集误差报告",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 0,
   "role": "experiment",
-  "owner": null,
+  "owner": "train-20261011",
   "dependencies": [
     "WO-022"
   ],
@@ -19,5 +19,6 @@
   "blocker": "",
   "lifecycle": "active",
   "plan_version": "outcome-v2",
-  "created_utc": "2026-10-11T07:54:38.898193+00:00"
+  "created_utc": "2026-10-11T07:54:38.898193+00:00",
+  "updated_utc": "2026-10-11T08:26:00.795571+00:00"
 }

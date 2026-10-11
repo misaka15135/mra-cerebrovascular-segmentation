@@ -1,3 +1,11 @@
 # WO-023 工作日志
 
 2026-10-11由WO-019创建outcome-v2工单；尚未执行，未训练、未产生成绩。后续每轮追加时间/owner/命令/证据/失败/下一步。
+
+## 2026-10-11 · train-20261011 · 首轮58/15训练开工
+
+022已真实200步、5步恢复、整幅开发影像输出验收，原子认领本工单gpu。两例同patch平均loss下降但开发单例Top1低，不能冒称泛化达标；本工单从随机初始化开始58例训练，15例只作完整开发评价，不用test10或Fudan隔离范围，不要求补旧材料。
+
+预先配置configs/outcome_v2/runs/first58.json：seed20261011，64³/batch1/base16，AdamW1e-3；每例64patch，58例3728步为一轮、最多60轮223680步，含缓存/验证的wall-clock上限7200s；每3728步原网格image-only评价15例、curve Top1等权选best（同分保留早轮）、10次无改善停。预算到只保存已有checkpoint；验证不完整不参与best选择，不伪造全15成绩。
+
+独立数据输入/最小协议/模型分别本地提交f36a264、231f7e4、4ed538a，临床原输入和冻结scope/partition不改；首启动链同一branch逐单提交。正式worker启动前合并master、重新签与稳定字节相符的工程协议（同逻辑口径、历史协议保留），登记run_manifest/PID/日志/checkpoint/code快照。gpu claim跨唤醒保留；下一小时只检查worker/runtime，不重复启动。
