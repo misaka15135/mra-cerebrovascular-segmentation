@@ -9,7 +9,7 @@
 | ID | 工单 | 状态 | 优先级 | 依赖 | 角色 | 生命周期 |
 | --- | --- | --- | --- | --- | --- | --- |
 | WO-015 | [按当前误差查新并转最小实验](015_literature_update/task.md) | ready | 3 | WO-000 | research | active |
-| WO-024 | [按实际误差选择一个改进并做公平消融](024_evidence_ablation/task.md) | ready | 1 | WO-023 | model | active |
+| WO-024 | [按实际误差选择一个改进并做公平消融](024_evidence_ablation/task.md) | in_progress | 1 | WO-023 | model | active |
 | WO-025 | [冻结候选并交付全自动三维标注与验证边界](025_final_validation/task.md) | todo | 1 | WO-023, WO-024 | evaluation | active |
 
 ## 已完成基础与交付

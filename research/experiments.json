@@ -1757,6 +1757,41 @@
         "contralateral_same_name_fraction": 0.2705835954767811,
         "top1_given_named_prediction": 0.2981207973704785
       }
+    },
+    {
+      "id": "EXP-043",
+      "title": "TOF全affine/FOV归一化RAS位置单因素命名消融",
+      "ticket": "WO-024",
+      "status": "running",
+      "seed": 20261011,
+      "dataset": "58/15 provisional engineering groups; same original manifest and fixed37 eligible baseline classes",
+      "manifest_sha256": "88356d10b9a024f5a637b332661b086f01fe3f6bca6ca1e6b8590ab39625e123",
+      "protocol_sha256": "024566b67a6251e21493e85bb3e05323adab5c2bcbbc23d72d0beea2ba18138e",
+      "worker_pid": 42968,
+      "max_steps": 18640,
+      "wall_limit_seconds": 7200,
+      "matched_validation_steps": [
+        3728,
+        7456,
+        11184,
+        14912,
+        18640
+      ],
+      "software": {
+        "python": "3.10.20",
+        "torch": "2.3.1+cu121",
+        "cuda": "12.1",
+        "numpy": "1.26.2"
+      },
+      "source_commit": "d2101b7c3478a3c050519b48b0272f1cb4088b4f",
+      "weights_sha256": "9fb655f6f723f79fe113f07f4754d902afc80ae3e2f77e29c7630ab9805d25b8",
+      "weights_step": 1100,
+      "run_manifest": "artifacts/WO-024/20261012-position58/run_manifest.json",
+      "pre_registration": "configs/outcome_v2/ablations/ras_position_v1.json",
+      "evidence": "artifacts/WO-024/20261012-position-supervisor/startup_evidence.json",
+      "patient_independence_verified": false,
+      "clinical_accuracy": null,
+      "accuracy_improvement": null
     }
   ]
 }

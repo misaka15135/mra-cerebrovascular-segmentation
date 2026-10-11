@@ -25,5 +25,21 @@
   "lifecycle": "active",
   "plan_version": "outcome-v2",
   "created_utc": "2026-10-11T07:54:38.898193+00:00",
-  "updated_utc": "2026-10-11T23:42:42.817770+00:00"
+  "updated_utc": "2026-10-11T23:49:03.379299+00:00",
+  "progress": {
+    "increment": "single_factor_ras_candidate_training_started",
+    "variant": "ras-position",
+    "worker_pid": 42968,
+    "launcher_pid": 70940,
+    "runtime": "artifacts/WO-024/20261012-position58/runtime.json",
+    "log": "artifacts/WO-024/20261012-position58/metrics.jsonl",
+    "stdout": "artifacts/WO-024/20261012-position-supervisor/stdout.log",
+    "stderr": "artifacts/WO-024/20261012-position-supervisor/stderr.log",
+    "checkpoint": "artifacts/WO-024/20261012-position58/latest.pt",
+    "budget_seconds": 7200,
+    "max_steps": 18640,
+    "observed_steps": 1136,
+    "evidence": "artifacts/WO-024/20261012-position-supervisor/startup_evidence.json",
+    "next": "While worker healthy only check progress; no duplicate GPU process or source edits. On exit require the five matched complete15 validation steps, select earlier-tie best; paired case/group bootstrap and fixed37 macro-class/no-harm check before any gain claim. Original baseline and pilot are preserved; candidate started fresh seed, not resumed pilot."
+  }
 }
