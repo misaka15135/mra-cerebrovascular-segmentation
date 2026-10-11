@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "WO-021",
   "title": "实现最小数值评价并签工程训练协议",
-  "status": "todo",
+  "status": "done",
   "priority": 0,
   "role": "evaluation",
   "owner": null,
@@ -21,10 +21,13 @@
     "artifacts/WO-021/"
   ],
   "resource": null,
-  "completion_dependencies": ["WO-020"],
-  "evidence": null,
+  "completion_dependencies": [
+    "WO-020"
+  ],
+  "evidence": "artifacts/WO-021/20261011-minimum/engineering_protocol.json",
   "blocker": "",
   "lifecycle": "active",
   "plan_version": "outcome-v2",
-  "created_utc": "2026-10-11T07:54:38.898193+00:00"
+  "created_utc": "2026-10-11T07:54:38.898193+00:00",
+  "updated_utc": "2026-10-11T08:10:29.609106+00:00"
 }
