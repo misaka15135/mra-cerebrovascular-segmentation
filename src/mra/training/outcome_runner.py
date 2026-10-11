@@ -8,6 +8,7 @@ import time
 import platform
 import subprocess
 import shutil
+from collections import OrderedDict
 from datetime import datetime,timezone
 import numpy as np
 import torch
@@ -140,13 +141,22 @@ def train(args):
     for filename,digest in run['code_hashes'].items():
         target=snapshot/Path(filename).name;shutil.copy2(root/filename,target)
         if sha_file(target)!=digest:raise ValueError('Source changed while starting run')
-    start=time.monotonic();records=[];samplers={};fixed=[];step=initial_step;skipped=0
+    start=time.monotonic();records=[];samplers=OrderedDict();fixed=[];step=initial_step;skipped=0
+    def release_oldest_sampler():
+        _,old=samplers.popitem(last=False)
+        # Patches own copied arrays, so closing the source mapping cannot invalidate a batch.
+        for array in old.arrays.values():
+            mapping=getattr(array,'_mmap',None)
+            if mapping is not None:mapping.close()
+        old.arrays.clear()
     def sampler(row):
         key=row['case_id']
         if key not in samplers:
+            while len(samplers)>=2:release_oldest_sampler()
             print('Caching training case',key,flush=True)
             directory=prepare_case(doc,row,args.cache)
             samplers[key]=CasePatches(directory,(args.patch,)*3)
+        samplers.move_to_end(key)
         return samplers[key]
     if args.mode=='pilot':
         setup_rng=np.random.default_rng(args.seed)
@@ -190,6 +200,7 @@ def train(args):
                 save_json(args.output/'runtime.json',{'worker_pid':os.getpid(),'state':'running','last_step':step,'log':str(args.output/'metrics.jsonl'),'checkpoint':str(args.output/'latest.pt'),'budget_seconds':args.max_seconds})
                 if args.mode=='train' and args.validation_interval and step%args.validation_interval==0:
                     checkpoint('latest.pt')
+                    while samplers:release_oldest_sampler()
                     validation=evaluate_model(model,doc,args.cache,args.output/f'validation-step-{step}',args.patch,start+args.max_seconds)
                     score=validation['case_equal_mean']
                     if validation['complete'] and score is not None:

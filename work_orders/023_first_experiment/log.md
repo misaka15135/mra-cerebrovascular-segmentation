@@ -14,3 +14,7 @@
 ## 2026-10-11 · 正式后台训练已启动并核验
 
 Start-Process -WindowStyle Hidden启动venv launcher12344，真实worker68516；UTF-8/PYTHONPATH=src。命令tools/train_outcome.py --manifest artifacts/WO-020/20261011-first-inputs/training_manifest.json --protocol artifacts/WO-023/20261011-train58-supervisor/engineering_protocol.json --cache artifacts/WO-020/20261011-first-inputs/cache --output artifacts/WO-023/20261011-train58 --ticket WO-023 --owner train-20261011 --mode train --cases 58 --steps 223680 --max-seconds 7200 --validation-interval 3728。现场已观察613实际优化步、10训练病例，不把configured58写成已完成58。latest.pt已存在，runtime=running；CPU逐例懒缓存期间最后step不更新属于正常，先看stdout和PID。完整15例验证在每3728步，当前未完成验证，不假填新开发精度。stdout/stderr和startup_evidence路径见ticket.progress，GPU工单锁跨唤醒保留，heartbeat/coordinator短锁本轮收尾后释放。源代码提交e3706a9与source_snapshot绑定；post-merge旧scope/partition消费通过，新协议另存23/supervisor，21原协议保留。
+
+## 2026-10-11 · train-20261011 · 恢复后台训练与内存修复
+
+用户授权继续停止任务，先核验无python训练worker、缓存没有缺cache.json目录；延续本owner GPU claim并通过工具显式刷新heartbeat/coordinator短锁。其他WO-015未提交改动和用户文档不触碰。旧worker安全停止前1416步，最近checkpoint1400步；恢复将重做16步，旧日志不删。病例sampler改为LRU最多2个，淘汰显式关闭memmap，完整开发验证前清空；模型/损失/seed/split/protocol不变。直接执行源码内LRU函数验证容量、命中顺序、映射关闭、已复制batch有效、清空共5项通过，证据resume_preflight.json。原运行已消耗661.953s，恢复预登记6538s和剩余222280步，累计活动训练/缓存/验证预算不超过原7200s（进程初始化另记）；后台隐藏启动，保留GPU锁，后续只检查实际进程/日志。尚无完整15例验证或准确率提升。

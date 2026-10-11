@@ -12,7 +12,9 @@
   "write_paths": [
     "configs/outcome_v2/runs/",
     "tools/evaluate_outcome.py",
-    "artifacts/WO-023/"
+    "artifacts/WO-023/",
+    "src/mra/training/outcome_runner.py",
+    "artifacts/WO-020/20261011-first-inputs/cache/"
   ],
   "resource": "gpu",
   "evidence": null,
@@ -20,7 +22,7 @@
   "lifecycle": "active",
   "plan_version": "outcome-v2",
   "created_utc": "2026-10-11T07:54:38.898193+00:00",
-  "updated_utc": "2026-10-11T08:33:31.187250+00:00",
+  "updated_utc": "2026-10-11T13:28:36.238580+00:00",
   "progress": {
     "increment": "actual_58_case_training_started",
     "worker_pid": 68516,
