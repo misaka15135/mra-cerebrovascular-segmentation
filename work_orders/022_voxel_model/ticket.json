@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "WO-022",
   "title": "搭建自主轻量双头三维网络与推理入口",
-  "status": "todo",
+  "status": "done",
   "priority": 0,
   "role": "model",
   "owner": null,
@@ -22,9 +22,10 @@
     "artifacts/WO-022/"
   ],
   "resource": "gpu",
-  "evidence": null,
+  "evidence": "artifacts/WO-022/20261011-full-probe/completion_evidence.json",
   "blocker": "",
   "lifecycle": "active",
   "plan_version": "outcome-v2",
-  "created_utc": "2026-10-11T07:54:38.898193+00:00"
+  "created_utc": "2026-10-11T07:54:38.898193+00:00",
+  "updated_utc": "2026-10-11T08:26:00.428127+00:00"
 }
