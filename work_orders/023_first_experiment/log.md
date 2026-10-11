@@ -28,3 +28,7 @@ Start-Process -WindowStyle Hidden启动venv launcher12344，真实worker68516；
 无需补推理/重训，复用best对应的完整原网格输出作CPU误差分析；预算900s，输出病例/类/曲线毫米混淆、漏分/unknown/同名对侧错误、二值/覆盖与hash。远端命名组不能替代实测小管径，未测明确null/false。源码tools/analyze_outcome.py，手算分解/双侧混淆/空支持测试与compile通过，并将导出NIfTI采样Top1逐例与训练评价一致性作为实际运行验收。原输入只读，其他工单/用户改动未触碰，不重复查新。训练完成证据training_completion.json；后台分析保留WO-023锁，尚未结done，待报告完成验收。
 
 后台CPU分析launcher61476/worker78352，现场已处理15/15且stderr为空；真实日志推进、未重新训练或加载GPU。命令/预算/启动证据analysis_startup.json，运行时入口已替换ticket.progress，原训练入口另存training_history。当前最佳15例二值Dice 0.645977；完整归因报告产生后再验收结单。
+
+最终验收：CPU审计21.453s，全部15例导出标签采样Top1与训练评价逐例一致；40类报告/逐曲线/混淆/15输出hash已保存，12项最终核验通过。best14912：病例等权Top1 29.0146%、二值Dice64.5977%、Recall88.1591%；37支持类macroTop1 13.0488%。池化曲线漏分2.7830%、同名对侧错误27.0584%、unknown0（阈值0不等于确定）。细血管管径未测；远端组仅作命名分组。
+
+验收元数据首次JSON写入因numpy.bool_不能序列化失败，finish正确拒绝缺证据，没有结单；先前f25559e提交标题过早写Accept，实际仅中间分析登记。现显式转原生bool修复，全部checks重核并保存completion_evidence.json；不重跑训练/推理。工单按工程结果签收，不是临床精度，下一就绪024优先物理位置单因素假设，收益待证实。

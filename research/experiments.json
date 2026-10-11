@@ -1703,7 +1703,7 @@
     {
       "id": "EXP-042",
       "title": "58train/15validation首轮自主影像模型训练",
-      "status": "training_completed_error_audit_running",
+      "status": "completed_engineering_development_baseline",
       "ticket": "WO-023",
       "seed": 20261011,
       "dataset": "58/15 provisional engineering constraint groups",
@@ -1716,11 +1716,11 @@
         "cuda": "12.1",
         "numpy": "1.26.2"
       },
-      "worker_pid": 78352,
+      "worker_pid": null,
       "budget_seconds": 7200,
-      "weights_sha256": null,
+      "weights_sha256": "99ff50f18f8718d8e4e9432c1ce5e7c2940577e5e55bfeda5ea1b8dbc92443a4",
       "run_manifest": "artifacts/WO-023/20261011-train58-resume/run_manifest.json",
-      "evidence": "artifacts/WO-023/20261011-train58-supervisor/training_completion.json",
+      "evidence": "artifacts/WO-023/20261011-best14912-errors/completion_evidence.json",
       "clinical_accuracy": null,
       "accuracy_improvement": null,
       "previous_runs": [
@@ -1742,7 +1742,21 @@
       "selected_step": 14912,
       "selected_development_top1": 0.29014573129049714,
       "selected_binary_dice": 0.6459766440265434,
-      "analysis_evidence": "artifacts/WO-023/20261011-train58-supervisor/analysis_startup.json"
+      "analysis_evidence": "artifacts/WO-023/20261011-train58-supervisor/analysis_startup.json",
+      "error_report": "artifacts/WO-023/20261011-best14912-errors/report.json",
+      "error_summary": {
+        "reference_length_mm": 78353.12539797969,
+        "correct_length_mm": 22708.634173282484,
+        "missed_length_mm": 2180.532363277115,
+        "unknown_length_mm": 0.0,
+        "wrong_named_length_mm": 53463.95886142009,
+        "contralateral_same_name_length_mm": 21201.07038702844,
+        "top1": 0.2898242291923689,
+        "missed_fraction": 0.027829551816874167,
+        "unknown_fraction": 0.0,
+        "contralateral_same_name_fraction": 0.2705835954767811,
+        "top1_given_named_prediction": 0.2981207973704785
+      }
     }
   ]
 }
