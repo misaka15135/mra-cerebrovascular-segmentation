@@ -12,7 +12,7 @@
 
 work_orders工具新增lifecycle过滤及签收依赖：旧任务不能被next/claim选中，退休不假冒done；WO-021允许与数据接口独立开发，但必须等WO-020验收才可签done。所有重GPU票resource=gpu；分角色独占路径为未来多人协作预留，本轮未开启Agent。
 
-执行.venv/Scripts/python.exe artifacts/WO-019/20261011-outcome-v2/replan.py；8项test_work_orders单元测试最终OK（含签收强制依赖），verify_plan.py共126项检查通过（含27工单依赖存在/无环、旧状态与证据不变、冻结scope SHA与proposal_v3消费成功、两个独立路径无冲突、实际调度读回）。未重读临床payload、未重生成proxy、未安装模型依赖或训练。
+执行.venv/Scripts/python.exe artifacts/WO-019/20261011-outcome-v2/replan.py；8项test_work_orders单元测试最终OK（含签收强制依赖），verify_plan.py共126项检查通过（含26工单依赖存在/无环、旧状态与证据不变、冻结scope SHA与proposal_v3消费成功、两个独立路径无冲突、实际调度读回）。未重读临床payload、未重生成proxy、未安装模型依赖或训练。
 
 调用automation_update mode=update id=mra，实际返回Updated automation in the app、status=ACTIVE；只修改推进prompt，原每小时周期、当前thread、name和created_at保留。工具管理的automation.toml读回与工作区prompt一致，registration.json记录真实结果；没有手写调度或创建重复任务。
 
@@ -21,3 +21,5 @@ work_orders工具新增lifecycle过滤及签收依赖：旧任务不能被next/c
 结单后next输出首次未设置PYTHONIOENCODING而显示中文乱码；仅终端解码，ticket/Markdown保持UTF-8，之后明确设置UTF-8并复核。签收依赖同时在看板依赖列显示，避免多人只看表而遗漏WO-021签协议门槛。
 
 最终8测试仍OK；git diff --check发现看板末尾多空行，提交链因此在add前停止。修正生成器尾部换行后重新生成/核查；保留记录，不将失败提交称成功。
+
+本地提交42947ff已fast-forward至master，合并后load_partition再次消费成功；仅用户原未跟踪文档保留，原输入及冻结绑定不变，短任务锁已释放。后续只修正文中工单总数为26，不改变规划或执行状态。
