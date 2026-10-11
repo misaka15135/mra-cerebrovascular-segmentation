@@ -26,3 +26,5 @@ Start-Process -WindowStyle Hidden启动venv launcher12344，真实worker68516；
 实际worker退出且runtime/summary为completed_budgeted_run，最新checkpoint SHA与summary一致。终步20033，本接续18633实际优化步；累计wall约7200.813s，最后patch/检查导致超过7200s约0.813s，如实保留。5次完整15例验证（3728/7456/11184/14912/18640），预登记Top1选14912步best，病例等权曲线Top1 0.2901457313；非独立精度，不与两例单probe跨数据比较技术收益。
 
 无需补推理/重训，复用best对应的完整原网格输出作CPU误差分析；预算900s，输出病例/类/曲线毫米混淆、漏分/unknown/同名对侧错误、二值/覆盖与hash。远端命名组不能替代实测小管径，未测明确null/false。源码tools/analyze_outcome.py，手算分解/双侧混淆/空支持测试与compile通过，并将导出NIfTI采样Top1逐例与训练评价一致性作为实际运行验收。原输入只读，其他工单/用户改动未触碰，不重复查新。训练完成证据training_completion.json；后台分析保留WO-023锁，尚未结done，待报告完成验收。
+
+后台CPU分析launcher61476/worker78352，现场已处理15/15且stderr为空；真实日志推进、未重新训练或加载GPU。命令/预算/启动证据analysis_startup.json，运行时入口已替换ticket.progress，原训练入口另存training_history。当前最佳15例二值Dice 0.645977；完整归因报告产生后再验收结单。

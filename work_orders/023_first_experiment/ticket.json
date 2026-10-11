@@ -23,8 +23,22 @@
   "lifecycle": "active",
   "plan_version": "outcome-v2",
   "created_utc": "2026-10-11T07:54:38.898193+00:00",
-  "updated_utc": "2026-10-11T13:31:19.875694+00:00",
+  "updated_utc": "2026-10-11T15:48:20.039376+00:00",
   "progress": {
+    "increment": "first_training_complete_fixed_best_error_analysis",
+    "worker_pid": 78352,
+    "launcher_pid": 61476,
+    "runtime": "artifacts/WO-023/20261011-best14912-errors/runtime.json",
+    "log": "artifacts/WO-023/20261011-train58-supervisor/analysis-stdout.log",
+    "stdout": "artifacts/WO-023/20261011-train58-supervisor/analysis-stdout.log",
+    "stderr": "artifacts/WO-023/20261011-train58-supervisor/analysis-stderr.log",
+    "checkpoint": "artifacts/WO-023/20261011-train58-resume/best.pt",
+    "budget_seconds": 900,
+    "observed_completed_cases": 15,
+    "evidence": "artifacts/WO-023/20261011-train58-supervisor/analysis_startup.json",
+    "next": "Read CPU-analysis runtime/report; verify full 15 cases, native Top1 agreement and error decomposition. On completed evidence finish WO-023 with owner train-20261011 and release resource; next ready WO-024 uses actual error evidence. No new training just to repeat inference."
+  },
+  "training_history": {
     "increment": "checkpoint_resumed_with_bounded_case_cache",
     "worker_pid": 47612,
     "launcher_pid": 50344,

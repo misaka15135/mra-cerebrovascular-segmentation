@@ -1703,7 +1703,7 @@
     {
       "id": "EXP-042",
       "title": "58train/15validation首轮自主影像模型训练",
-      "status": "running",
+      "status": "training_completed_error_audit_running",
       "ticket": "WO-023",
       "seed": 20261011,
       "dataset": "58/15 provisional engineering constraint groups",
@@ -1716,11 +1716,11 @@
         "cuda": "12.1",
         "numpy": "1.26.2"
       },
-      "worker_pid": 47612,
+      "worker_pid": 78352,
       "budget_seconds": 7200,
-      "weights_sha256": "18bfe8ee5639e2343d6ee8eac119be3cd957c57593cdb31e775b3c0b001b12e8",
+      "weights_sha256": null,
       "run_manifest": "artifacts/WO-023/20261011-train58-resume/run_manifest.json",
-      "evidence": "artifacts/WO-023/20261011-train58-supervisor/resume_evidence.json",
+      "evidence": "artifacts/WO-023/20261011-train58-supervisor/training_completion.json",
       "clinical_accuracy": null,
       "accuracy_improvement": null,
       "previous_runs": [
@@ -1736,7 +1736,13 @@
       "observed_step": 1600,
       "resume_checkpoint_step": 1400,
       "cache_policy": "LRU two mapped cases; clear before full validation",
-      "weights_step": 1600
+      "weights_step": 14912,
+      "training_last_step": 20033,
+      "complete_validation_rounds": 5,
+      "selected_step": 14912,
+      "selected_development_top1": 0.29014573129049714,
+      "selected_binary_dice": 0.6459766440265434,
+      "analysis_evidence": "artifacts/WO-023/20261011-train58-supervisor/analysis_startup.json"
     }
   ]
 }
