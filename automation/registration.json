@@ -1,16 +1,19 @@
 {
   "automation_id": "mra",
   "kind": "heartbeat",
-  "name": "MRA 每小时工单推进",
+  "name": "MRA 每小时训练与工单推进",
   "status": "ACTIVE",
   "schedule": "每小时一次",
   "destination": "current_thread",
   "created_on_client_date": "2026-10-09",
   "timezone": "Asia/Shanghai",
-  "tool_result": "Updated automation in the app; automationId=mra; status=ACTIVE",
+  "tool_result": "Recreated missing mra heartbeat and updated prompt; app returned ACTIVE; local registry readback verified",
   "prompt_source": "automation/prompt.md",
   "plan_version": "outcome-v2",
-  "updated_utc": "2026-10-11T07:57:34.128244+00:00",
+  "updated_utc": "2026-10-11T14:45:47.248904+00:00",
   "prompt_verified_by_local_readback": true,
-  "evidence": "artifacts/WO-019/20261011-outcome-v2/verification.json"
+  "evidence": "artifacts/WO-019/20261011-hourly-background/verification.json",
+  "target_thread_id": "01a11c92-f178-7502-a244-3beb87dbb93c",
+  "recreated_on_client_date": "2026-10-11",
+  "policy_version": "outcome-v2-background-first"
 }

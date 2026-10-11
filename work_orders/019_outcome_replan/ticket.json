@@ -23,5 +23,11 @@
   "blocker": "",
   "plan_version": "outcome-v2",
   "lifecycle": "active",
-  "updated_utc": "2026-10-11T07:58:11.656594+00:00"
+  "updated_utc": "2026-10-11T07:58:11.656594+00:00",
+  "automation_refresh": {
+    "updated_utc": "2026-10-11T14:45:47.248904+00:00",
+    "evidence": "artifacts/WO-019/20261011-hourly-background/verification.json",
+    "status": "ACTIVE",
+    "policy": "background-first hourly"
+  }
 }

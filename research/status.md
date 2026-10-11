@@ -13,6 +13,8 @@
 - WO-023后台训练已从1400步恢复：旧worker已停止、1416步日志保留，重做16步；新worker47612、launcher50344，现场已到1600步，checkpoint1600步。LRU最多2病例，CPU现场约2.03GiB、GPU分配峰值0.383GiB；剩余6538s（原7200s扣除已运行662s），每3728步完整开发验证。新runtime/log/checkpoint见ticket.progress与resume_evidence；GPU锁保留，活跃时仅必要健康检查，不重复启动。
 - WO-019已验收：旧计划及状态快照保存，8项协作测试通过，126项计划/输入绑定/实际调度读回检查通过。小时任务mra保持ACTIVE和原周期/线程，已改按新工单推进；当时next为WO-020/021，现优先接续运行中的WO-023。
 
+- 每小时调度已按用户要求重建：旧mra已不存在，工具create/update成功，当前对话每小时ACTIVE；健康训练仅轻量检查，结束后补完整评价、误差报告、单因素消融和交付。注册/prompt7项读回通过，证据artifacts/WO-019/20261011-hourly-background/verification.json。
+
 以下保留历史阶段事实；其中旧“下一步/主线/训练依赖”已由当前计划替代。
 
 - 用户目标/授权：准确率优先、模型不限；离开期间自主选择并记录。

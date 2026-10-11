@@ -23,3 +23,7 @@ work_orders工具新增lifecycle过滤及签收依赖：旧任务不能被next/c
 最终8测试仍OK；git diff --check发现看板末尾多空行，提交链因此在add前停止。修正生成器尾部换行后重新生成/核查；保留记录，不将失败提交称成功。
 
 本地提交42947ff已fast-forward至master，合并后load_partition再次消费成功；仅用户原未跟踪文档保留，原输入及冻结绑定不变，短任务锁已释放。后续只修正文中工单总数为26，不改变规划或执行状态。
+
+## 2026-10-11 · schedule-20261011 · 重建每小时后台推进
+
+用户明确重新制定每小时任务，持heartbeat/coordinator；发现旧mra注册已不存在，官方update确认缺失，故create当前thread heartbeat并update完整指令，实际ACTIVE每小时。后台健康检查优先，退出后完整评价/归因再消融交付；原WO-023 worker47612未重启/修改。7项本地读回核验通过，证据artifacts/WO-019/20261011-hourly-background/verification.json，旧prompt独立快照保留。同步automation/prompt/registration/README及status；其他WO-015和用户文件改动未覆盖，释放短锁，保留训练GPUclaim。原WO-019验收证据不覆盖，不把调度当训练精度。
