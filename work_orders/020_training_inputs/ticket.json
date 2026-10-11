@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "WO-020",
   "title": "把已核验数据接成实际训练接口",
-  "status": "todo",
+  "status": "done",
   "priority": 0,
   "role": "data",
   "owner": null,
@@ -21,9 +21,10 @@
     "artifacts/WO-020/"
   ],
   "resource": null,
-  "evidence": null,
+  "evidence": "artifacts/WO-020/20261011-first-inputs/verification.json",
   "blocker": "",
   "lifecycle": "active",
   "plan_version": "outcome-v2",
-  "created_utc": "2026-10-11T07:54:38.898193+00:00"
+  "created_utc": "2026-10-11T07:54:38.898193+00:00",
+  "updated_utc": "2026-10-11T08:10:28.477740+00:00"
 }
