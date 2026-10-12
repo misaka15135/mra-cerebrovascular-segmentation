@@ -31,3 +31,5 @@ worker已退出；18640实际优化步、latest SHA与summary一致，GPU峰值0
 按正收益追加最多2seed/总8h规则，只追加1个新seed20261012的control+position配对，机制/损失/采样/阈值冻结，共同初值从头。固定18640步/5窗口、双方暖缓存且同9000s wall上限（2.5h，包括完整验证，明示延长），先control再position单GPU串行。首seed约7344.844s，加配对上限18000s和保守CPU审计1800s，总上限27144.844s<28800s；不再自动追加第三seed或超预算重试。配置ras_position_replication_seed20261012.json先登记。若第二seed收益不稳或伤害增大，保留两者并据证据选择/限制候选，不扩架构。
 
 本工单后续在codex/wo024-position-ablation分支，未覆盖其他015/用户未提交内容。串行controller只修改owned artifacts；真实child PID/runtime/完整窗口核验后进入下一个run；无其他聊天/Agent。9项位置/恢复/配对与串行命令一致性验证通过。尚不结WO-024，待追加seed再决定冻结。
+
+确认配对后台controller51568（launcher80856），对照实际worker38244/launcher51060，现场2698优化步、latest存在，seed20261012/58病例/原manifest SHA核验；位置run尚未启动。全部子命令与stdout/stderr登记process_history.json，controller runtime附actual child_runtime；控制组完整5窗口+CPU审计后才开始候选。source417fa2d045ce0d441e6c9bff1b8ffd7d6ac1371e，startup_evidence.json绑定源码/环境/config。GPU锁跨配对保留，短锁释放；未更改首seed阈值或添加第三机制。

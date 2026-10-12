@@ -1762,12 +1762,12 @@
       "id": "EXP-043",
       "title": "TOF全affine/FOV归一化RAS位置单因素命名消融",
       "ticket": "WO-024",
-      "status": "training_completed_supplemental_pair_audit_running",
+      "status": "completed_qualified_development_benefit_with_budget_deviation",
       "seed": 20261011,
       "dataset": "58/15 provisional engineering groups; same original manifest and fixed37 eligible baseline classes",
       "manifest_sha256": "88356d10b9a024f5a637b332661b086f01fe3f6bca6ca1e6b8590ab39625e123",
       "protocol_sha256": "024566b67a6251e21493e85bb3e05323adab5c2bcbbc23d72d0beea2ba18138e",
-      "worker_pid": 76532,
+      "worker_pid": null,
       "max_steps": 18640,
       "wall_limit_seconds": 7200,
       "matched_validation_steps": [
@@ -1784,11 +1784,11 @@
         "numpy": "1.26.2"
       },
       "source_commit": "d2101b7c3478a3c050519b48b0272f1cb4088b4f",
-      "weights_sha256": "9fb655f6f723f79fe113f07f4754d902afc80ae3e2f77e29c7630ab9805d25b8",
-      "weights_step": 1100,
+      "weights_sha256": "7e9c83cb5e5e9b532e1a723b6ad4b9f213d3e77aa4522dd1a7375c94278a4b7a",
+      "weights_step": 18640,
       "run_manifest": "artifacts/WO-024/20261012-position58/run_manifest.json",
       "pre_registration": "configs/outcome_v2/ablations/ras_position_v1.json",
-      "evidence": "artifacts/WO-024/20261012-position-supervisor/startup_evidence.json",
+      "evidence": "artifacts/WO-024/20261012-position-comparison/verification.json",
       "patient_independence_verified": false,
       "clinical_accuracy": null,
       "accuracy_improvement": null,
@@ -1798,7 +1798,44 @@
       "actual_training_run_wall_seconds": 7215.405999999959,
       "strict_total_wall_budget_matched": false,
       "primary_preregistration_all_criteria_met": false,
-      "analysis_evidence": "artifacts/WO-024/20261012-position-supervisor/comparison_startup.json"
+      "analysis_evidence": "artifacts/WO-024/20261012-position-supervisor/comparison_startup.json",
+      "selected_step": 18640,
+      "selected_top1": 0.734879036878469,
+      "macro_top1": 0.40652144591071204,
+      "comparison": "artifacts/WO-024/20261012-position-comparison/comparison.json",
+      "reference_curve_missed_fraction": 0.0608534869954803
+    },
+    {
+      "id": "EXP-044",
+      "title": "冻结物理位置机制的第二seed暖缓存串行配对确认",
+      "ticket": "WO-024",
+      "status": "control_running_position_queued",
+      "seed": 20261012,
+      "controller_worker_pid": 51568,
+      "training_worker_pid": 38244,
+      "manifest_sha256": "88356d10b9a024f5a637b332661b086f01fe3f6bca6ca1e6b8590ab39625e123",
+      "protocol_sha256": "024566b67a6251e21493e85bb3e05323adab5c2bcbbc23d72d0beea2ba18138e",
+      "software": {
+        "python": "3.10.20",
+        "torch": "2.3.1+cu121",
+        "cuda": "12.1",
+        "numpy": "1.26.2"
+      },
+      "source_commit": "417fa2d045ce0d441e6c9bff1b8ffd7d6ac1371e",
+      "max_steps_each": 18640,
+      "matched_validation_steps": [
+        3728,
+        7456,
+        11184,
+        14912,
+        18640
+      ],
+      "wall_seconds_each": 9000,
+      "GPU_parallelism": 1,
+      "registration": "configs/outcome_v2/ablations/ras_position_replication_seed20261012.json",
+      "evidence": "artifacts/WO-024/20261012-seed20261012-pair/startup_evidence.json",
+      "clinical_accuracy": null,
+      "accuracy_improvement": null
     }
   ]
 }
