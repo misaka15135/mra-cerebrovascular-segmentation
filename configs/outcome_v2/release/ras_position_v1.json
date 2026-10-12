@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "variant": "ras-position",
+  "seed": 20261012,
+  "selected_step": 14912,
+  "model_config": {
+    "num_classes": 40,
+    "base": 16,
+    "variant": "ras-position"
+  },
+  "checkpoint": {
+    "path": "artifacts/WO-024/20261012-seed20261012-pair-recovery/position/best.pt",
+    "sha256": "057cb7e5de2117f54336ad77671b1cf9f21bc29bb34db8efcb79ecd0805c0cc7"
+  },
+  "classmap": {
+    "path": "artifacts/WO-020/20261011-first-inputs/classmap.json",
+    "sha256": "c340e6d408fee50b24484f24f28c2ed67d1ad4c8115dc195f31cc2a99b2fe862"
+  },
+  "protocol": {
+    "path": "artifacts/WO-023/20261011-train58-supervisor/engineering_protocol.json",
+    "sha256": "024566b67a6251e21493e85bb3e05323adab5c2bcbbc23d72d0beea2ba18138e"
+  },
+  "inference_code_hashes": {
+    "src/mra/inference/outcome_predict.py": "4728eb86162795633a20aa3f65300f474e02bfb57f47dd9d2c669328511814df",
+    "src/mra/models/outcome_unet.py": "b6ed98f34bd8b86300ab2ac5341d9eae9eea4b9cc0d149ca4e82b564ec1919ed",
+    "src/mra/models/refinement_v2/position_model.py": "8a60e883976aca74f8f869b723ba4c4678489fc7bbb4cc3daefe822dfb41959e",
+    "src/mra/inference/delivery_v2/release.py": "a30bb06ab849390b672d9633818f9e35fb8b9e8cc083e900c128354052a75141",
+    "src/mra/inference/delivery_v2/slicer_entry.py": "b82f02b8c0143f2d51ff3836fbf9ee9eb8a7a3a053cf8c2243df345579cbb463",
+    "tools/export_outcome_delivery.py": "5e0e8fb01b01cfff9a9c6ac54dbe5ea862f4a8a519c1ed325e38c885d1bff0e2"
+  },
+  "patch": 64,
+  "overlap": 0.25,
+  "vessel_threshold": 0.5,
+  "semantic_threshold": 0.0,
+  "normalization": "TOF-only sampled0.5/99.5 percentiles [::7,::7,::3], clipped[0,1]",
+  "stitching": "binary Gaussian average; semantic highest-central Gaussian tile",
+  "clinical_accuracy": null,
+  "development_top1": 0.7219585737576374,
+  "limitations": [
+    "Development/curve reference only, not independent dense clinical accuracy.",
+    "Repeated development epoch selection; provisional patient groups.",
+    "Position variant worsens binary Dice/missed curves relative to control.",
+    "Uncalibrated1-max softmax; unknown0 is not certainty."
+  ],
+  "selection_evidence": "artifacts/WO-024/20261012-closeout/verification.json"
+}

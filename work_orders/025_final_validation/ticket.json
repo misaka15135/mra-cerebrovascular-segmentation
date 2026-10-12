@@ -2,10 +2,10 @@
   "schema_version": 1,
   "id": "WO-025",
   "title": "冻结候选并交付全自动三维标注与验证边界",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "role": "evaluation",
-  "owner": null,
+  "owner": "delivery-20261012",
   "dependencies": [
     "WO-023",
     "WO-024"
@@ -23,5 +23,6 @@
   "blocker": "",
   "lifecycle": "active",
   "plan_version": "outcome-v2",
-  "created_utc": "2026-10-11T07:54:38.898193+00:00"
+  "created_utc": "2026-10-11T07:54:38.898193+00:00",
+  "updated_utc": "2026-10-12T11:37:06.246049+00:00"
 }
