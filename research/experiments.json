@@ -1762,12 +1762,12 @@
       "id": "EXP-043",
       "title": "TOF全affine/FOV归一化RAS位置单因素命名消融",
       "ticket": "WO-024",
-      "status": "running",
+      "status": "training_completed_supplemental_pair_audit_running",
       "seed": 20261011,
       "dataset": "58/15 provisional engineering groups; same original manifest and fixed37 eligible baseline classes",
       "manifest_sha256": "88356d10b9a024f5a637b332661b086f01fe3f6bca6ca1e6b8590ab39625e123",
       "protocol_sha256": "024566b67a6251e21493e85bb3e05323adab5c2bcbbc23d72d0beea2ba18138e",
-      "worker_pid": 42968,
+      "worker_pid": 76532,
       "max_steps": 18640,
       "wall_limit_seconds": 7200,
       "matched_validation_steps": [
@@ -1791,7 +1791,14 @@
       "evidence": "artifacts/WO-024/20261012-position-supervisor/startup_evidence.json",
       "patient_independence_verified": false,
       "clinical_accuracy": null,
-      "accuracy_improvement": null
+      "accuracy_improvement": null,
+      "training_last_step": 18640,
+      "complete_training_validation_rounds": 4,
+      "partial_final_validation_cases": 13,
+      "actual_training_run_wall_seconds": 7215.405999999959,
+      "strict_total_wall_budget_matched": false,
+      "primary_preregistration_all_criteria_met": false,
+      "analysis_evidence": "artifacts/WO-024/20261012-position-supervisor/comparison_startup.json"
     }
   ]
 }
