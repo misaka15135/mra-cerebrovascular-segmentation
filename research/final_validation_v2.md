@@ -9,3 +9,9 @@
 下一先核验首例native-grid五图/命名seg/自包含scene、耗时/峰值显存/输出hash；然后预登记一次固定test10历史回归（≤2h），不选择权重或阈值。其余已披露来源不称新独立测试。
 
 独立认证仍未完成：临时约束组身份未认证，曲线/mask/代理未专家复核，原TOF部分interp且采集kernel未知；需要合适dense解剖真值与真正隔离队列才能证明最终三维精度。此为外部依赖子项，不阻塞有证据的工程交付。已知负结果：确认轮分割Dice与漏分恶化；unknown0不是确定，uncertainty未校准。不得用代理MacroDice冒充专家三维真值精度。
+
+## 2026-10-12 首例实际通过与一次历史回归
+
+首例整流程213.297s、推理123.172s、已分配GPU峰值0.1638GiB；733×733×327全网格生成699317血管体素、32个命名分段。19项输出hash/五图native-grid/Slicer完整payload-affine/scene.mrb核验通过，证据artifacts/WO-025/20261012-native-supervisor/verification.json。Slicer非专家判读，unknown0不表示确定。scene.mrb位于artifacts/WO-025/20261012-native-first/inference/prediction/scene.mrb。
+
+一次历史test10（实际目录label_data4tst）固定十例、原historical_regression角色且与58/15病例ID不交叠，登记artifacts/WO-025/20261012-test10-supervisor/registration.json，整体7200s/各例900s，串行同冻结权重。预检查发现b06386b71e1a1c74状态native_processing_requires_review且无supervision；尚未推理前追加合同：十影像都推理，缺参考的精度null，十例总体均值null，显式九例条件均值/指标覆盖与十例0～1保守范围。原注册v1及KeyError负结果保留。不读参考裁ROI、不改权重阈值，不把九例均值包装十例或独立临床精度。待后台原任务结果；不为这次回归重训。
