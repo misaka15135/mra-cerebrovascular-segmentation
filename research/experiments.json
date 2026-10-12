@@ -1809,10 +1809,10 @@
       "id": "EXP-044",
       "title": "冻结物理位置机制的第二seed暖缓存串行配对确认",
       "ticket": "WO-024",
-      "status": "control_running_position_queued",
+      "status": "control_resumed_after_transient_publication_failure_position_queued",
       "seed": 20261012,
-      "controller_worker_pid": 51568,
-      "training_worker_pid": 38244,
+      "controller_worker_pid": 53400,
+      "training_worker_pid": 69352,
       "manifest_sha256": "88356d10b9a024f5a637b332661b086f01fe3f6bca6ca1e6b8590ab39625e123",
       "protocol_sha256": "024566b67a6251e21493e85bb3e05323adab5c2bcbbc23d72d0beea2ba18138e",
       "software": {
@@ -1821,7 +1821,7 @@
         "cuda": "12.1",
         "numpy": "1.26.2"
       },
-      "source_commit": "417fa2d045ce0d441e6c9bff1b8ffd7d6ac1371e",
+      "source_commit": "c1da2c81b4038e6a611e7fc0b2f3977f4875084f",
       "max_steps_each": 18640,
       "matched_validation_steps": [
         3728,
@@ -1832,10 +1832,15 @@
       ],
       "wall_seconds_each": 9000,
       "GPU_parallelism": 1,
-      "registration": "configs/outcome_v2/ablations/ras_position_replication_seed20261012.json",
-      "evidence": "artifacts/WO-024/20261012-seed20261012-pair/startup_evidence.json",
+      "registration": "configs/outcome_v2/ablations/ras_position_replication_seed20261012_recovery.json",
+      "evidence": "artifacts/WO-024/20261012-seed20261012-pair-recovery/startup_evidence.json",
       "clinical_accuracy": null,
-      "accuracy_improvement": null
+      "accuracy_improvement": null,
+      "resume_step": 9552,
+      "replayed_steps": 0,
+      "charged_prior_seconds": 2737,
+      "remaining_control_seconds": 6263,
+      "failed_run": "artifacts/WO-024/20261012-seed20261012-pair/runtime.json"
     }
   ]
 }

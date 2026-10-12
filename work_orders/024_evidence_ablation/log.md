@@ -41,3 +41,5 @@ worker已退出；18640实际优化步、latest SHA与summary一致，GPU峰值0
 共享读取可能短暂拒绝Windows replace；新增独立atomic_io仅对Win5/32/33有限重试≤2s，永不先删除目标，永久权限/磁盘错误仍失败。JSON及checkpoint发布采用此层，冻结training_inputs.py未改（字节hash与原source_snapshot绑定一致），不重建缓存/改变数据协议。训练、controller、CPU审计同用；原数据/原输出不覆盖。真实Win32读句柄禁止DELETE共享的测试重现锁并验证等待释放后原子成功；14项有限重试/恢复累计预算/历史view/配对/位置兼容检查通过。检查源码hash时首次键使用斜线而实际manifest为反斜线，产生KeyError；仅检查器归一化key后通过，不冒称数据hash失败。
 
 原control累计controller2736.406s保守上取2737s，续9088优化步与6263s（9000-2737），恢复9552精确状态，0步重放。先前两完整验证沿只读view合并，后续3窗口与metrics无缝接续；早期best权重仍可正确选择。位置组从同seed新初值开始，9000s/18640步未扩大，全campaign原<8h预算不变。原失败JSON、日志及权重保留，恢复另root；不从0重跑或无限重试。合同io_recovery_contract.json、recovery config。
+
+恢复已核验：controller53400/launcher64288，实际control worker69352/launcher58540，首日志9553、现场11184，latest存在，0重放。CUDA/optimizer/scaler/numpy与torch RNG由9552保存状态续；sourcec1da2c81b4038e6a611e7fc0b2f3977f4875084f与atomic_io hash在run_manifest/source_snapshot登记。当前到11184整幅验证正常，JSON发布未再失败。新root startup_evidence.json，旧失败root/日志不覆盖，ticket指向新controller；GPU锁保留，短锁释放。
