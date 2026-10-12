@@ -11,3 +11,13 @@
 预登记固定18640步/5完整验证窗口，对应既有基线相同五轮，基线未验证尾部1393步不参与选择；wall双方上限7200s，暖缓存不能宣称算法效率收益。固定基线37 eligible类和15案例；单seed20261011，先独立两例20步/120s安全探针，不接续其权重至正式实验。具体配置ras_position_v1.json，≥1pp Top1、macro不降及配对CI要求保留；不承诺提升。
 
 安全探针实际20步完成4.36s，GPU分配峰值0.386GiB；新坐标核训练后finite且非零、checkpoint恢复已测，无开发调参。正式候选hidden launcher70940/worker42968，现场1136实际优化步，新checkpoint1100步已保存；前100步病例/采样种类/有效与语义voxel数逐步与原基线完全相同，防止把采样变更混入单因素。初始loss candidate 5.986885071、baseline 5.986865997仅初值核验。输入/协议SHA匹配、seed/软件/source snapshot登记，source提交d2101b7c3478a3c050519b48b0272f1cb4088b4f。预算18640步/7200s，每3728完整验证15；正式从头同seed初始化、不恢复probe，误差收益尚未产生。证据startup_evidence.json/probe_verification.json；GPU工单锁保留跨后台，短锁收尾释放。
+
+轻量健康检查 2026-10-11T23:50:43.623052+00:00：真实worker/父进程/ras-position命令吻合，2176步、活动203.9s，checkpoint存在，GPU峰值0.386GiB/CPU现场约2.07GiB；优化日志较startup1136步正常推进。首次完整验证尚未到3728步；仅已知非确定性warning，无失败。不重复启动/修改源码/查新，GPU claim保留。观察health.jsonl。
+
+轻量健康检查 2026-10-12T00:54:55.009175+00:00：worker/父进程/命令匹配，训练11184步，已完整2轮15例开发验证，当前11184步原网格image-only验证日志仍更新；CPU现场约4.50GiB，checkpoint存在，stderr仅已记录warning。验证期间step不变正常，不依据中途分数改配置/阈值/停止规则，不重复启动或改源码；待预登记5完整窗口后比较。观察health.jsonl，GPU锁保留。
+
+## 2026-10-12 · position-20261012 · 候选训练结束与固定权重补评
+
+worker已退出；18640实际优化步、latest SHA与summary一致，GPU峰值0.386GiB。4完整15例窗口，最后18640仅13/15，runtime completed表示预算任务结束，不表示完整验收。实际wall7215.406s（超过7200s约15.406s，来自验证/导出粗粒度deadline检查）；严格同2小时总成本对照未满足，保留原预登记，不改写成成功。
+
+在查看缺失两例分数之前另登记只补固定18640权重的2例image-only推理，预算1200s、CPU审计900s；不追加训练、不改变阈值/模型/选择窗口。补评合并另存，原13例summary/旧best/最新权重不覆盖；选择来自五个共同完整窗口，补评成本单列。分析器仅扩ticket与hash绑定外部选checkpoint合同，旧023默认行为和既有报告保留；本工单声明扩展该共享工具，原训练已结束才修改。bootstrap按同case/约束组配对，固定37支持类分母一致，10k次/seed20261012；CI条件于开发选checkpoint，不含选择/seed不确定性、不是认证患者CI。8项空间/兼容/配对/不完整窗口拒绝测试通过。文件evaluation_supplement_contract.json。

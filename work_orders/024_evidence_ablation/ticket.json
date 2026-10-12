@@ -17,7 +17,8 @@
     "research/ablation_selection_v2.md",
     "artifacts/WO-024/",
     "src/mra/training/outcome_runner.py",
-    "src/mra/inference/outcome_predict.py"
+    "src/mra/inference/outcome_predict.py",
+    "tools/analyze_outcome.py"
   ],
   "resource": "gpu",
   "evidence": null,

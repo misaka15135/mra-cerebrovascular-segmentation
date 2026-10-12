@@ -38,8 +38,10 @@ def main():
     parser=argparse.ArgumentParser()
     for key in ('manifest','run','output'):parser.add_argument('--'+key,type=Path,required=True)
     parser.add_argument('--owner',required=True);parser.add_argument('--max-seconds',type=int,default=900)
+    parser.add_argument('--ticket',default='WO-023')
+    parser.add_argument('--selection-contract',type=Path)
     args=parser.parse_args();start=time.monotonic();root=Path(__file__).resolve().parents[1]
-    owner=json.loads((root/'work_orders/.claims/WO-023/owner.json').read_text(encoding='utf-8'))
+    owner=json.loads((root/f'work_orders/.claims/{args.ticket}/owner.json').read_text(encoding='utf-8'))
     if owner['owner']!=args.owner:raise ValueError('Analysis owner differs from ticket claim')
     args.output.mkdir(parents=True,exist_ok=False)
     runtime=lambda state,**kw:save_json(args.output/'runtime.json',{'state':state,'worker_pid':os.getpid(),**kw})
@@ -59,7 +61,15 @@ def main():
         if not complete:raise ValueError('No complete validation')
         step,summary_path,selected=max(complete,key=lambda r:(r[2]['case_equal_mean'],-r[0]))
         state=torch.load(args.run/'best.pt',map_location='cpu')
-        if state['step']!=step or not np.isclose(state['best_validation_top1'],selected['case_equal_mean']):
+        if args.selection_contract:
+            contract=json.loads(args.selection_contract.read_text(encoding='utf-8'))
+            if contract['checkpoint_sha256']!=sha_file(args.run/'best.pt') or contract['selected_step']!=step:
+                raise ValueError('External selection checkpoint binding differs')
+            if not np.isclose(contract['selected_top1'],selected['case_equal_mean']):
+                raise ValueError('External selection score differs')
+            selected_score=contract['selected_top1']
+        else:selected_score=state['best_validation_top1']
+        if state['step']!=step or not np.isclose(selected_score,selected['case_equal_mean']):
             raise ValueError('Best checkpoint does not match declared selection')
         expected={r['case_id']:r for r in doc['rows'] if r['use']=='development_validation'}
         if len(expected)!=15 or {r['case_id'] for r in selected['cases']}!=set(expected):

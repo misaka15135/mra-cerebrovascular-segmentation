@@ -6,6 +6,7 @@ import torch
 from mra.models.outcome_unet import OutcomeUNet
 from mra.models.refinement_v2.position_model import PositionUNet,ras_channels
 from mra.inference.outcome_predict import predict_image,load_model
+from tools.analyze_outcome_errors import paired_bootstrap,complete_window
 
 
 class PositionTests(unittest.TestCase):
@@ -67,6 +68,33 @@ class PositionTests(unittest.TestCase):
             actual=predict_image(restored,image,8,device='cpu',affine=self.affine)
         for key in ('semantic_index','vessel_probability','semantic_confidence'):
             np.testing.assert_array_equal(expected[key],actual[key])
+
+
+class PairingTests(unittest.TestCase):
+    def rows(self,values):
+        return [{'case_id':str(i),'constraint_group':str(i//2),'top1':v,'binary':{'dice':.5}}
+                for i,v in enumerate(values)]
+
+    def test_paired_group_resampling_and_reordering(self):
+        a=self.rows([.2,.3,.4,.5]);b=self.rows([.3,.4,.5,.6])
+        result=paired_bootstrap(a,b[::-1],1000,19)
+        self.assertEqual(result['constraint_groups'],2)
+        np.testing.assert_allclose(result['bootstrap_95_ci'],[.1,.1])
+        self.assertEqual(result['wins'],4)
+
+    def test_missing_duplicate_and_changed_group_rejected(self):
+        a=self.rows([.2,.3]);b=self.rows([.4,.5])
+        with self.assertRaises(ValueError):paired_bootstrap(a,b[:1])
+        with self.assertRaises(ValueError):paired_bootstrap(a,[b[0],b[0]])
+        b[0]['constraint_group']='other'
+        with self.assertRaises(ValueError):paired_bootstrap(a,b)
+
+    def test_partial_epoch_cannot_pass_matched_window(self):
+        values={10:{'complete':True,'cases':[{'case_id':'a'},{'case_id':'b'}]},
+                20:{'complete':False,'cases':[{'case_id':'a'}]}}
+        with self.assertRaises(ValueError):complete_window(values,[10,20],['a','b'])
+        values[20]=values[10]
+        complete_window(values,[10,20],['a','b'])
 
 
 if __name__=='__main__':unittest.main()
