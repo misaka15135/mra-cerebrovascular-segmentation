@@ -4,7 +4,7 @@
 
 首个工程验收用已开发病例84a802728e2fc9c5，只消费保留TOF影像及原网格元数据，程序实际推理仅NIfTI+冻结release，不读mask/曲线或按GT裁剪。与所有历史数据分栏，不能作新独立评测。预登记整个转换→推理→Slicer首例1200s墙钟，单GPU，推理子预算≤900s，Slicer使用余量；超时保留负结果/部分产物，不能盲目重训或扩大预算。
 
-单命令入口tools/export_outcome_delivery.py，自动加载src，无需用户设置PYTHONPATH。5项针对性测试通过：TOF-only归一化/旋转shear与非等距矩阵、冲突qform/sform与非有限值拒绝、原始目录/已有输出保护、权重hash变化拒绝、真实positioned CPU滑窗及unknown/uncertainty语义回读。Slicer合成探针前两版发现独立Python无nibabel与无主窗口layoutManager为空，原失败保留；改为numpy/VTK+完整payload SHA和显式矩阵核验、显示操作条件执行。v3真实Slicer结果待登记。
+单命令入口tools/export_outcome_delivery.py，自动加载src，无需用户设置PYTHONPATH。5项针对性测试通过：TOF-only归一化/旋转shear与非等距矩阵、冲突qform/sform与非有限值拒绝、原始目录/已有输出保护、权重hash变化拒绝、真实positioned CPU滑窗及unknown/uncertainty语义回读。Slicer合成探针前两版发现独立Python无nibabel与无主窗口layoutManager为空，原失败保留；改为numpy/VTK+完整payload SHA和显式矩阵核验、显示操作条件执行。v3已在本机Slicer5.12.4成功：完整payload/affine、ACOMM/BA命名seg保存回读、scene.mrb自包含，证据artifacts/WO-025/20261012-synthetic-slicer-v3/prediction/slicer_report.json；非专家审核。
 
 下一先核验首例native-grid五图/命名seg/自包含scene、耗时/峰值显存/输出hash；然后预登记一次固定test10历史回归（≤2h），不选择权重或阈值。其余已披露来源不称新独立测试。
 

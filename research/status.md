@@ -14,6 +14,7 @@
 - WO-024首seed完整配对核验：匹配18640优化步/5窗口，开发Top1 29.0146%→73.4879%，固定37类macro13.0488%→40.6521%，15/0获益/受损，条件性组bootstrap差值CI [42.9345,46.0641]pp。二值Dice70.1029%；同名对侧错27.0584%→6.2766%，但参考曲线漏分2.7830%→6.0853%。补评125.078s/原训练wall超15.406s，严格原2h主条件仍false；首seed13项核验通过，报告artifacts/WO-024/20261012-position-comparison/comparison.md。
 - WO-024第二seed配对遇WinError5状态发布共享冲突：control9552步保存完整interrupted，原controller止步。已增加有限≤2s Windows原子发布重试（实锁验证），冻结数据代码字节不变；14项检查通过。从9552续到11184，controller53400/worker69352健康，首新步9553、0重放；原已消耗2737s扣除后control剩6263s，位置仍9000s，原campaign预算不扩大。旧两验证只读合并、原失败保留，入口ticket.progress。
 - WO-024已验收：第二seed完成同18640步/五完整15例验证/双方9000s，Top1 28.98%→72.20%、固定macro12.81%→41.34%，15例命名均改善；但Dice71.92%→67.11%、漏分4.50%→6.06%退步。68项核验通过，首seed预算失败/恢复保留，全campaign保守5.91h<8h。冻结seed20261012 best14912 SHA057cb7e...作工程候选，不追加训练；报告artifacts/WO-024/20261012-closeout/report.md。下一025单命令/Slicer交付，独立精度未认证。
+- WO-025已开始：冻结确认轮权重，单命令TOF NIfTI→原网格labels/mask/confidence/uncertainty/unknown；5项针对性测试通过，Slicer5.12.4合成payload/affine/命名seg/自包含scene成功（前两次接口负结果保留）。真实开发TOF首例转换+推理+Slicer整体1200s已后台启动，入口ticket.progress，工程验收未完成；禁止据此称新独立精度。使用说明configs/outcome_v2/release/README.md。
 - WO-019已验收：旧计划及状态快照保存，8项协作测试通过，126项计划/输入绑定/实际调度读回检查通过。小时任务mra保持ACTIVE和原周期/线程，已改按新工单推进；当时next为WO-020/021，当前接续WO-024位置候选。
 
 - 每小时调度已按用户要求重建：旧mra已不存在，工具create/update成功，当前对话每小时ACTIVE；健康训练仅轻量检查，结束后补完整评价、误差报告、单因素消融和交付。注册/prompt7项读回通过，证据artifacts/WO-019/20261011-hourly-background/verification.json。

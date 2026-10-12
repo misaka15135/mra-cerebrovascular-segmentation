@@ -24,5 +24,21 @@
   "lifecycle": "active",
   "plan_version": "outcome-v2",
   "created_utc": "2026-10-11T07:54:38.898193+00:00",
-  "updated_utc": "2026-10-12T11:37:06.246049+00:00"
+  "updated_utc": "2026-10-12T11:52:08.681348+00:00",
+  "progress": {
+    "increment": "frozen_native_TOf_inference_and_slicer_smoke_started",
+    "worker_pid": 57628,
+    "launcher_pid": 50436,
+    "runtime": "artifacts\\WO-025\\20261012-native-supervisor\\runtime.json",
+    "stdout": "artifacts\\WO-025\\20261012-native-supervisor\\stdout.log",
+    "stderr": "artifacts\\WO-025\\20261012-native-supervisor\\stderr.log",
+    "process_history": "artifacts\\WO-025\\20261012-native-supervisor\\process_history.json",
+    "budget_seconds": 1200,
+    "registration": "artifacts\\WO-025\\20261012-native-supervisor\\registration.json",
+    "checkpoint": "artifacts/WO-024/20261012-seed20261012-pair-recovery/position/best.pt",
+    "checkpoint_sha256": "057cb7e5de2117f54336ad77671b1cf9f21bc29bb34db8efcb79ecd0805c0cc7",
+    "source_commit": "f7e7ffc",
+    "synthetic_slicer_evidence": "artifacts/WO-025/20261012-synthetic-slicer-v3/prediction/slicer_report.json",
+    "next": "Inspect dynamic controller/child runtime and process identity. On healthy job only record health, do not duplicate/edit active sources. On completion verify five outputs/full affine and Slicer named seg/self-contained scene. Then preregister one fixed test10 historical regression <=2h; no retraining/tuning. Engineering delivery vs independent certification separate."
+  }
 }
