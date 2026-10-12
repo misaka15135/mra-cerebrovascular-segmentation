@@ -9,7 +9,7 @@
 | ID | 工单 | 状态 | 优先级 | 依赖 | 角色 | 生命周期 |
 | --- | --- | --- | --- | --- | --- | --- |
 | WO-015 | [按当前误差查新并转最小实验](015_literature_update/task.md) | ready | 3 | WO-000 | research | active |
-| WO-025 | [冻结候选并交付全自动三维标注与验证边界](025_final_validation/task.md) | in_progress | 1 | WO-023, WO-024 | evaluation | active |
+| WO-026 | [独立身份与专家参考认证](026_independent_certification/task.md) | blocked | 1 | WO-025 | evaluation | active |
 
 ## 已完成基础与交付
 
@@ -29,6 +29,7 @@
 | WO-022 | [搭建自主轻量双头三维网络与推理入口](022_voxel_model/task.md) | done | 0 | WO-020, WO-021 | model | active |
 | WO-023 | [完成首轮真实训练与开发集误差报告](023_first_experiment/task.md) | done | 0 | WO-022 | experiment | active |
 | WO-024 | [按实际误差选择一个改进并做公平消融](024_evidence_ablation/task.md) | done | 1 | WO-023 | model | active |
+| WO-025 | [冻结候选并交付全自动三维标注与验证边界](025_final_validation/task.md) | done | 1 | WO-023, WO-024 | evaluation | active |
 
 ## 历史参考与被替代工单（不调度）
 

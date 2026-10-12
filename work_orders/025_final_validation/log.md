@@ -12,3 +12,16 @@
 
 
 2026-10-12 20时 · delivery-20261012：native首例pipeline213.297s/推理123.172s，GPU已分配峰值0.1638GiB；19项实际输出hash/native-grid/32类Slicer seg及自包含scene核验通过。最初检索误写label_data4test导致空list，正确原目录label_data4tst。一次test10回归前预登记source/release/scope/10固定病例/7200s/单例900s；预检查发现b06386b71e1a1c74没有supervision（原native_processing_requires_review），KeyError发生在预检查、未运行GPU。原注册/脚本v1保存，先修订评估合同：全部10影像推理，缺参考病例精度null，10例总均值null，显式9例条件均值/10例范围与覆盖；不伪造真值、不删分母，不改权重阈值。
+
+2026-10-12 20:06:15 Asia/Shanghai · delivery-20261012：后台controller真实PID 76872身份/命令核验，当前5/10病例阶段产物已完成、状态running/inference，stdout/stderr与动态子worker见runtime及process_history，不硬编码复用旧PID。登记7200s预算及冻结权重未变，启动证据test10-supervisor/startup_evidence.json，meta3d1f7f5。继续原后台串行任务，不等全部完成、不重启或改源码；下一检查完整10推理/9已知可评价+1null分母、资源/权重与报告后工程结单。保留025 GPU锁。
+
+
+启动日志中的7200s带零宽字符；PowerShell char.Replace清理首次触发重载参数错误，日志与启动证据仍已保存。随后Python文本清理完成；仅日志格式，不涉及运行模型/注册/预算。
+
+## 2026-10-12 20:50+ Asia/Shanghai · delivery-20261012 · 工程验收完成
+
+ticket当前runtime completed、10/10，stdout HISTORICAL REGRESSION COMPLETE；原controller/推理/Slicer均退出，未杀进程。一次批次321.141s<7200s。最终189项只读验证通过（artifacts/WO-025/20261012-closeout/verification.json，可复跑verify.py）：全部10固定影像/角色、source/scope/release/权重/单例与总预算、原网格五图hash/完整affine、mask/label/unknown一致、40×42归因和9/10评价分母。已有首例19项Slicer/自包含scene成功及5针对性测试引用，未无意义重跑GPU。
+
+负结果完整保留：历史9可评价条件Top1 46.6098%、二值Dice44.5619%，30支持类macro18.1683%；可用参考池化漏分33.4106%、同名对侧3.9475%。一个原参考空间需复核病例精度null，10例总体Top1 null；0～1未知病例形成41.9488%～51.9488%病例均值范围，非CI。病例/类别/域不同，不把与开发72.20%的差称单因素因果；无同历史对照，不宣称技术收益。依注册不改阈值、权重或反复回归，独立精度null。GPU已分配峰值最多0.1638GiB。
+
+单命令工具/固定release/使用说明、真实32命名Slicer scene和seg已交付；报告artifacts/WO-025/20261012-closeout/report.md。仅验收工程，不能说最终临床目标完成。独立认证缺口已拆WO-026 blocked：身份关联/专家真值与参考空间复核证据，现有训练标注确实存在。不自动签/上传/扩训练。查新WO-015下次2026-10-16；无新外部证据保持安静，不重跑完成工单。完成证据后由本owner释放GPU工单锁。

@@ -15,3 +15,9 @@
 首例整流程213.297s、推理123.172s、已分配GPU峰值0.1638GiB；733×733×327全网格生成699317血管体素、32个命名分段。19项输出hash/五图native-grid/Slicer完整payload-affine/scene.mrb核验通过，证据artifacts/WO-025/20261012-native-supervisor/verification.json。Slicer非专家判读，unknown0不表示确定。scene.mrb位于artifacts/WO-025/20261012-native-first/inference/prediction/scene.mrb。
 
 一次历史test10（实际目录label_data4tst）固定十例、原historical_regression角色且与58/15病例ID不交叠，登记artifacts/WO-025/20261012-test10-supervisor/registration.json，整体7200s/各例900s，串行同冻结权重。预检查发现b06386b71e1a1c74状态native_processing_requires_review且无supervision；尚未推理前追加合同：十影像都推理，缺参考的精度null，十例总体均值null，显式九例条件均值/指标覆盖与十例0～1保守范围。原注册v1及KeyError负结果保留。不读参考裁ROI、不改权重阈值，不把九例均值包装十例或独立临床精度。待后台原任务结果；不为这次回归重训。
+
+## 2026-10-12 工程已验收，独立认证未完成
+
+一次固定批次321.141s、10/10推理完成；9可评价例条件曲线Top1 46.61%、二值Dice44.56%、30支持类macro18.17%。可用参考池化漏分33.41%、同名对侧错3.95%；十例总体Top1 null，未知一例导致均值范围41.95%～51.95%（非CI）。完整40类/逐例/逐曲线JSON、189项复核与源hash见artifacts/WO-025/20261012-closeout/report.md。首例真实Slicer scene与seg已完成，不再等待后台进程。
+
+WO-025验收仅工程可用，权重/阈值未再改，历史已披露不称独立临床精度。WO-026 blocked记录身份/专家参考/空间复核缺口。查新下次2026-10-16，无新证据不重启GPU或重跑历史。

@@ -2,10 +2,10 @@
   "schema_version": 1,
   "id": "WO-025",
   "title": "冻结候选并交付全自动三维标注与验证边界",
-  "status": "in_progress",
+  "status": "done",
   "priority": 1,
   "role": "evaluation",
-  "owner": "delivery-20261012",
+  "owner": null,
   "dependencies": [
     "WO-023",
     "WO-024"
@@ -19,14 +19,14 @@
     "artifacts/WO-025/"
   ],
   "resource": "gpu",
-  "evidence": null,
+  "evidence": "artifacts/WO-025/20261012-closeout/verification.json",
   "blocker": "",
   "lifecycle": "active",
   "plan_version": "outcome-v2",
   "created_utc": "2026-10-11T07:54:38.898193+00:00",
-  "updated_utc": "2026-10-12T12:04:45.557539+00:00",
+  "updated_utc": "2026-10-12T12:59:15.821184+00:00",
   "progress": {
-    "increment": "native_verified_one_fixed_historical_test10_regression_started",
+    "increment": "frozen_engineering_delivery_verified_historical_regression_complete",
     "worker_pid": 76872,
     "launcher_pid": 43144,
     "runtime": "artifacts\\WO-025\\20261012-test10-supervisor\\runtime.json",
@@ -39,7 +39,13 @@
     "checkpoint_sha256": "057cb7e5de2117f54336ad77671b1cf9f21bc29bb34db8efcb79ecd0805c0cc7",
     "source_sha256": "61a6d86e90e0b772e6b437798bccd7c28ea8c6d318ec9cd903cc5516d526b044",
     "native_evidence": "artifacts/WO-025/20261012-native-supervisor/verification.json",
-    "next": "Check dynamic controller/child and logs. Healthy: no duplicate worker or active source edits. On completion all10 inference,9 known evaluable references/one existing requires-review must remain explicit; all10 accuracy null,9-only score/coverage/bounds. Verify fixed release and costs, no tuning or new independent accuracy claim. Then finish engineering delivery, open external identity/expert-reference follow-up."
+    "next": "No GPU work remains for WO-025; preserve one-time test10 results. WO-026 awaits identity/expert references. WO-015 next full lookup2026-10-16, no repeated hourly audit/training or tuned historical test.",
+    "verification": "artifacts/WO-025/20261012-closeout/verification.json",
+    "report": "artifacts/WO-025/20261012-closeout/report.md",
+    "scene": "artifacts/WO-025/20261012-native-first/inference/prediction/scene.mrb",
+    "engineering_delivery": "passed",
+    "clinical_accuracy": null,
+    "external_follow_up": "WO-026"
   },
   "completed_native_progress": {
     "increment": "frozen_native_TOf_inference_and_slicer_smoke_started",
