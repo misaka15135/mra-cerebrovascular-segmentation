@@ -18,7 +18,8 @@
     "artifacts/WO-024/",
     "src/mra/training/outcome_runner.py",
     "src/mra/inference/outcome_predict.py",
-    "tools/analyze_outcome.py"
+    "tools/analyze_outcome.py",
+    "tools/run_outcome_pair.py"
   ],
   "resource": "gpu",
   "evidence": null,

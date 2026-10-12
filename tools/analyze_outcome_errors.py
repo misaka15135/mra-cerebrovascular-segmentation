@@ -137,7 +137,7 @@ def main():
                 'wall_ceiling_overrun_seconds':max(0.,training['elapsed_seconds']-config['max_seconds']),
                 'strict_total_wall_budget_matched':False if partial else training['elapsed_seconds']<=config['max_seconds'],
                 'primary_preregistration_all_criteria_met':bool(gate and not partial and training['elapsed_seconds']<=config['max_seconds']),
-                'deviation':'Final 13/15 evaluation supplemented at unchanged18640 weights; no extra training. Optimization/evaluation windows matched, strict2h total-cost claim disallowed.' if partial else None,
+                'deviation':'Final evaluation supplemented at unchanged18640 weights; no extra training. Optimization/evaluation windows matched, strict registered total-cost claim disallowed.' if partial else None,
                 'selected_step':selected,'candidate_selected_checkpoint':selection,
                 'candidate_binary_dice':audit['case_equal_binary_dice'],'baseline_binary_dice':baseline['case_equal_binary_dice'],
                 'candidate_error_decomposition':audit['pooled_curve'],'baseline_error_decomposition':baseline['pooled_curve'],
@@ -151,7 +151,9 @@ def main():
         lines=['# 位置通道单因素开发集对照','',f'基线Top1 {report["baseline_top1"]:.2%}；候选 {report["candidate_top1"]:.2%}；配对差 {paired["mean_delta_top1"]:.2%}。',
                f'固定37类macro：{report["baseline_macro_top1"]:.2%}→{macro:.2%}。',
                f'病例获益/受损/持平：{paired["wins"]}/{paired["harms"]}/{paired["ties"]}；条件性组bootstrap95%CI {paired["bootstrap_95_ci"]}。',
-               '只匹配优化步数/五个评价窗口；最后两例补评成本单列，严格2小时总成本对照不成立。单seed/开发选择结果不是独立临床精度。','',
+               ('只匹配优化步数/五个评价窗口，补评成本单列，严格注册总成本对照不成立。' if partial else
+                f'优化步数/五个完整评价窗口一致，注册总wall上限为{config["max_seconds"]}s，各自实际耗时另记。')+
+               '单seed/开发选择结果不是独立临床精度。','',
                '| 病例 | 基线 | 候选 | 差值 |','| --- | --- | --- | --- |']
         lines.extend(f'| {r["case_id"]} | {r["baseline_top1"]:.2%} | {r["candidate_top1"]:.2%} | {r["delta_top1"]:.2%} |' for r in paired['cases'])
         (args.output/'comparison.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')

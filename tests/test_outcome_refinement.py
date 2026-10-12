@@ -7,6 +7,7 @@ from mra.models.outcome_unet import OutcomeUNet
 from mra.models.refinement_v2.position_model import PositionUNet,ras_channels
 from mra.inference.outcome_predict import predict_image,load_model
 from tools.analyze_outcome_errors import paired_bootstrap,complete_window
+from tools.run_outcome_pair import training_commands
 
 
 class PositionTests(unittest.TestCase):
@@ -71,6 +72,17 @@ class PositionTests(unittest.TestCase):
 
 
 class PairingTests(unittest.TestCase):
+    def test_fresh_pair_changes_only_variant_and_output(self):
+        config={'manifest':'m','protocol':'p','cache':'c','owner':'o','seed':7,
+                'max_steps':18640,'max_seconds':9000,'validation_interval':3728}
+        commands=training_commands(config,Path('pair'))
+        self.assertEqual([name for name,cmd in commands],['control','position'])
+        options=[dict(zip(cmd[2::2],cmd[3::2])) for name,cmd in commands]
+        for key in ('--variant','--output'):
+            self.assertNotEqual(options[0].pop(key),options[1].pop(key))
+        self.assertEqual(options[0],options[1])
+        self.assertNotIn('--resume',options[0])
+
     def rows(self,values):
         return [{'case_id':str(i),'constraint_group':str(i//2),'top1':v,'binary':{'dice':.5}}
                 for i,v in enumerate(values)]

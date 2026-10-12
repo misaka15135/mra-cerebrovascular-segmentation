@@ -23,3 +23,11 @@ worker已退出；18640实际优化步、latest SHA与summary一致，GPU峰值0
 在查看缺失两例分数之前另登记只补固定18640权重的2例image-only推理，预算1200s、CPU审计900s；不追加训练、不改变阈值/模型/选择窗口。补评合并另存，原13例summary/旧best/最新权重不覆盖；选择来自五个共同完整窗口，补评成本单列。分析器仅扩ticket与hash绑定外部选checkpoint合同，旧023默认行为和既有报告保留；本工单声明扩展该共享工具，原训练已结束才修改。bootstrap按同case/约束组配对，固定37支持类分母一致，10k次/seed20261012；CI条件于开发选checkpoint，不含选择/seed不确定性、不是认证患者CI。8项空间/兼容/配对/不完整窗口拒绝测试通过。文件evaluation_supplement_contract.json。
 
 后台补评/对照launcher72432、实际worker76532，phase=native_output_error_audit，原latest18640 step SHA已验证，推理日志启动且OS父进程一致。命令tools/analyze_outcome_errors.py --registration configs/outcome_v2/ablations/ras_position_v1.json --manifest artifacts/WO-020/20261011-first-inputs/training_manifest.json --cache artifacts/WO-020/20261011-first-inputs/cache --baseline-run artifacts/WO-023/20261011-train58-resume --candidate-run artifacts/WO-024/20261012-position58 --output artifacts/WO-024/20261012-position-comparison --owner position-20261012 --supplement-seconds 1200。source3acf92e，CPU审计预算900s，未有完整配对结论；checkpoint引用原权重，不续训。证据comparison_startup.json，ticket入口更新，旧训练入口另存training_progress；GPU工单锁跨后台保留。
+
+## 2026-10-12 · position-20261012 · 首seed对照核验、追加一个冻结机制配对seed
+
+后台补评/审计154.235s完成（补两例推理125.078s），全部5窗口/15例可消费。13项首seed证据核验通过，verification.json。最佳18640：Top1 29.0146%→73.4879%，固定37类macro13.0488%→40.6521%；15/0获益/受损，条件性约束组bootstrap95%差值CI [42.9345,46.0641]个百分点。二值Dice64.5977%→70.1029%；同名对侧错误27.0584%→6.2766%，但参考曲线漏分2.7830%→6.0853%上升，负面代价必须保留。严格原2h预算仍失败/主协议全部条件=false，不改写为通过；独立临床精度null。
+
+按正收益追加最多2seed/总8h规则，只追加1个新seed20261012的control+position配对，机制/损失/采样/阈值冻结，共同初值从头。固定18640步/5窗口、双方暖缓存且同9000s wall上限（2.5h，包括完整验证，明示延长），先control再position单GPU串行。首seed约7344.844s，加配对上限18000s和保守CPU审计1800s，总上限27144.844s<28800s；不再自动追加第三seed或超预算重试。配置ras_position_replication_seed20261012.json先登记。若第二seed收益不稳或伤害增大，保留两者并据证据选择/限制候选，不扩架构。
+
+本工单后续在codex/wo024-position-ablation分支，未覆盖其他015/用户未提交内容。串行controller只修改owned artifacts；真实child PID/runtime/完整窗口核验后进入下一个run；无其他聊天/Agent。9项位置/恢复/配对与串行命令一致性验证通过。尚不结WO-024，待追加seed再决定冻结。
