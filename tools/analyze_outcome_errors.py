@@ -10,7 +10,8 @@ from datetime import datetime,timezone
 import numpy as np
 import torch
 from mra.data.labels import sha_file
-from mra.data.training_inputs import load_manifest,save_json
+from mra.data.training_inputs import load_manifest
+from mra.training.atomic_io import save_json
 from mra.inference.outcome_predict import load_model
 from mra.training.outcome_runner import evaluate_model
 from mra.evaluation.outcome_metrics import case_mean

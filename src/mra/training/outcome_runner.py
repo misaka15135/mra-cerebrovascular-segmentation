@@ -12,7 +12,8 @@ from collections import OrderedDict
 from datetime import datetime,timezone
 import numpy as np
 import torch
-from mra.data.training_inputs import load_manifest,prepare_case,verified,save_json
+from mra.data.training_inputs import load_manifest,prepare_case,verified
+from mra.training.atomic_io import save_json,replace_file
 from mra.data.labels import sha_file
 from mra.data.patches import CasePatches
 from mra.models.refinement_v2.position_model import build_model,ras_channels
@@ -135,7 +136,7 @@ def train(args):
         'classmap_sha256':doc['classmap']['sha256'],'software':{'python':platform.python_version(),'torch':torch.__version__,'cuda':torch.version.cuda,'numpy':np.__version__},
         'gpu':torch.cuda.get_device_name(),'training_cases':[{'case_id':x['case_id'],'constraint_group':x['constraint_group']} for x in rows],
         'mode':args.mode,'patient_independence_verified':False,'accuracy_claim':'none; fixed-patch pilot is not validation',
-        'code_hashes':{str(Path(f).relative_to(root)):sha_file(Path(f)) for f in [__file__,root/'src/mra/models/outcome_unet.py',root/'src/mra/models/refinement_v2/position_model.py',root/'src/mra/training/outcome_losses.py',root/'src/mra/data/training_inputs.py',root/'src/mra/data/patches.py',root/'src/mra/evaluation/outcome_metrics.py',root/'src/mra/inference/outcome_predict.py']}}
+        'code_hashes':{str(Path(f).relative_to(root)):sha_file(Path(f)) for f in [__file__,root/'src/mra/training/atomic_io.py',root/'src/mra/models/outcome_unet.py',root/'src/mra/models/refinement_v2/position_model.py',root/'src/mra/training/outcome_losses.py',root/'src/mra/data/training_inputs.py',root/'src/mra/data/patches.py',root/'src/mra/evaluation/outcome_metrics.py',root/'src/mra/inference/outcome_predict.py']}}
     run['arguments']={k:str(v) if isinstance(v,Path) else v for k,v in run['arguments'].items()}
     save_json(args.output/'run_manifest.json',run)
     snapshot=args.output/'source_snapshot';snapshot.mkdir()
@@ -173,7 +174,7 @@ def train(args):
             'numpy_rng':rng.bit_generator.state,'torch_rng':torch.get_rng_state(),'cuda_rng':torch.cuda.get_rng_state_all(),
             'manifest_sha256':run['manifest_sha256'],'protocol_sha256':run['protocol_sha256'],'mode':args.mode,
             'best_validation_top1':best_metric,'bad_evaluations':bad_evaluations},temp)
-        temp.replace(path);return sha_file(path)
+        replace_file(temp,path);return sha_file(path)
     with (args.output/'metrics.jsonl').open('a',encoding='utf-8',buffering=1) as log:
         try:
             for candidate_step in range(initial_step+1,initial_step+args.steps+1):

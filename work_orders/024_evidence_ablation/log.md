@@ -33,3 +33,11 @@ worker已退出；18640实际优化步、latest SHA与summary一致，GPU峰值0
 本工单后续在codex/wo024-position-ablation分支，未覆盖其他015/用户未提交内容。串行controller只修改owned artifacts；真实child PID/runtime/完整窗口核验后进入下一个run；无其他聊天/Agent。9项位置/恢复/配对与串行命令一致性验证通过。尚不结WO-024，待追加seed再决定冻结。
 
 确认配对后台controller51568（launcher80856），对照实际worker38244/launcher51060，现场2698优化步、latest存在，seed20261012/58病例/原manifest SHA核验；位置run尚未启动。全部子命令与stdout/stderr登记process_history.json，controller runtime附actual child_runtime；控制组完整5窗口+CPU审计后才开始候选。source417fa2d045ce0d441e6c9bff1b8ffd7d6ac1371e，startup_evidence.json绑定源码/环境/config。GPU锁跨配对保留，短锁释放；未更改首seed阈值或添加第三机制。
+
+## 2026-10-12 · position-20261012 · Windows状态发布冲突与有预算恢复
+
+健康检查最初观测control9464步仍活跃，随后runtime变为failed，读取child_runtime出现KeyError（状态转换），不能静默当健康。实际control9552步在runtime.tmp→runtime.json遇PermissionError WinError5，controller止步；文件属性Archive非只读，两进程已退出，未启动位置组。exception保存interrupted.pt模型/optimizer/scaler/CPU-CUDA-numpy RNG，step9552 SHA45ddd9b50ac7628d6b8647f103fc2911551b0ee209c79446b10f947b462d6e77。
+
+共享读取可能短暂拒绝Windows replace；新增独立atomic_io仅对Win5/32/33有限重试≤2s，永不先删除目标，永久权限/磁盘错误仍失败。JSON及checkpoint发布采用此层，冻结training_inputs.py未改（字节hash与原source_snapshot绑定一致），不重建缓存/改变数据协议。训练、controller、CPU审计同用；原数据/原输出不覆盖。真实Win32读句柄禁止DELETE共享的测试重现锁并验证等待释放后原子成功；14项有限重试/恢复累计预算/历史view/配对/位置兼容检查通过。检查源码hash时首次键使用斜线而实际manifest为反斜线，产生KeyError；仅检查器归一化key后通过，不冒称数据hash失败。
+
+原control累计controller2736.406s保守上取2737s，续9088优化步与6263s（9000-2737），恢复9552精确状态，0步重放。先前两完整验证沿只读view合并，后续3窗口与metrics无缝接续；早期best权重仍可正确选择。位置组从同seed新初值开始，9000s/18640步未扩大，全campaign原<8h预算不变。原失败JSON、日志及权重保留，恢复另root；不从0重跑或无限重试。合同io_recovery_contract.json、recovery config。

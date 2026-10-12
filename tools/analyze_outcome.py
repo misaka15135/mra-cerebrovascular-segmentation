@@ -8,7 +8,8 @@ from datetime import datetime, timezone
 import numpy as np
 import nibabel as nib
 import torch
-from mra.data.training_inputs import load_manifest, verified, save_json
+from mra.data.training_inputs import load_manifest, verified
+from mra.training.atomic_io import save_json
 from mra.data.labels import LabelSchema, sha_file
 from mra.data.extract import SceneBundle
 from mra.geometry.space import Grid, sample_nearest
