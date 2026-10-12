@@ -2,10 +2,10 @@
   "schema_version": 1,
   "id": "WO-024",
   "title": "按实际误差选择一个改进并做公平消融",
-  "status": "in_progress",
+  "status": "done",
   "priority": 1,
   "role": "model",
-  "owner": "position-20261012",
+  "owner": null,
   "dependencies": [
     "WO-023"
   ],
@@ -23,14 +23,14 @@
     "src/mra/training/atomic_io.py"
   ],
   "resource": "gpu",
-  "evidence": null,
+  "evidence": "artifacts/WO-024/20261012-closeout/verification.json",
   "blocker": "",
   "lifecycle": "active",
   "plan_version": "outcome-v2",
   "created_utc": "2026-10-11T07:54:38.898193+00:00",
-  "updated_utc": "2026-10-12T04:13:05.811186+00:00",
+  "updated_utc": "2026-10-12T11:37:05.473592+00:00",
   "progress": {
-    "increment": "transient_io_failure_recovered_from_exact_control_checkpoint",
+    "increment": "two_seed_ablation_verified_engineering_candidate_selected",
     "worker_pid": 53400,
     "launcher_pid": 64288,
     "training_worker_pid_at_startup": 69352,
@@ -44,7 +44,12 @@
     "charged_prior_seconds": 2737,
     "position_budget_seconds": 9000,
     "evidence": "artifacts/WO-024/20261012-seed20261012-pair-recovery/startup_evidence.json",
-    "next": "Check current controller state before reading optional child_runtime; on healthy control inspect actual child/logs. New first step9553 continues exact interrupted9552; old two validations/metrics are preserved and combined read-only. No duplicate worker, active source edits or budget reset. Only new Windows publication helper changed, frozen data code untouched. Finish both5-window runs plus paired audit before freezing; repeated same fault must be diagnosed, no endless restart."
+    "next": "WO-025 fixed confirmation-seed delivery; no third seed or tuning. Retain worsened Dice/misses and first budget failure.",
+    "completed_utc": "2026-10-12T11:37:05.240492+00:00",
+    "verification": "artifacts/WO-024/20261012-closeout/verification.json",
+    "report": "artifacts/WO-024/20261012-closeout/report.md",
+    "selected_checkpoint": "artifacts/WO-024/20261012-seed20261012-pair-recovery/position/best.pt",
+    "selected_checkpoint_sha256": "057cb7e5de2117f54336ad77671b1cf9f21bc29bb34db8efcb79ecd0805c0cc7"
   },
   "training_progress": {
     "increment": "single_factor_ras_candidate_training_started",

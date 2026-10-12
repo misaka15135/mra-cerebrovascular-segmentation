@@ -43,3 +43,24 @@ worker已退出；18640实际优化步、latest SHA与summary一致，GPU峰值0
 原control累计controller2736.406s保守上取2737s，续9088优化步与6263s（9000-2737），恢复9552精确状态，0步重放。先前两完整验证沿只读view合并，后续3窗口与metrics无缝接续；早期best权重仍可正确选择。位置组从同seed新初值开始，9000s/18640步未扩大，全campaign原<8h预算不变。原失败JSON、日志及权重保留，恢复另root；不从0重跑或无限重试。合同io_recovery_contract.json、recovery config。
 
 恢复已核验：controller53400/launcher64288，实际control worker69352/launcher58540，首日志9553、现场11184，latest存在，0重放。CUDA/optimizer/scaler/numpy与torch RNG由9552保存状态续；sourcec1da2c81b4038e6a611e7fc0b2f3977f4875084f与atomic_io hash在run_manifest/source_snapshot登记。当前到11184整幅验证正常，JSON发布未再失败。新root startup_evidence.json，旧失败root/日志不覆盖，ticket指向新controller；GPU锁保留，短锁释放。
+
+## 2026-10-12T05:42:03.0809972Z · position-20261012 · 轻量健康检查
+
+恢复配对controller 53400身份/父子命令核验通过；已按登记顺序完成control及control_audit，当前position实际worker 54608，优化7456步后整幅验证持续产生病例日志。checkpoint存在，controller累计5721.09s（此前2737s另计），候选预算仍9000s。stderr仅已知CUDA非确定性警告。观察写入artifacts\WO-024\20261012-seed20261012-pair-recovery\health.jsonl；不新增GPU任务、不修改运行源码、不据中途指标调参，保留WO-024资源锁。
+
+
+## 2026-10-12 13:59:00 Asia/Shanghai · position-20261012 · 轻量健康检查
+
+读取当前文档/工单与git/claims后，动态runtime核验controller 53400、worker 54608及父子命令通过。候选由上轮7456推进至11184，第三轮整幅验证已开始，checkpoint于05:58:21 UTC更新；无异常堆栈，仅既有CUDA非确定性警告。controller累计6738.38s（旧2737s另计），9000s候选预算不变，资源锁保留。证据artifacts\WO-024\20261012-seed20261012-pair-recovery\health.jsonl；继续后台原任务，不启动其他GPU工作、不修改源码或调参。
+
+
+## 2026-10-12 14:59:12 Asia/Shanghai · position-20261012 · 轻量健康检查
+
+按当前ticket动态核验controller 53400、候选worker 54608及父子命令，已推进至登记终步18640。第五轮整幅15例验证仍在逐例输出，checkpoint存在/06:52:31 UTC更新，stderr仅已有CUDA非确定性警告。controller累计10351.89s（包含control/审计，不是候选单任务时长；旧2737s另计），候选仍守9000s。健康观察artifacts\WO-024\20261012-seed20261012-pair-recovery\health.jsonl；不把终步验证当停滞，不重训或改源码，待原controller完成配对审计再选择冻结候选。GPU工单锁保留。
+
+
+## 2026-10-12 16:03+ Asia/Shanghai · position-20261012 · 配对完成与研究结单
+
+当前runtime completed，原controller/训练/审计进程均结束，stdout PAIR COMPLETE，未杀进程。68项只读审计通过：两组18640/五完整15例窗口、早轮并列选择、源码/data/protocol/classmap/摘要/权重hash、9552恢复累计预算、首100采样、37类及参考长度一致；verification.json+verify.py可复查。第二seed Top1 28.9756%→72.1959%、macro12.8090%→41.3444%，15/0命名获益/受损，条件性CI+41.9773～44.4635pp。负结果：Dice71.9218%→67.1136%（15例均降），漏分4.5022%→6.0639%；同名对侧27.5275%→6.8535%。
+
+control含2737s旧失败总5828.531s，position7998s，同9000s/无补评，第二轮协议通过；首轮7200s失败保留。全campaign保守21265.782s<8h。冻结合格确认轮seed20261012 best14912 SHA057cb7e5de2117f54336ad77671b1cf9f21bc29bb34db8efcb79ecd0805c0cc7，不按跨seed最大分数挑选/融合，不再追加训练。报告artifacts/WO-024/20261012-closeout/report.md。独立精度null，临时组/参考未认证，CI不含epoch选择/seed不确定性。下一025单命令/完整affine/Slicer交付。结单元数据脚本首次缺PYTHONPATH产生ModuleNotFoundError，尚无写入；设置src后重试，不影响实验或证据。
