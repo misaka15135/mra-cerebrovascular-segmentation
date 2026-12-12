@@ -1,0 +1,6 @@
+{
+  "temperature_T": 0.8221,
+  "val_nll_at_T": 0.4085,
+  "source": "p43_calibration",
+  "fit_split": "val"
+}

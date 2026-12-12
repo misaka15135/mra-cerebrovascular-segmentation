@@ -1,0 +1,595 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" id="m4-anatomical-audit-and-central-reasoning" version="1.1" width="1719" height="1060" viewBox="0 0 1719 1060" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">M4 · Anatomical audit and central reasoning</title>
+  <desc id="figure-description">M4 consolidates the downstream audit and specialist review. The M4 Anatomy Expert joins M3 segment labels with the M2 segment and node tables to reconstruct the labeled vascular topology. Its specialist LLM uses learned cerebrovascular anatomy and topology to build a question list. The Central Reasoning Agent takes one question at a time, builds a version-matched request for the current expert, and waits for the reply. It first asks the M3 Label Expert; a local label update re-enters M4 without a mask rebuild. If labels have no local issue it asks the M2 Topology Expert; a confirmed defect sends the ROI and expected edit from M2 to the M1 Image Expert. If no topology issue is found, the central agent directly asks M1. The two mask repair routes re-run M1, M2 and M3 before re-entering M4. If M1 reports no segmentation issue, the question is marked unresolved and the queue advances. An exhausted question list ends the process.</desc>
+  <g id="figure-page" inkscape:groupmode="layer" inkscape:label="Page and title">
+    <title>Page and title</title>
+    <rect id="page-background" width="1719" height="1060" fill="#fbfaf8" />
+    <text id="figure-heading" x="34" y="46" fill="#202a33" font-family="Times New Roman, Liberation Serif, serif" font-size="36" text-anchor="start" font-weight="700">M4  Anatomical audit and central reasoning</text>
+  </g>
+  <g id="panel-a" inkscape:groupmode="layer" inkscape:label="Anatomical audit and question list">
+    <title>Anatomical audit and question list</title>
+    <rect id="panel-a-frame" x="17" y="63" width="1684" height="280" rx="13" fill="#f8f3eb" stroke="#ccc1ad" stroke-width="1.4" />
+    <text id="audit-panel-title" x="36" y="99" fill="#202a33" font-family="Times New Roman, Liberation Serif, serif" font-size="28" text-anchor="start" font-weight="700">(a)  Anatomical audit and question list</text>
+    <g id="baseline-anatomy-inputs">
+      <title>Version-aligned baseline inputs</title>
+      <rect id="baseline-anatomy-inputs-frame" x="38" y="116" width="309" height="211" rx="10" fill="#fffdfb" stroke="#c9bdac" stroke-width="1.4" />
+      <text id="baseline-inputs-heading" x="56" y="146" fill="#202a33" font-family="Times New Roman, Liberation Serif, serif" font-size="23" text-anchor="start" font-weight="700">Baseline inputs</text>
+      <g id="input-labels">
+        <title>Table</title>
+        <rect id="input-labels-back" x="65" y="164" width="33" height="34" rx="3" fill="#eee7f5" stroke="#624b75" stroke-width="1.4" />
+        <rect id="input-labels-front" x="60" y="168" width="33" height="34" rx="3" fill="#ffffff" stroke="#624b75" stroke-width="1.4" />
+        <polyline id="input-labels-row-0" points="65,176 88,176" fill="none" stroke="#624b75" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline id="input-labels-row-1" points="65,183 88,183" fill="none" stroke="#624b75" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline id="input-labels-row-2" points="65,190 88,190" fill="none" stroke="#624b75" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline id="input-labels-col" points="73,173 73,197" fill="none" stroke="#624b75" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text id="input-labels-module" x="109" y="189" fill="#624b75" font-family="Times New Roman, Liberation Serif, serif" font-size="16.5" text-anchor="start" font-weight="700">M3</text>
+      <text id="input-labels-caption" x="147" y="189" fill="#202a33" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" text-anchor="start">Segment labels</text>
+      <g id="input-segments">
+        <title>Table</title>
+        <rect id="input-segments-back" x="65" y="212" width="33" height="34" rx="3" fill="#e8f0f5" stroke="#366579" stroke-width="1.4" />
+        <rect id="input-segments-front" x="60" y="216" width="33" height="34" rx="3" fill="#ffffff" stroke="#366579" stroke-width="1.4" />
+        <polyline id="input-segments-row-0" points="65,224 88,224" fill="none" stroke="#366579" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline id="input-segments-row-1" points="65,231 88,231" fill="none" stroke="#366579" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline id="input-segments-row-2" points="65,238 88,238" fill="none" stroke="#366579" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline id="input-segments-col" points="73,221 73,245" fill="none" stroke="#366579" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text id="input-segments-module" x="109" y="237" fill="#366579" font-family="Times New Roman, Liberation Serif, serif" font-size="16.5" text-anchor="start" font-weight="700">M2</text>
+      <text id="input-segments-caption" x="147" y="237" fill="#202a33" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" text-anchor="start">Vessel-segment table</text>
+      <g id="input-nodes">
+        <title>Table</title>
+        <rect id="input-nodes-back" x="65" y="260" width="33" height="34" rx="3" fill="#e8f0f5" stroke="#366579" stroke-width="1.4" />
+        <rect id="input-nodes-front" x="60" y="264" width="33" height="34" rx="3" fill="#ffffff" stroke="#366579" stroke-width="1.4" />
+        <polyline id="input-nodes-row-0" points="65,272 88,272" fill="none" stroke="#366579" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline id="input-nodes-row-1" points="65,279 88,279" fill="none" stroke="#366579" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline id="input-nodes-row-2" points="65,286 88,286" fill="none" stroke="#366579" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline id="input-nodes-col" points="73,269 73,293" fill="none" stroke="#366579" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text id="input-nodes-module" x="109" y="285" fill="#366579" font-family="Times New Roman, Liberation Serif, serif" font-size="16.5" text-anchor="start" font-weight="700">M2</text>
+      <text id="input-nodes-caption" x="147" y="285" fill="#202a33" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" text-anchor="start">Node table</text>
+    </g>
+    <g id="reconstructed-vascular-structure">
+      <title>Reconstruct current labeled vascular topology</title>
+      <rect id="reconstructed-vascular-structure-frame" x="369" y="116" width="317" height="211" rx="10" fill="#fffdfb" stroke="#c9bdac" stroke-width="1.4" />
+      <desc>Join segment labels to M2 graph edges by segment ID and reconstruct the observed connectivity from their shared endpoint nodes.</desc>
+      <text id="labeled-structure-heading" x="527.5" y="146" fill="#202a33" font-family="Times New Roman, Liberation Serif, serif" font-size="23" text-anchor="middle" font-weight="700">Labeled vascular structure</text>
+      <g id="m4-labeled-graph-example" transform="translate(387 156) scale(1)">
+        <title>Reconstructed labeled vessel graph with a shared node flagged for review</title>
+        <rect id="m4g-field" x="0.75" y="0.75" width="278.5" height="124.5" rx="9" fill="#f9fbfc" stroke="#afc0cb" stroke-width="1.5" />
+        <g id="m4g-branch-a" fill="none" stroke="#4c829b" stroke-linecap="round" stroke-linejoin="round">
+          <path id="m4g-a-trunk" d="M32 72 C47 60 56 59 73 65 S99 78 117 67 Q126 62 138 65" stroke-width="5" />
+          <path id="m4g-a-fork" d="M73 65 C68 56 70 47 63 43 Q55 37 51 34" stroke-width="3.5" />
+          <circle id="m4g-a-tip" cx="32" cy="72" r="3.5" fill="#dfedf4" stroke-width="1.5" />
+          <circle id="m4g-a-branch-node" cx="73" cy="65" r="3.3" fill="#dfedf4" stroke-width="1.5" />
+          <circle id="m4g-a-superior-tip" cx="51" cy="34" r="3.3" fill="#dfedf4" stroke-width="1.5" />
+        </g>
+        <g id="m4g-branch-b" fill="none" stroke="#608970" stroke-linecap="round" stroke-linejoin="round">
+          <path id="m4g-b-trunk" d="M138 65 C156 65 167 55 181 45 Q193 36 207 40 Q229 47 249 34" stroke-width="5" />
+          <path id="m4g-b-fork" d="M181 45 Q182 35 189 28 Q194 23 197 21" stroke-width="3.5" />
+          <circle id="m4g-b-branch-node" cx="181" cy="45" r="3.3" fill="#e4efe4" stroke-width="1.5" />
+          <circle id="m4g-b-tip" cx="249" cy="34" r="3.5" fill="#e4efe4" stroke-width="1.5" />
+          <circle id="m4g-b-superior-tip" cx="197" cy="21" r="3.3" fill="#e4efe4" stroke-width="1.5" />
+        </g>
+        <g id="m4g-branch-c" fill="none" stroke="#8679a6" stroke-linecap="round" stroke-linejoin="round">
+          <path id="m4g-c-trunk" d="M138 65 C151 68 162 80 174 86 Q191 96 210 86 Q225 78 247 90" stroke-width="5" />
+          <path id="m4g-c-fork" d="M174 86 Q180 98 173 106" stroke-width="3.5" />
+          <circle id="m4g-c-branch-node" cx="174" cy="86" r="3.3" fill="#ede7f4" stroke-width="1.5" />
+          <circle id="m4g-c-tip" cx="247" cy="90" r="3.5" fill="#ede7f4" stroke-width="1.5" />
+          <circle id="m4g-c-inferior-tip" cx="173" cy="106" r="3.3" fill="#ede7f4" stroke-width="1.5" />
+        </g>
+        <g id="m4g-shared-node-review">
+          <rect id="m4g-review-roi" x="120.25" y="49.25" width="37.5" height="32.5" rx="5" fill="#fae7b9" fill-opacity=".22" stroke="#ac792d" stroke-width="1.5" stroke-dasharray="4 2.8" />
+          <circle id="m4g-suspect-node" cx="138" cy="65" r="4.6" fill="#f8d695" stroke="#9b6825" stroke-width="1.5" />
+          <path id="m4g-review-leader" d="M129 49.25 123 39" fill="none" stroke="#aa792e" stroke-width="1.25" stroke-linecap="round" />
+          <circle id="m4g-review-marker" cx="120" cy="30" r="9.6" fill="#fff1d0" stroke="#b1823a" stroke-width="1.25" />
+          <text id="m4g-review-question" x="120" y="34.3" text-anchor="middle" fill="#87591a" font-family="Arial, sans-serif" font-size="13" font-weight="700">?</text>
+        </g>
+        <g id="m4g-editable-segment-labels" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">
+          <rect id="m4g-a-tag" x="75" y="85" width="22" height="18" rx="3.5" fill="#e9f2f7" stroke="#9fbccb" stroke-width="1" />
+          <text id="m4g-a-label" x="86" y="98.3" fill="#355d70">A</text>
+          <rect id="m4g-b-tag" x="216" y="18" width="22" height="18" rx="3.5" fill="#e9f2e7" stroke="#a5bdaa" stroke-width="1" />
+          <text id="m4g-b-label" x="227" y="31.3" fill="#456c54">B</text>
+          <rect id="m4g-c-tag" x="216" y="96" width="22" height="18" rx="3.5" fill="#f0ebf6" stroke="#b8accb" stroke-width="1" />
+          <text id="m4g-c-label" x="227" y="109.3" fill="#6b5c8b">C</text>
+        </g>
+      </g>
+      <text id="labeled-structure-caption" x="527.5" y="307" fill="#485b69" font-family="Arial, Liberation Sans, sans-serif" font-size="17" text-anchor="middle">Segment IDs + shared nodes</text>
+    </g>
+    <g id="m4-anatomy-expert">
+      <title>M4 Anatomy Expert</title>
+      <rect id="m4-anatomy-expert-frame" x="708" y="116" width="367" height="211" rx="10" fill="#f4f7ef" stroke="#a8b99f" stroke-width="1.4" />
+      <g id="m4-anatomy-expert-avatar" transform="translate(726 128) scale(0.6)">
+        <title>M4 Anatomy Expert</title>
+        <circle id="m4ae-medallion" cx="50" cy="50" r="46" fill="#e9f0df" stroke="#95ac86" stroke-width="1.6" />
+        <path id="m4ae-medallion-lower" d="M7 65C18 79 33 83 50 83C66 83 83 77 93 64A46 46 0 0 1 7 65Z" fill="#dce8d5" />
+        <path id="m4ae-coat" d="M21 85C24 74 35 67 45 66H55C67 67 76 75 79 85A46 46 0 0 1 21 85Z" fill="#96b2a3" stroke="#5b8173" stroke-width="1.6" stroke-linejoin="round" />
+        <path id="m4ae-shirt" d="M39 69L61 69L59 95A46 46 0 0 1 41 95Z" fill="#ecdfbe" />
+        <path id="m4ae-neck" d="M43 58H58L59 68C57 72 54 75 50 75C46 75 43 72 41 68Z" fill="#b87e63" stroke="#7a5449" stroke-width="1.3" />
+        <path id="m4ae-lapel-left" d="M42 67L35 70L31 79L36 78L40 82L38 85L46 95L48 95L43 77Z" fill="#d9e5d9" stroke="#668b7d" stroke-width="1.25" stroke-linejoin="round" />
+        <path id="m4ae-lapel-right" d="M59 67L66 70L70 79L65 78L61 82L63 85L54 95L52 95L57 77Z" fill="#d9e5d9" stroke="#668b7d" stroke-width="1.25" stroke-linejoin="round" />
+        <path id="m4ae-face-shape" d="M31 33C33 23 40 19 50 19C63 18 69 27 70 40L67 52C66 63 59 69 51 70C42 69 36 64 33 55Z" fill="#ce9777" stroke="#704d42" stroke-width="1.6" stroke-linejoin="round" />
+        <path id="m4ae-left-ear" d="M34 47C28 43 27 48 28 52C29 55 30 58 34 57" fill="#ce9777" stroke="#704d42" stroke-width="1.45" stroke-linecap="round" />
+        <path id="m4ae-right-ear" d="M68 47C73 44 75 47 73 52C72 56 70 58 67 58" fill="#ce9777" stroke="#704d42" stroke-width="1.45" stroke-linecap="round" />
+        <path id="m4ae-hair-shape" d="M32 51C29 47 29 42 28 37C26 28 28 22 33 18C41 11 56 11 64 17C71 21 74 28 73 37C72 43 70 48 68 52L67 37C62 36 58 32 56 28C50 33 41 35 35 35L35 49Z" fill="#bac7c6" stroke="#657d7b" stroke-width="1.65" stroke-linejoin="round" />
+        <path id="m4ae-hair-highlight" d="M32 29C37 21 47 17 58 20C53 26 43 28 36 27" fill="none" stroke="#e8efea" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="m4ae-hair-temple" d="M62 25C66 29 69 32 69 37M31 36L33 44" fill="none" stroke="#8ba19e" stroke-width="1.45" stroke-linecap="round" />
+        <path id="m4ae-brow-left" d="M38 43Q42 40 46 43" fill="none" stroke="#67514a" stroke-width="1.9" stroke-linecap="round" />
+        <path id="m4ae-brow-right" d="M55 43Q59 40 63 43" fill="none" stroke="#67514a" stroke-width="1.9" stroke-linecap="round" />
+        <circle id="m4ae-eye-left" cx="42.5" cy="47.3" r="1.75" fill="#443d3b" />
+        <circle id="m4ae-eye-right" cx="58.5" cy="47.3" r="1.75" fill="#443d3b" />
+        <path id="m4ae-laugh-lines" d="M37 51L39 52.5M62 52.5L64 51" fill="none" stroke="#aa6d58" stroke-width="1.2" stroke-linecap="round" />
+        <path id="m4ae-nose" d="M50 47.5L48.3 54.5L51.8 54.8" fill="none" stroke="#875a4b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="m4ae-mouth" d="M45.7 59Q50.1 62.5 55.7 58.8" fill="none" stroke="#754841" stroke-width="1.65" stroke-linecap="round" />
+        <path id="m4ae-badge-lanyard" d="M36.5 72L38 77" fill="none" stroke="#587a6f" stroke-width="1.8" stroke-linecap="round" />
+        <rect id="m4ae-badge" x="28" y="76" width="16" height="14" rx="2" fill="#f8efd5" stroke="#668b7d" stroke-width="1.3" />
+        <path id="m4ae-badge-vessels" d="M35.8 87V82.2L32.2 79.3M35.8 82.2L40 79.3M35.8 85.8L40.2 84" fill="none" stroke="#9d6360" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text id="m4-anatomy-expert-title" x="798" y="156" fill="#476548" font-family="Times New Roman, Liberation Serif, serif" font-size="23" text-anchor="start" font-weight="700">M4 · Anatomy Expert</text>
+      <text id="m4-anatomy-expert-model" x="799" y="182" fill="#485b69" font-family="Arial, Liberation Sans, sans-serif" font-size="17" text-anchor="start">Specialist LLM</text>
+      <polyline id="m4-reference-vessels-edge-0" points="750.2,255.9 772.25,242.25" fill="none" stroke="#476548" stroke-width="2.94" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline id="m4-reference-vessels-edge-1" points="772.25,242.25 799.55,249.6" fill="none" stroke="#476548" stroke-width="2.94" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline id="m4-reference-vessels-edge-2" points="772.25,242.25 795.35,224.4" fill="none" stroke="#476548" stroke-width="2.94" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline id="m4-reference-vessels-edge-3" points="795.35,224.4 777.5,217.05" fill="none" stroke="#476548" stroke-width="2.94" stroke-linecap="round" stroke-linejoin="round" />
+      <circle id="m4-reference-vessels-node-0" cx="750.2" cy="255.9" r="3.6750000000000003" fill="#ebf5f4" stroke="#476548" stroke-width="1.35" />
+      <circle id="m4-reference-vessels-node-1" cx="772.25" cy="242.25" r="3.6750000000000003" fill="#ebf5f4" stroke="#476548" stroke-width="1.35" />
+      <circle id="m4-reference-vessels-node-2" cx="799.55" cy="249.6" r="3.6750000000000003" fill="#ebf5f4" stroke="#476548" stroke-width="1.35" />
+      <circle id="m4-reference-vessels-node-3" cx="795.35" cy="224.4" r="3.6750000000000003" fill="#ebf5f4" stroke="#476548" stroke-width="1.35" />
+      <circle id="m4-reference-vessels-node-4" cx="777.5" cy="217.05" r="3.6750000000000003" fill="#ebf5f4" stroke="#476548" stroke-width="1.35" />
+      <g id="m4-reference-vessels-to-audit">
+        <title>M4 reference vessels to audit</title>
+        <polyline id="m4-reference-vessels-to-audit-shaft" points="810,237 833.0,237.0" fill="none" stroke="#476548" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        <polygon id="m4-reference-vessels-to-audit-tip" fill="#476548" points="842,237 832.000,241.700 832.000,232.300" />
+      </g>
+      <rect id="m4-audit-findings-page" x="847" y="213" width="50" height="49" rx="5" fill="#fafdf8" stroke="#91a686" stroke-width="1.4" />
+      <polyline id="m4-audit-note-line-0" points="858,225 886,225" fill="none" stroke="#476548" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline id="m4-audit-note-line-1" points="858,235 886,235" fill="none" stroke="#476548" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline id="m4-audit-note-line-2" points="858,245 877,245" fill="none" stroke="#476548" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="m4-audit-suspicion-icon">
+        <title>Review status</title>
+        <circle id="m4-audit-suspicion-icon-circle" cx="921" cy="237" r="15" fill="#f4ecd8" stroke="#98713d" stroke-width="1.3" />
+        <text id="m4-audit-suspicion-icon-symbol" x="921" y="244" fill="#98713d" font-family="Times New Roman, Liberation Serif, serif" font-size="21" text-anchor="middle" font-weight="700">?</text>
+      </g>
+      <text id="m4-anatomy-knowledge" x="891.5" y="285" fill="#485b69" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" text-anchor="middle">Cerebrovascular anatomy and topology</text>
+      <text id="m4-anatomy-flagging" x="891.5" y="309" fill="#485b69" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" text-anchor="middle">Flag evident structural inconsistencies</text>
+    </g>
+    <g id="generated-question-list">
+      <title>Question list for one-by-one review</title>
+      <rect id="generated-question-list-frame" x="1097" y="116" width="583" height="211" rx="10" fill="#fcf7ed" stroke="#c9b590" stroke-width="1.4" />
+      <text id="question-list-title" x="1117" y="146" fill="#78552d" font-family="Times New Roman, Liberation Serif, serif" font-size="24" text-anchor="start" font-weight="700">Question list</text>
+      <text id="question-list-review-mode" x="1658" y="146" fill="#485b69" font-family="Arial, Liberation Sans, sans-serif" font-size="16.5" text-anchor="end">Review one at a time</text>
+      <rect id="question-connection-frame" x="1118" y="161" width="541" height="34" rx="6" fill="#f8eed8" stroke="#dbcaad" stroke-width="1.4" />
+      <text id="question-connection-id" x="1131" y="184" fill="#78552d" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="start" font-weight="700">Q1</text>
+      <text id="question-connection-text" x="1173" y="184" fill="#202a33" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="start" font-style="italic">Should these two labeled vessels share a node?</text>
+      <rect id="question-label-frame" x="1118" y="203" width="541" height="34" rx="6" fill="#fcf9f2" stroke="#dbcaad" stroke-width="1.4" />
+      <text id="question-label-id" x="1131" y="226" fill="#78552d" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="start" font-weight="700">Q2</text>
+      <text id="question-label-text" x="1173" y="226" fill="#202a33" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="start" font-style="italic">Does this label fit the branching structure?</text>
+      <rect id="question-more-frame" x="1118" y="245" width="541" height="34" rx="6" fill="#fcf9f2" stroke="#dbcaad" stroke-width="1.4" />
+      <text id="question-more-text" x="1131" y="268" fill="#202a33" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="start">…</text>
+      <text id="question-list-record-fields" x="1119" y="305" fill="#485b69" font-family="Arial, Liberation Sans, sans-serif" font-size="16.5" text-anchor="start">Question · ROI · segment or node IDs</text>
+    </g>
+    <g id="join-tables">
+      <title>Join tables</title>
+      <polyline id="join-tables-shaft" points="347,220 360.0,220.0" fill="none" stroke="#202a33" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="join-tables-tip" fill="#202a33" points="369,220 359.000,224.700 359.000,215.300" />
+    </g>
+    <g id="audit-labeled-structure">
+      <title>Audit labeled structure</title>
+      <polyline id="audit-labeled-structure-shaft" points="686,220 699.0,220.0" fill="none" stroke="#202a33" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="audit-labeled-structure-tip" fill="#202a33" points="708,220 698.000,224.700 698.000,215.300" />
+    </g>
+    <g id="queue-detected-questions">
+      <title>Queue detected questions</title>
+      <polyline id="queue-detected-questions-shaft" points="1075,220 1088.0,220.0" fill="none" stroke="#202a33" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="queue-detected-questions-tip" fill="#202a33" points="1097,220 1087.000,224.700 1087.000,215.300" />
+    </g>
+  </g>
+  <g id="panel-b" inkscape:groupmode="layer" inkscape:label="Central Reasoning Agent">
+    <title>Central Reasoning Agent</title>
+    <rect id="panel-b-frame" x="17" y="363" width="1684" height="681" rx="13" fill="#edf4f7" stroke="#a6becd" stroke-width="1.4" />
+    <g id="m4-central-reasoning-avatar" transform="translate(36 373) scale(0.54)">
+      <title>M4 Central Reasoning Agent</title>
+      <circle id="m4cra-medallion" cx="50" cy="50" r="46" fill="#eaf0f5" stroke="#9bb1c4" stroke-width="1.65" />
+      <path id="m4cra-medallion-lower" d="M7 64C18 77 34 83 50 83C69 83 83 76 93 63A46 46 0 0 1 7 64Z" fill="#dce8f1" />
+      <circle id="m4cra-routing-ring" cx="49.5" cy="50" r="31" fill="none" stroke="#a9bac7" stroke-width="1.1" stroke-dasharray="2.8 4" />
+      <path id="m4cra-incoming" d="M25 50H37" fill="none" stroke="#627e96" stroke-width="3" stroke-linecap="round" />
+      <path id="m4cra-upper-route" d="M54 42L62.2 31.1H72.5" fill="none" stroke="#627e96" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="m4cra-middle-route" d="M58.5 50H75" fill="none" stroke="#627e96" stroke-width="2.8" stroke-linecap="round" />
+      <path id="m4cra-lower-route" d="M54 58L62.2 68.9H72.5" fill="none" stroke="#627e96" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <rect id="m4cra-queue-card-shadow" x="15.4" y="42" width="14" height="18" rx="2.6" fill="#b9cbd8" />
+      <rect id="m4cra-queue-card" x="12.5" y="39" width="14" height="18" rx="2.6" fill="#f8fbfd" stroke="#6e879e" stroke-width="1.55" />
+      <path id="m4cra-queue-lines" d="M16 44H23M16 48H23M16 52H20" fill="none" stroke="#7d95a8" stroke-width="1.35" stroke-linecap="round" />
+      <path id="m4cra-hub-outline" d="M48.5 35.5L62.8 50L48.5 64.5L34.2 50Z" fill="#f4ddad" stroke="#ae8653" stroke-width="1.7" stroke-linejoin="round" />
+      <path id="m4cra-hub-star" d="M48.5 41.6L50.7 47.7L56.8 50L50.7 52.3L48.5 58.4L46.2 52.3L40.1 50L46.2 47.7Z" fill="#b38b51" />
+      <circle id="m4cra-top-node" cx="77" cy="31.1" r="5.4" fill="#e9dff2" stroke="#9785ad" stroke-width="1.6" />
+      <circle id="m4cra-middle-node" cx="80" cy="50" r="5.4" fill="#dbeaf1" stroke="#7293a9" stroke-width="1.6" />
+      <circle id="m4cra-bottom-node" cx="77" cy="68.9" r="5.4" fill="#e7e3cb" stroke="#9a9164" stroke-width="1.6" />
+    </g>
+    <text id="reasoning-panel-title" x="101" y="407" fill="#202a33" font-family="Times New Roman, Liberation Serif, serif" font-size="28" text-anchor="start" font-weight="700">(b)  Central Reasoning Agent</text>
+    <text id="reasoning-order-caption" x="819" y="404" fill="#485b69" font-family="Arial, Liberation Sans, sans-serif" font-size="18" text-anchor="middle">Central requests reviews in order · M3 → M2 → M1</text>
+    <g id="dispatch-next-question">
+      <title>Assemble per-expert request from available current files</title>
+      <g id="current-case-files">
+        <title>Versioned case files</title>
+        <rect id="current-case-files-frame" x="38" y="435" width="460" height="78" rx="10" fill="#f7fafc" stroke="#afc2d2" stroke-width="1.4" />
+        <g id="case-file-icon">
+          <title>Table</title>
+          <rect id="case-file-icon-back" x="63" y="452" width="33" height="34" rx="3" fill="#eaf0f7" stroke="#355b79" stroke-width="1.4" />
+          <rect id="case-file-icon-front" x="58" y="456" width="33" height="34" rx="3" fill="#ffffff" stroke="#355b79" stroke-width="1.4" />
+          <polyline id="case-file-icon-row-0" points="63,464 86,464" fill="none" stroke="#355b79" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="case-file-icon-row-1" points="63,471 86,471" fill="none" stroke="#355b79" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="case-file-icon-row-2" points="63,478 86,478" fill="none" stroke="#355b79" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="case-file-icon-col" points="71,461 71,485" fill="none" stroke="#355b79" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <text id="current-case-files-title" x="109" y="464" fill="#355b79" font-family="Times New Roman, Liberation Serif, serif" font-size="22" text-anchor="start" font-weight="700">Version-matched case files</text>
+        <text id="current-case-files-detail" x="109" y="490" fill="#485b69" font-family="Arial, Liberation Sans, sans-serif" font-size="17" text-anchor="start">TOF · mask · centerlines · graph · labels</text>
+      </g>
+      <g id="assemble-specialist-request">
+        <title>Assemble the request and wait for reply</title>
+        <rect id="assemble-specialist-request-frame" x="553" y="435" width="573" height="78" rx="10" fill="#f7fbfd" stroke="#9ab6c8" stroke-width="1.4" />
+        <g id="dispatch-switch">
+          <title>Route the current question and evidence to one expert</title>
+          <polyline id="dispatch-output-0" points="590,474 610,454" fill="none" stroke="#366579" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" />
+          <circle id="dispatch-destination-0" cx="613" cy="454" r="3.6" fill="#dfd1eb" stroke="#366579" stroke-width="1.1" />
+          <polyline id="dispatch-output-1" points="590,474 610,474" fill="none" stroke="#366579" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" />
+          <circle id="dispatch-destination-1" cx="613" cy="474" r="3.6" fill="#d2e7e2" stroke="#366579" stroke-width="1.1" />
+          <polyline id="dispatch-output-2" points="590,474 610,492" fill="none" stroke="#366579" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" />
+          <circle id="dispatch-destination-2" cx="613" cy="492" r="3.6" fill="#efdbb5" stroke="#366579" stroke-width="1.1" />
+          <circle id="dispatch-input-point" cx="582" cy="474" r="5.1" fill="#dbeaf3" stroke="#366579" stroke-width="1.4" />
+        </g>
+        <text id="reasoning-dispatch-title" x="638" y="464" fill="#355b79" font-family="Times New Roman, Liberation Serif, serif" font-size="22" text-anchor="start" font-weight="700">Build a request for the current expert</text>
+        <text id="reasoning-wait-for-reply" x="638" y="490" fill="#485b69" font-family="Arial, Liberation Sans, sans-serif" font-size="17" text-anchor="start">Send the matched inputs and wait for the reply</text>
+      </g>
+      <g id="case-files-to-central-agent">
+        <title>Case files to central agent</title>
+        <polyline id="case-files-to-central-agent-shaft" points="498,474 544.0,474.0" fill="none" stroke="#355b79" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        <polygon id="case-files-to-central-agent-tip" fill="#355b79" points="553,474 543.000,478.700 543.000,469.300" />
+      </g>
+      <polygon id="questions-pending-diamond" points="1311,474 1415,432 1519,474 1415,516" fill="#fbf0d9" stroke="#b6a07b" stroke-width="1.55" />
+      <text id="questions-pending-label" x="1415" y="480" fill="#78552d" font-family="Times New Roman, Liberation Serif, serif" font-size="21" text-anchor="middle" font-weight="700">More questions?</text>
+      <g id="finish-audit">
+        <title>Finish</title>
+        <rect id="finish-audit-frame" x="1557" y="453" width="123" height="42" rx="7" fill="#edf4e7" stroke="#9eaf94" stroke-width="1.4" />
+        <text id="finish-audit-label" x="1618.5" y="481.14" fill="#476548" font-family="Times New Roman, Liberation Serif, serif" font-size="21" text-anchor="middle" font-weight="700">Finish</text>
+      </g>
+      <g id="pending-question-intake">
+        <title>Pending question intake</title>
+        <polyline id="pending-question-intake-shaft" points="1311,474 1135.0,474.0" fill="none" stroke="#355b79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <polygon id="pending-question-intake-tip" fill="#355b79" points="1126,474 1136.000,469.300 1136.000,478.700" />
+      </g>
+      <text id="pending-yes-label" x="1218" y="463" fill="#355b79" font-family="Times New Roman, Liberation Serif, serif" font-size="16" text-anchor="middle" font-weight="700">Yes · next question</text>
+      <g id="question-list-empty-finish">
+        <title>Question list empty finish</title>
+        <polyline id="question-list-empty-finish-shaft" points="1519,474 1548.0,474.0" fill="none" stroke="#476548" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+        <polygon id="question-list-empty-finish-tip" fill="#476548" points="1557,474 1547.000,478.700 1547.000,469.300" />
+      </g>
+      <text id="pending-no-label" x="1538" y="465" fill="#476548" font-family="Times New Roman, Liberation Serif, serif" font-size="14.5" text-anchor="middle" font-weight="700">No</text>
+    </g>
+    <g id="ordered-expert-reviews">
+      <title>Sequential specialist review</title>
+      <g id="review-m3">
+        <title>1 · M3 Label Expert</title>
+        <rect id="review-m3-frame" x="38" y="549" width="506" height="226" rx="10" fill="#faf6fc" stroke="#bdaccb" stroke-width="1.4" />
+        <g id="m3-anatomy-expert-avatar" transform="translate(81.5 588.5) scale(1.122231337161608) translate(-63.5 -615.5)">
+          <circle id="m3ae-disk" cx="63.5" cy="615.5" r="24.38" fill="#f2eaf6" stroke="#b39cc2" stroke-width=".9px" stroke-miterlimit="2.12" />
+          <path id="m3ae-disk-shade" d="M41.24,620.27c4.77,8.48,13.25,13.25,22.79,13.78,7.95,0,14.31-2.12,19.61-5.3-7.8,10.62-22.72,12.91-33.34,5.11-4.53-3.32-7.73-8.14-9.06-13.59Z" fill="#e6daee" />
+          <g id="m3ae-hair-back">
+            <path id="m3ae-bun" d="M55.02,604.9c-4.24,0-5.3-2.65-4.77-5.83s3.18-4.5,5.83-3.71c3.18.53,4.77,2.65,3.71,5.83-.53,2.65-2.12,4.24-4.77,3.71Z" stroke-miterlimit="2.12" fill="#623947" stroke-width=".77px" stroke="#503447" />
+            <path id="m3ae-bun-glint" d="M52.37,599.6c.53-1.85,2.12-2.65,3.71-2.38" fill="none" stroke-linecap="round" stroke-miterlimit="2.12" stroke="#956373" stroke-width="1.01px" />
+            <path id="m3ae-hair-silhouette" d="M52.9,612.85c-.53-7.42,2.65-12.72,9.54-13.78s12.19,2.65,13.25,8.48c1.59,5.83-1.59,10.07-.53,14.31.53,2.65,2.12,3.71,2.12,4.77-3.71,1.59-7.95,0-10.07-2.12l-7.95-1.06c-2.12,2.12-6.36,3.71-9.01,1.59,2.12-2.12,3.18-5.3,2.65-12.19Z" stroke-linejoin="round" stroke-width=".77px" stroke="#503447" fill="#673b48" />
+          </g>
+          <path id="m3ae-coat" d="M48.66,634.05c1.59-5.83,6.36-7.95,11.13-9.54l7.42-.53c5.3,1.06,9.54,4.24,11.66,9.54-8.66,7.35-21.3,7.57-30.21.53Z" stroke-linejoin="round" fill="#bdabcf" stroke="#7f6d91" stroke-width=".82px" />
+          <path id="m3ae-blouse" d="M57.14,625.57h12.19l-2.12,13.25c-2.12.53-5.3.53-7.42,0l-2.65-13.25Z" fill="#785877" />
+          <path id="m3ae-neck" d="M59.79,619.21h7.42v6.36c-1.06,1.59-2.65,3.18-3.71,3.18-1.59,0-3.18-1.59-3.71-3.18v-6.36Z" stroke-linejoin="round" stroke="#86584e" fill="#dba582" stroke-width=".72px" />
+          <path id="m3ae-lapel-left" d="M59.26,624.51l-3.71,1.59-1.59,4.77,2.65-.53,2.12,2.65-1.06.53,4.24,5.3h.53l-3.18-14.31Z" stroke-linejoin="round" stroke-width=".64px" fill="#f7f1e9" stroke="#9c8aa4" />
+          <path id="m3ae-lapel-right" d="M67.74,624.51l3.71,1.59,1.59,4.24h-2.65l-1.59,2.65,1.06.53-4.77,5.3h-.53l3.18-14.31Z" stroke-linejoin="round" stroke-width=".64px" fill="#f7f1e9" stroke="#9c8aa4" />
+          <path id="m3ae-ear" d="M70.92,612.32c2.65-1.85,3.97,0,3.18,2.38-.26,1.59-1.59,2.38-3.18,2.38v-4.77Z" stroke-miterlimit="2.12" stroke="#86584e" stroke-width=".64px" fill="#dba582" />
+          <path id="m3ae-face" d="M55.55,610.2c0-4.24,3.18-6.89,8.48-7.42,4.77,0,8.21,3.18,8.21,7.95l-.53,6.89c-.79,4.24-4.5,6.89-7.68,6.89-3.71,0-7.42-3.18-8.21-6.89l-.26-7.42Z" stroke-linejoin="round" stroke-width=".77px" stroke="#86584e" fill="#ebbf9f" />
+          <path id="m3ae-swept-hair" d="M54.22,613.91c-1.85-3.18-1.85-6.89.26-10.6,2.65-3.71,7.95-5.3,12.72-3.71,6.09,1.59,9.01,5.83,7.42,12.72-3.18-1.06-5.56-3.18-7.15-6.36l-1.32-2.38c-3.44,4.5-7.68,6.36-10.33,7.42v4.5l-1.59-1.59Z" stroke-linejoin="round" stroke-width=".77px" stroke="#503447" fill="#734453" />
+          <path id="m3ae-hair-glint" d="M55.55,606.49c2.12-3.71,5.3-4.77,8.48-4.77M67.74,601.72c3.18,1.06,5.3,3.71,5.3,6.36" fill="none" stroke-linecap="round" stroke-miterlimit="2.12" stroke="#a36a78" stroke-width=".87px" />
+          <path id="m3ae-brow-left" d="M57.93,611.79c.79-.53,1.96-.64,2.91-.32" fill="none" stroke-linecap="round" stroke-miterlimit="2.12" stroke="#62404a" stroke-width=".74px" />
+          <path id="m3ae-brow-right" d="M65.62,611.47c.95-.37,1.91-.21,2.76.21" fill="none" stroke-linecap="round" stroke-miterlimit="2.12" stroke="#62404a" stroke-width=".74px" />
+          <ellipse id="m3ae-eye-left" cx="59.58" cy="614.23" rx=".85" ry="1.06" fill="#49313d" />
+          <ellipse id="m3ae-eye-right" cx="66.79" cy="614.23" rx=".85" ry="1.06" fill="#49313d" />
+          <path id="m3ae-nose" d="M63.13,614.44l-.69,2.91,1.27.42" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#aa725e" stroke-width=".61px" />
+          <path id="m3ae-smile" d="M61.64,619.74c1.06.79,2.91.79,3.97-.21" fill="none" stroke-linecap="round" stroke-miterlimit="2.12" stroke="#8e4e57" stroke-width=".79px" />
+          <circle id="m3ae-earring" cx="72.77" cy="617.09" r="1.14" stroke-miterlimit="2.12" stroke-width=".64px" fill="#f1cb7f" stroke="#9f7750" />
+          <g id="m3ae-atlas-badge">
+            <rect id="m3ae-badge-frame" x="67.7" y="625.91" width="10.6" height="9.54" rx="1.75" ry="1.75" transform="translate(-561.7 615.19) rotate(-82)" stroke-miterlimit="2.12" fill="#fff8ed" stroke="#94718e" stroke-width=".66px" />
+            <path id="m3ae-vessel-main" d="M71.99,634.01c.33-2.36,1.27-3.3,1.79-5.1l.18-1.31" fill="none" stroke-linecap="round" stroke-miterlimit="2.12" stroke="#a95368" stroke-width="1.11px" />
+            <path id="m3ae-vessel-left" d="M73.3,630.45c-1.54-.48-1.91-1.61-2.29-2.73" fill="none" stroke-linecap="round" stroke="#b16376" stroke-width=".95px" stroke-miterlimit="2.12" />
+            <path id="m3ae-vessel-right" d="M72.55,631.95c1.77-.02,2.69-.85,3.5-2.02" fill="none" stroke-linecap="round" stroke="#b16376" stroke-width=".95px" stroke-miterlimit="2.12" />
+          </g>
+        </g>
+        <text id="review-m3-title" x="123" y="580" fill="#624b75" font-family="Times New Roman, Liberation Serif, serif" font-size="23" text-anchor="start" font-weight="700">1 · M3 Label Expert</text>
+        <polyline id="review-m3-header-rule" points="123,592 525,592" fill="none" stroke="#bdaccb" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+        <g id="review-m3-request-icon">
+          <title>Table</title>
+          <rect id="review-m3-request-icon-back" x="64" y="623" width="33" height="34" rx="3" fill="#faf6fc" stroke="#624b75" stroke-width="1.4" />
+          <rect id="review-m3-request-icon-front" x="59" y="627" width="33" height="34" rx="3" fill="#ffffff" stroke="#624b75" stroke-width="1.4" />
+          <polyline id="review-m3-request-icon-row-0" points="64,635 87,635" fill="none" stroke="#624b75" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="review-m3-request-icon-row-1" points="64,642 87,642" fill="none" stroke="#624b75" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="review-m3-request-icon-row-2" points="64,649 87,649" fill="none" stroke="#624b75" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="review-m3-request-icon-col" points="72,632 72,656" fill="none" stroke="#624b75" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <text id="review-m3-field-one" x="122" y="642" fill="#202a33" font-family="Arial, Liberation Sans, sans-serif" font-size="18" text-anchor="start">ROI + description</text>
+        <text id="review-m3-field-two" x="122" y="667" fill="#202a33" font-family="Arial, Liberation Sans, sans-serif" font-size="18" text-anchor="start">Relative high-confidence anchors</text>
+        <text id="review-m3-example" x="122" y="695" fill="#485b69" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="start" font-style="italic">“Does the label fit the local anatomy?”</text>
+        <g id="review-m3-repair">
+          <title>Label updated</title>
+          <rect id="review-m3-repair-frame" x="54" y="720" width="226" height="37" rx="7" fill="#eaf2e4" stroke="#a2b998" stroke-width="1.4" />
+          <text id="review-m3-repair-label" x="167.0" y="744.62" fill="#476548" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="middle" font-weight="700">Label updated</text>
+        </g>
+        <g id="review-m3-clear">
+          <title>Labels OK</title>
+          <rect id="review-m3-clear-frame" x="303" y="720" width="225" height="37" rx="7" fill="#f6f8fa" stroke="#acb8c1" stroke-width="1.4" />
+          <text id="review-m3-clear-label" x="415.5" y="744.62" fill="#485b69" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="middle" font-weight="700">Labels OK</text>
+        </g>
+      </g>
+      <g id="review-m2">
+        <title>2 · M2 Topology Expert</title>
+        <rect id="review-m2-frame" x="606" y="549" width="506" height="226" rx="10" fill="#f5faf8" stroke="#a3bdaf" stroke-width="1.4" />
+        <g id="m2-topology-avatar" transform="translate(649.5 588.5) scale(1.0814229249011857) translate(-63.5 -1099.5)">
+          <circle id="m2-avatar-background" cx="63.5" cy="1099.5" r="25.3" stroke-miterlimit="2.2" stroke-width=".94px" fill="#e5eff1" stroke="#88a7b4" />
+          <path id="m2-avatar-background-shade" d="M42.6,1103.9c4.4,9.35,12.65,14.3,24.2,14.3,6.6,0,12.1-1.65,17.05-4.95-9.51,9.82-25.18,10.08-35,.57-2.85-2.76-4.99-6.16-6.25-9.92Z" fill="#d1e2e8" />
+          <path id="m2-avatar-jacket" d="M46.45,1117.1c1.65-4.95,6.6-8.25,12.65-9.35h8.25c6.6,1.1,11.55,4.4,13.2,9.35-9.55,9.08-24.55,9.08-34.1,0Z" stroke-linejoin="round" fill="#28465d" stroke="#294456" stroke-width=".8px" />
+          <path id="m2-avatar-neck" d="M59.65,1103.35h7.7v6.05c0,2.2-1.65,3.85-3.85,3.85s-3.85-1.65-3.85-3.85v-6.05Z" stroke-miterlimit="2.2" stroke="#755a54" stroke-width=".74px" fill="#d6a884" />
+          <path id="m2-avatar-shirt" d="M57.73,1108.85l5.78,3.3,5.78-3.3-2.48,12.65h-6.6l-2.48-12.65Z" fill="#f3f4ed" />
+          <path id="m2-avatar-left-lapel" d="M58.99,1108.3l-4.84,2.2.55,6.33,3.85-1.38,2.75,6.93,1.65.28-3.96-14.35Z" stroke-linejoin="round" fill="#567d91" stroke="#28465d" stroke-width=".69px" />
+          <path id="m2-avatar-right-lapel" d="M68.01,1108.3l4.84,2.2-1.1,6.33-3.3-1.38-2.75,6.93-2.2.28,4.51-14.35Z" stroke-linejoin="round" fill="#567d91" stroke="#28465d" stroke-width=".69px" />
+          <path id="m2-avatar-ear-left" d="M54.59,1095.65c-2.36-1.1-3.13,1.65-1.87,3.9.49.94,1.43,1.27,2.53,1.1l-.66-5Z" stroke-miterlimit="2.2" stroke-width=".66px" fill="#d8ad88" stroke="#795e5a" />
+          <path id="m2-avatar-ear-right" d="M72.41,1095.65c2.37-1.1,3.14,1.65,1.87,3.9-.5.94-1.43,1.27-2.53,1.1l.66-5Z" stroke-miterlimit="2.2" stroke-width=".66px" fill="#d8ad88" stroke="#795e5a" />
+          <path id="m2-avatar-face" d="M54.7,1090.7c.44-4.95,4.24-7.7,8.8-7.7,5.34,0,8.63,3.85,8.8,8.25l-.44,7.43c-.33,5.39-3.63,8.53-8.36,8.53s-8.03-3.14-8.36-8.53l-.44-7.98Z" fill="#f0c8a0" stroke-width=".85px" stroke-miterlimit="2.2" stroke="#755a54" />
+          <path id="m2-avatar-hair" d="M54.15,1096.2c-2.09-2.91-2.36-8.19-.55-11.66,2.53-4.89,6.38-5.39,9.9-5.39,4.95,0,8.8,2.2,9.9,6.38,1.05,3.36.17,6.11-.93,9.79l-.77-6.05c-3.58-.11-7.21-1.98-9.35-3.58-1.27,2.26-3.47,4.29-7.15,4.68l-1.05,5.83Z" stroke-linejoin="round" stroke-width=".94px" fill="#273749" stroke="#213041" />
+          <path id="m2-avatar-side-part" d="M54.98,1087.56c2.86-.28,5.89-2.64,7.26-5,2.42,2.14,5.34,2.8,8.25,3.24" fill="none" stroke-linecap="round" stroke-miterlimit="2.2" stroke="#557180" stroke-width=".91px" />
+          <path id="m2-avatar-brows" d="M57.34,1092.35l2.91-.33M66.75,1092.02l2.91.33" fill="none" stroke-linecap="round" stroke-miterlimit="2.2" stroke="#604c49" stroke-width=".66px" />
+          <rect id="m2-avatar-left-lens" x="55.14" y="1093.56" width="6.99" height="5.34" rx="1.98" ry="1.98" stroke-miterlimit="2.2" stroke="#25516a" fill="#e8f0e8" fill-opacity=".55" stroke-width="1.1px" />
+          <rect id="m2-avatar-right-lens" x="64.88" y="1093.56" width="6.98" height="5.34" rx="1.98" ry="1.98" stroke-miterlimit="2.2" stroke="#25516a" fill="#e8f0e8" fill-opacity=".55" stroke-width="1.1px" />
+          <path id="m2-avatar-glasses-bridge" d="M62.29,1095.87c.66-.61,1.76-.61,2.42,0" fill="none" stroke-linecap="round" stroke-miterlimit="2.2" stroke="#25516a" stroke-width=".94px" />
+          <circle id="m2-avatar-eye-left" cx="58.83" cy="1096.31" r=".69" fill="#2c3945" />
+          <circle id="m2-avatar-eye-right" cx="68.18" cy="1096.31" r=".69" fill="#2c3945" />
+          <path id="m2-avatar-nose" d="M63.5,1097.69l-.77,2.36h1.54" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width=".63px" stroke="#a87962" />
+          <path id="m2-avatar-mouth" d="M61.25,1102.58c1.5.88,3.01.88,4.51,0" fill="none" stroke-linecap="round" stroke-miterlimit="2.2" stroke-width=".8px" stroke="#86564b" />
+          <circle id="m2-avatar-topology-badge" cx="77.36" cy="1112.37" r="7.2" stroke-miterlimit="2.2" fill="#f0f6f2" stroke="#7f9a9a" stroke-width=".74px" />
+          <path id="m2-avatar-graph-branches" d="M73.51,1114.68l3.36-2.03.6-4.29M76.87,1112.65l4.34,2.42" fill="none" stroke-linecap="round" stroke-miterlimit="2.2" stroke="#317182" stroke-width="1.05px" />
+          <circle id="m2-avatar-graph-root" cx="76.87" cy="1112.65" r="1.54" stroke-miterlimit="2.2" stroke-width=".63px" fill="#dca750" stroke="#8b6644" />
+          <circle id="m2-avatar-graph-leaf-a" cx="73.51" cy="1114.68" r="1.21" stroke-miterlimit="2.2" fill="#78b8bf" stroke-width=".63px" stroke="#317182" />
+          <circle id="m2-avatar-graph-leaf-b" cx="77.47" cy="1108.35" r="1.21" stroke-miterlimit="2.2" fill="#78b8bf" stroke-width=".63px" stroke="#317182" />
+          <circle id="m2-avatar-graph-leaf-c" cx="81.21" cy="1115.07" r="1.21" stroke-miterlimit="2.2" fill="#78b8bf" stroke-width=".63px" stroke="#317182" />
+        </g>
+        <text id="review-m2-title" x="691" y="580" fill="#476548" font-family="Times New Roman, Liberation Serif, serif" font-size="23" text-anchor="start" font-weight="700">2 · M2 Topology Expert</text>
+        <polyline id="review-m2-header-rule" points="691,592 1093,592" fill="none" stroke="#a3bdaf" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+        <g id="review-m2-request-icon">
+          <title>Table</title>
+          <rect id="review-m2-request-icon-back" x="632" y="623" width="33" height="34" rx="3" fill="#f5faf8" stroke="#476548" stroke-width="1.4" />
+          <rect id="review-m2-request-icon-front" x="627" y="627" width="33" height="34" rx="3" fill="#ffffff" stroke="#476548" stroke-width="1.4" />
+          <polyline id="review-m2-request-icon-row-0" points="632,635 655,635" fill="none" stroke="#476548" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="review-m2-request-icon-row-1" points="632,642 655,642" fill="none" stroke="#476548" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="review-m2-request-icon-row-2" points="632,649 655,649" fill="none" stroke="#476548" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="review-m2-request-icon-col" points="640,632 640,656" fill="none" stroke="#476548" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <text id="review-m2-field-one" x="690" y="642" fill="#202a33" font-family="Arial, Liberation Sans, sans-serif" font-size="18" text-anchor="start">ROI + involved vessel-segment IDs</text>
+        <text id="review-m2-field-two" x="690" y="667" fill="#202a33" font-family="Arial, Liberation Sans, sans-serif" font-size="18" text-anchor="start">Current mask · M2 centerlines · TOF</text>
+        <text id="review-m2-example" x="690" y="695" fill="#485b69" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="start" font-style="italic">“Is there a false bridge or a disconnection?”</text>
+        <g id="review-m2-repair">
+          <title>Topology defect</title>
+          <rect id="review-m2-repair-frame" x="622" y="720" width="226" height="37" rx="7" fill="#eaf2e4" stroke="#a2b998" stroke-width="1.4" />
+          <text id="review-m2-repair-label" x="735.0" y="744.62" fill="#476548" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="middle" font-weight="700">Topology defect</text>
+        </g>
+        <g id="review-m2-clear">
+          <title>Topology OK</title>
+          <rect id="review-m2-clear-frame" x="871" y="720" width="225" height="37" rx="7" fill="#f6f8fa" stroke="#acb8c1" stroke-width="1.4" />
+          <text id="review-m2-clear-label" x="983.5" y="744.62" fill="#485b69" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="middle" font-weight="700">Topology OK</text>
+        </g>
+      </g>
+      <g id="review-m1">
+        <title>3 · M1 Image Expert</title>
+        <rect id="review-m1-frame" x="1174" y="549" width="506" height="226" rx="10" fill="#fdf7ed" stroke="#cbb995" stroke-width="1.4" />
+        <g id="m1-image-expert-avatar" transform="translate(1189 560) scale(0.57)" inkscape:label="Image Expert avatar with magnifying glass">
+          <title>Image Expert avatar with magnifying glass</title>
+          <circle id="m1ie-medallion" cx="50" cy="50" r="47" fill="#eaf1eb" stroke="#a0b5a8" stroke-width="2.2" />
+          <path id="m1ie-coat" d="M32 84V78Q33 72 43 70L52 66L66 67L75 72Q81 76 82 83Q70 95 50 95Q39 95 32 91Z" fill="#9b6e50" stroke="#5b483d" stroke-width="2.3" stroke-linejoin="round" />
+          <path id="m1ie-shirt" d="M47 70L53 89L60 93L67 72L59 68Z" fill="#f5ece0" stroke="#6e5140" stroke-width="1.65" stroke-linejoin="round" />
+          <path id="m1ie-tie" d="M54 74L61 74L60 79L62 89L57 92L54 87L56 79Z" fill="#5f8180" stroke="#465f5e" stroke-width="1.6" stroke-linejoin="round" />
+          <path id="m1ie-left-lapel" d="M44 71L50 74L55 89L43 82L46 77L41 75Z" fill="#b28362" stroke="#6e5140" stroke-width="1.65" stroke-linejoin="round" />
+          <path id="m1ie-right-lapel" d="M68 71L73 76L68 78L70 82L60 92L63 74Z" fill="#b28362" stroke="#6e5140" stroke-width="1.65" stroke-linejoin="round" />
+          <path id="m1ie-neck" d="M51 63H64V70Q59 75 52 70Z" fill="#dfaa89" stroke="#8c6553" stroke-width="1.8" stroke-linejoin="round" />
+          <path id="m1ie-face" d="M38 39Q40 32 52 32L65 34Q74 39 74 50L74 54Q76 54 76 58Q75 63 70 63Q64 71 55 69Q44 68 40 60Q37 55 38 39Z" fill="#efbe9d" stroke="#715041" stroke-width="2.25" stroke-linejoin="round" />
+          <path id="m1ie-hair" d="M37 42Q40 35 49 35L69 35Q75 38 74 50L71 51L68 43L61 43L56 39L51 43L44 45L39 51L37 47Z" fill="#725040" stroke="#5b463b" stroke-width="1.7" stroke-linejoin="round" />
+          <path id="m1ie-left-brow" d="M44 47Q47 45 51 46" fill="none" stroke="#594239" stroke-width="1.7" stroke-linecap="round" />
+          <path id="m1ie-right-brow" d="M58 47Q62 45 65 47" fill="none" stroke="#594239" stroke-width="1.7" stroke-linecap="round" />
+          <circle id="m1ie-left-eye" cx="48" cy="50.7" r="1.7" fill="#423a34" />
+          <circle id="m1ie-right-eye" cx="61.4" cy="50.7" r="1.7" fill="#423a34" />
+          <path id="m1ie-nose" d="M54 51L52 56Q53 57 55 56.5" fill="none" stroke="#a8715a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+          <path id="m1ie-smile" d="M52 61Q56 64 61 60" fill="none" stroke="#96594a" stroke-width="1.65" stroke-linecap="round" />
+          <path id="m1ie-hat-crown" d="M35 32L39 22Q43 14 53 14Q57 16 60 15Q67 14 71 22L75 33Z" fill="#aa7e5d" stroke="#624d3c" stroke-width="2.25" stroke-linejoin="round" />
+          <path id="m1ie-hat-panel" d="M48 31L51 23Q53 18 56 16L61 17Q64 20 66 31" fill="none" stroke="#805d47" stroke-width="1.65" stroke-linejoin="round" />
+          <path id="m1ie-hat-band" d="M37 28Q53 32 73 28L75 33Q58 38 35 33Z" fill="#7a563f" />
+          <path id="m1ie-hat-brim" d="M26 36Q32 30 47 32L64 33Q76 32 82 38Q84 42 77 42L64 40Q49 37 36 41Q29 43 26 39Z" fill="#966548" stroke="#624d3c" stroke-width="2.25" stroke-linejoin="round" />
+          <path id="m1ie-hat-brim-light" d="M30 37Q38 33 54 35Q66 37 74 37" fill="none" stroke="#be9472" stroke-width="1.65" stroke-linecap="round" />
+          <path id="m1ie-arm" d="M31 77Q27 73 22 77L26 87Q29 92 37 92L41 85Z" fill="#a57453" stroke="#624d3c" stroke-width="2.2" stroke-linejoin="round" />
+          <path id="m1ie-magnifier-handle" d="M22 65L15 77Q14 80 17 81.5Q20 83 21.5 80L28.5 67Z" fill="#718d89" stroke="#496863" stroke-width="2" stroke-linejoin="round" />
+          <circle id="m1ie-magnifier-ring" cx="29.5" cy="54" r="13.5" fill="#e7f3f2" stroke="#4e7573" stroke-width="3.5" />
+          <circle id="m1ie-magnifier-lens" cx="29.5" cy="54" r="10.1" fill="#cfe9e6" />
+          <path id="m1ie-lens-glint" d="M23 54Q23 48.5 29 47.4" fill="none" stroke="#f9fdfb" stroke-width="2.25" stroke-linecap="round" />
+          <path id="m1ie-hand" d="M24 73.5Q22 70 20 72L17 77Q16 80 19 82Q22 84 25 81L27 77Q28 75 26 74Z" fill="#efbe9d" stroke="#865d4d" stroke-width="1.7" stroke-linejoin="round" />
+        </g>
+        <text id="review-m1-title" x="1259" y="580" fill="#78552d" font-family="Times New Roman, Liberation Serif, serif" font-size="23" text-anchor="start" font-weight="700">3 · M1 Image Expert</text>
+        <polyline id="review-m1-header-rule" points="1259,592 1661,592" fill="none" stroke="#cbb995" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+        <g id="review-m1-request-icon">
+          <title>Table</title>
+          <rect id="review-m1-request-icon-back" x="1200" y="623" width="33" height="34" rx="3" fill="#fdf7ed" stroke="#78552d" stroke-width="1.4" />
+          <rect id="review-m1-request-icon-front" x="1195" y="627" width="33" height="34" rx="3" fill="#ffffff" stroke="#78552d" stroke-width="1.4" />
+          <polyline id="review-m1-request-icon-row-0" points="1200,635 1223,635" fill="none" stroke="#78552d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="review-m1-request-icon-row-1" points="1200,642 1223,642" fill="none" stroke="#78552d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="review-m1-request-icon-row-2" points="1200,649 1223,649" fill="none" stroke="#78552d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="review-m1-request-icon-col" points="1208,632 1208,656" fill="none" stroke="#78552d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <text id="review-m1-field-one" x="1258" y="642" fill="#202a33" font-family="Arial, Liberation Sans, sans-serif" font-size="18" text-anchor="start">Parent mask version + locatable ROI</text>
+        <text id="review-m1-field-two" x="1258" y="667" fill="#202a33" font-family="Arial, Liberation Sans, sans-serif" font-size="18" text-anchor="start">Targeted question / expected edit</text>
+        <text id="review-m1-example" x="1258" y="695" fill="#485b69" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="start" font-style="italic">“Do the local slices support a mask edit?”</text>
+        <g id="review-m1-repair">
+          <title>Re-segment</title>
+          <rect id="review-m1-repair-frame" x="1190" y="720" width="226" height="37" rx="7" fill="#eaf2e4" stroke="#a2b998" stroke-width="1.4" />
+          <text id="review-m1-repair-label" x="1303.0" y="744.62" fill="#476548" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="middle" font-weight="700">Re-segment</text>
+        </g>
+        <g id="review-m1-clear">
+          <title>Mask OK</title>
+          <rect id="review-m1-clear-frame" x="1439" y="720" width="225" height="37" rx="7" fill="#f6f8fa" stroke="#acb8c1" stroke-width="1.4" />
+          <text id="review-m1-clear-label" x="1551.5" y="744.62" fill="#485b69" font-family="Times New Roman, Liberation Serif, serif" font-size="18" text-anchor="middle" font-weight="700">Mask OK</text>
+        </g>
+      </g>
+    </g>
+    <g id="review-outcomes">
+      <title>Specialist responses and reruns</title>
+      <g id="label-only-update">
+        <title>Local label update goes directly back to M4</title>
+        <rect id="label-only-update-frame" x="38" y="861" width="506" height="136" rx="10" fill="#f4eff8" stroke="#b8a7c6" stroke-width="1.4" />
+        <text id="label-only-title" x="57" y="893" fill="#624b75" font-family="Times New Roman, Liberation Serif, serif" font-size="23" text-anchor="start" font-weight="700">Local label update</text>
+        <polyline id="label-update-graph-icon-edge-0" points="76.68,957.96 96.0,946.0" fill="none" stroke="#624b75" stroke-width="2.576" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline id="label-update-graph-icon-edge-1" points="96.0,946.0 119.92,952.44" fill="none" stroke="#624b75" stroke-width="2.576" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline id="label-update-graph-icon-edge-2" points="96.0,946.0 116.24000000000001,930.36" fill="none" stroke="#624b75" stroke-width="2.576" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline id="label-update-graph-icon-edge-3" points="116.24000000000001,930.36 100.6,923.92" fill="none" stroke="#624b75" stroke-width="2.576" stroke-linecap="round" stroke-linejoin="round" />
+        <circle id="label-update-graph-icon-node-0" cx="76.68" cy="957.96" r="3.22" fill="#ebf5f4" stroke="#624b75" stroke-width="1.35" />
+        <circle id="label-update-graph-icon-node-1" cx="96.0" cy="946.0" r="3.22" fill="#ebf5f4" stroke="#624b75" stroke-width="1.35" />
+        <circle id="label-update-graph-icon-node-2" cx="119.92" cy="952.44" r="3.22" fill="#ebf5f4" stroke="#624b75" stroke-width="1.35" />
+        <circle id="label-update-graph-icon-node-3" cx="116.24000000000001" cy="930.36" r="3.22" fill="#ebf5f4" stroke="#624b75" stroke-width="1.35" />
+        <circle id="label-update-graph-icon-node-4" cx="100.6" cy="923.92" r="3.22" fill="#ebf5f4" stroke="#624b75" stroke-width="1.35" />
+        <g id="revised-label-table">
+          <title>Table</title>
+          <rect id="revised-label-table-back" x="150" y="916" width="33" height="34" rx="3" fill="#ece7f3" stroke="#624b75" stroke-width="1.4" />
+          <rect id="revised-label-table-front" x="145" y="920" width="33" height="34" rx="3" fill="#ffffff" stroke="#624b75" stroke-width="1.4" />
+          <polyline id="revised-label-table-row-0" points="150,928 173,928" fill="none" stroke="#624b75" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="revised-label-table-row-1" points="150,935 173,935" fill="none" stroke="#624b75" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="revised-label-table-row-2" points="150,942 173,942" fill="none" stroke="#624b75" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline id="revised-label-table-col" points="158,925 158,949" fill="none" stroke="#624b75" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <g id="updated-label-only-to-m4">
+          <title>Updated label only to m4</title>
+          <polyline id="updated-label-only-to-m4-shaft" points="197,941 262.0,941.0" fill="none" stroke="#624b75" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+          <polygon id="updated-label-only-to-m4-tip" fill="#624b75" points="271,941 261.000,945.700 261.000,936.300" />
+        </g>
+        <g id="m4-recheck-labels">
+          <title>M4 re-audit</title>
+          <rect id="m4-recheck-labels-frame" x="277" y="919" width="220" height="42" rx="7" fill="#eee6f5" stroke="#b8a5c7" stroke-width="1.4" />
+          <text id="m4-recheck-labels-label" x="387.0" y="946.8" fill="#624b75" font-family="Times New Roman, Liberation Serif, serif" font-size="20" text-anchor="middle" font-weight="700">M4 re-audit</text>
+        </g>
+      </g>
+      <g id="shared-mask-repair-rerun">
+        <title>After local re-segmentation rerun M1, M2, M3 and M4</title>
+        <rect id="shared-mask-repair-rerun-frame" x="606" y="861" width="506" height="136" rx="10" fill="#f6f7ee" stroke="#b3bea2" stroke-width="1.4" />
+        <text id="mask-rerun-title" x="625" y="893" fill="#476548" font-family="Times New Roman, Liberation Serif, serif" font-size="23" text-anchor="start" font-weight="700">Re-run after the local mask edit</text>
+        <g id="rerun-m1">
+          <title>M1</title>
+          <rect id="rerun-m1-frame" x="625" y="919" width="96" height="42" rx="7" fill="#f8eedc" stroke="#c5b28d" stroke-width="1.4" />
+          <text id="rerun-m1-label" x="673.0" y="946.8" fill="#202a33" font-family="Times New Roman, Liberation Serif, serif" font-size="20" text-anchor="middle" font-weight="700">M1</text>
+        </g>
+        <g id="rerun-m2">
+          <title>M2</title>
+          <rect id="rerun-m2-frame" x="743" y="919" width="96" height="42" rx="7" fill="#e8f1f4" stroke="#9bb9c9" stroke-width="1.4" />
+          <text id="rerun-m2-label" x="791.0" y="946.8" fill="#202a33" font-family="Times New Roman, Liberation Serif, serif" font-size="20" text-anchor="middle" font-weight="700">M2</text>
+        </g>
+        <g id="rerun-to-m2">
+          <title>Rerun to m2</title>
+          <polyline id="rerun-to-m2-shaft" points="721,940 734.0,940.0" fill="none" stroke="#476548" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+          <polygon id="rerun-to-m2-tip" fill="#476548" points="743,940 733.000,944.700 733.000,935.300" />
+        </g>
+        <g id="rerun-m3">
+          <title>M3</title>
+          <rect id="rerun-m3-frame" x="861" y="919" width="96" height="42" rx="7" fill="#f0e8f6" stroke="#c2abcd" stroke-width="1.4" />
+          <text id="rerun-m3-label" x="909.0" y="946.8" fill="#202a33" font-family="Times New Roman, Liberation Serif, serif" font-size="20" text-anchor="middle" font-weight="700">M3</text>
+        </g>
+        <g id="rerun-to-m3">
+          <title>Rerun to m3</title>
+          <polyline id="rerun-to-m3-shaft" points="839,940 852.0,940.0" fill="none" stroke="#476548" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+          <polygon id="rerun-to-m3-tip" fill="#476548" points="861,940 851.000,944.700 851.000,935.300" />
+        </g>
+        <g id="rerun-m4">
+          <title>M4</title>
+          <rect id="rerun-m4-frame" x="979" y="919" width="96" height="42" rx="7" fill="#e6f1e1" stroke="#9eb198" stroke-width="1.4" />
+          <text id="rerun-m4-label" x="1027.0" y="946.8" fill="#202a33" font-family="Times New Roman, Liberation Serif, serif" font-size="20" text-anchor="middle" font-weight="700">M4</text>
+        </g>
+        <g id="rerun-to-m4">
+          <title>Rerun to m4</title>
+          <polyline id="rerun-to-m4-shaft" points="957,940 970.0,940.0" fill="none" stroke="#476548" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+          <polygon id="rerun-to-m4-tip" fill="#476548" points="979,940 969.000,944.700 969.000,935.300" />
+        </g>
+      </g>
+      <g id="unresolved-question">
+        <title>Record that this system could not resolve the current question</title>
+        <rect id="unresolved-question-frame" x="1174" y="861" width="506" height="136" rx="10" fill="#fbf5e8" stroke="#cdb58b" stroke-width="1.4" />
+        <g id="unresolved-status">
+          <title>Review status</title>
+          <circle id="unresolved-status-circle" cx="1212" cy="922" r="15" fill="#f4ecd8" stroke="#98713d" stroke-width="1.3" />
+          <text id="unresolved-status-symbol" x="1212" y="929" fill="#98713d" font-family="Times New Roman, Liberation Serif, serif" font-size="21" text-anchor="middle" font-weight="700">?</text>
+        </g>
+        <text id="unresolved-outcome-label" x="1243" y="917" fill="#78552d" font-family="Times New Roman, Liberation Serif, serif" font-size="23" text-anchor="start" font-weight="700">Mark unresolved by the system</text>
+        <text id="unresolved-advance-label" x="1243" y="946" fill="#485b69" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" text-anchor="start">Record the outcome and advance the queue</text>
+      </g>
+    </g>
+  </g>
+  <g id="central-routing" inkscape:groupmode="layer" inkscape:label="Review sequence, repair returns and queue continuation">
+    <title>Review sequence, repair returns and queue continuation</title>
+    <g id="question-list-to-review">
+      <title>Question list to review</title>
+      <polyline id="question-list-to-review-shaft" points="1415,327 1415.0,423.0" fill="none" stroke="#355b79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="question-list-to-review-tip" fill="#355b79" points="1415,432 1410.300,422.000 1419.700,422.000" />
+    </g>
+    <g id="central-to-first-expert">
+      <title>Central to first expert</title>
+      <polyline id="central-to-first-expert-shaft" points="825,513 825,531 291,531 291.0,540.0" fill="none" stroke="#355b79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="central-to-first-expert-tip" fill="#355b79" points="291,549 286.300,539.000 295.700,539.000" />
+    </g>
+    <g id="m3-clear-to-m2">
+      <title>M3 clear to m2</title>
+      <polyline id="m3-clear-to-m2-shaft" points="528,739 570,739 570,612 597.0,612.0" fill="none" stroke="#355b79" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="m3-clear-to-m2-tip" fill="#355b79" points="606,612 596.000,616.700 596.000,607.300" />
+    </g>
+    <g id="m2-clear-to-m1">
+      <title>M2 clear to m1</title>
+      <polyline id="m2-clear-to-m1-shaft" points="1096,739 1138,739 1138,612 1165.0,612.0" fill="none" stroke="#355b79" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="m2-clear-to-m1-tip" fill="#355b79" points="1174,612 1164.000,616.700 1164.000,607.300" />
+    </g>
+    <g id="m3-updated-to-label-rerun">
+      <title>M3 updated to label rerun</title>
+      <polyline id="m3-updated-to-label-rerun-shaft" points="167,757 167.0,852.0" fill="none" stroke="#624b75" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="m3-updated-to-label-rerun-tip" fill="#624b75" points="167,861 162.300,851.000 171.700,851.000" />
+    </g>
+    <g id="m2-invokes-m1">
+      <title>M2 calls M1 · ROI + expected edit</title>
+      <rect id="m2-invokes-m1-frame" x="621" y="799" width="362" height="37" rx="7" fill="#f9f0dd" stroke="#c0ad89" stroke-width="1.4" />
+      <text id="m2-invokes-m1-label" x="802.0" y="823.45" fill="#78552d" font-family="Times New Roman, Liberation Serif, serif" font-size="17.5" text-anchor="middle" font-weight="700">M2 calls M1 · ROI + expected edit</text>
+    </g>
+    <g id="m2-defect-to-image-expert-request">
+      <title>M2 defect to image expert request</title>
+      <polyline id="m2-defect-to-image-expert-request-shaft" points="735,757 735.0,790.0" fill="none" stroke="#78552d" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="m2-defect-to-image-expert-request-tip" fill="#78552d" points="735,799 730.300,789.000 739.700,789.000" />
+    </g>
+    <polyline id="m2-image-edit-to-rerun-join" points="735,836 735,846 673,846" fill="none" stroke="#78552d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline id="m1-direct-edit-to-rerun-join" points="1303,757 1303,846 735,846" fill="none" stroke="#78552d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="both-mask-edits-to-rerun">
+      <title>Both mask edits to rerun</title>
+      <polyline id="both-mask-edits-to-rerun-shaft" points="673,846 673.0,852.0" fill="none" stroke="#78552d" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="both-mask-edits-to-rerun-tip" fill="#78552d" points="673,861 668.300,851.000 677.700,851.000" />
+    </g>
+    <g id="m1-clear-to-unresolved">
+      <title>M1 clear to unresolved</title>
+      <polyline id="m1-clear-to-unresolved-shaft" points="1551,757 1551.0,852.0" fill="none" stroke="#78552d" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="m1-clear-to-unresolved-tip" fill="#78552d" points="1551,861 1546.300,851.000 1555.700,851.000" />
+    </g>
+    <polyline id="m3-label-update-return-join" points="291,997 291,1016 858,1016" fill="none" stroke="#624b75" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline id="rebuild-return-join" points="858,997 858,1016" fill="none" stroke="#476548" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="updated-files-reenter-m4-audit">
+      <title>Updated files reenter m4 audit</title>
+      <polyline id="updated-files-reenter-m4-audit-shaft" points="291,1016 8,1016 8,218 29.0,218.0" fill="none" stroke="#476548" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="updated-files-reenter-m4-audit-tip" fill="#476548" points="38,218 28.000,222.700 28.000,213.300" />
+    </g>
+    <text id="m4-reentry-caption" x="313" y="1034" fill="#476548" font-family="Arial, Liberation Sans, sans-serif" font-size="16.5" text-anchor="start">Updated files re-enter the M4 audit</text>
+    <g id="unresolved-move-to-next-question">
+      <title>Unresolved move to next question</title>
+      <polyline id="unresolved-move-to-next-question-shaft" points="1680,924 1710,924 1710,420 1415,420 1415.0,423.0" fill="none" stroke="#78552d" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="unresolved-move-to-next-question-tip" fill="#78552d" points="1415,432 1410.300,422.000 1419.700,422.000" />
+    </g>
+    <text id="unresolved-queue-loop-caption" x="1526" y="407" fill="#78552d" font-family="Arial, Liberation Sans, sans-serif" font-size="16.5" text-anchor="start">Advance queue</text>
+  </g>
+</svg>

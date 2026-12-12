@@ -1,0 +1,2570 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="cerebrovascular-system-overview" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" viewBox="0 0 1536 1024">
+  <!-- Generator: Adobe Illustrator 30.6.0, SVG Export Plug-In . SVG Version: 2.1.4 Build 109)  -->
+  <defs>
+    <style>
+      .st0, .st1 {
+        stroke: #f9fdfb;
+      }
+
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6, .st7, .st8, .st9, .st10, .st11, .st12, .st13, .st14, .st15, .st16, .st17, .st18, .st19, .st20, .st21, .st22, .st23, .st24, .st25, .st26, .st27, .st28, .st29, .st30, .st31, .st32, .st33, .st34, .st35, .st36, .st37, .st38, .st39, .st40, .st41, .st42, .st43, .st44, .st45, .st46, .st47, .st48, .st49, .st50, .st51, .st52, .st53, .st54, .st55, .st56, .st57, .st58, .st59, .st60, .st61, .st62, .st63, .st64, .st65, .st66, .st67, .st68, .st69, .st70, .st71, .st72, .st73, .st74, .st75, .st76, .st77, .st78, .st79, .st80, .st81, .st82, .st83, .st84, .st85, .st86, .st87, .st88, .st89, .st90, .st91, .st92, .st93, .st94, .st95, .st96, .st97, .st98, .st99, .st100, .st101, .st102, .st103, .st104, .st105, .st106, .st107, .st108, .st109, .st110, .st111, .st112, .st113, .st114, .st115, .st116, .st117, .st118, .st119, .st120, .st121, .st122, .st123, .st124, .st125, .st126, .st127, .st128, .st129, .st130, .st131, .st132, .st133, .st134, .st135, .st136, .st137, .st138, .st139, .st140, .st141, .st142, .st143, .st144, .st145, .st146, .st147, .st148, .st149, .st150 {
+        fill: none;
+      }
+
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6, .st7, .st8, .st9, .st10, .st11, .st12, .st15, .st16, .st17, .st18, .st19, .st20, .st21, .st22, .st23, .st24, .st25, .st151, .st26, .st27, .st28, .st29, .st30, .st31, .st32, .st33, .st34, .st35, .st36, .st37, .st38, .st39, .st40, .st41, .st42, .st43, .st44, .st45, .st46, .st47, .st48, .st49, .st152, .st50, .st51, .st52, .st53, .st54, .st55, .st56, .st57, .st58, .st59, .st60, .st61, .st62, .st63, .st64, .st65, .st66, .st67, .st68, .st69, .st70, .st71, .st72, .st73, .st74, .st75, .st76, .st77, .st78, .st79, .st80, .st82, .st83, .st84, .st85, .st86, .st87, .st88, .st89, .st90, .st91, .st92, .st93, .st94, .st95, .st96, .st97, .st99, .st100, .st101, .st102, .st103, .st104, .st105, .st106, .st107, .st108, .st109, .st110, .st111, .st112, .st113, .st114, .st115, .st116, .st117, .st118, .st119, .st120, .st121, .st122, .st123, .st124, .st125, .st126, .st127, .st128, .st129, .st130, .st131, .st132, .st133, .st134, .st135, .st136, .st137, .st138, .st139, .st140, .st141, .st142, .st143, .st144, .st145, .st146, .st147, .st153, .st150 {
+        stroke-linecap: round;
+      }
+
+      .st0, .st50, .st55, .st154, .st155, .st144 {
+        stroke-miterlimit: 1.83;
+      }
+
+      .st0, .st156, .st157, .st158 {
+        stroke-width: 1.03px;
+      }
+
+      .st159, .st2, .st3, .st4, .st5, .st7, .st10, .st12, .st13, .st14, .st15, .st160, .st161, .st162, .st163, .st16, .st164, .st17, .st18, .st20, .st24, .st26, .st165, .st27, .st29, .st166, .st30, .st31, .st33, .st34, .st35, .st36, .st39, .st40, .st167, .st42, .st168, .st169, .st170, .st43, .st44, .st45, .st46, .st47, .st48, .st49, .st152, .st51, .st171, .st172, .st173, .st174, .st175, .st57, .st176, .st59, .st60, .st177, .st61, .st63, .st64, .st65, .st178, .st66, .st179, .st67, .st68, .st69, .st180, .st181, .st70, .st71, .st72, .st73, .st182, .st183, .st74, .st184, .st156, .st75, .st185, .st186, .st76, .st77, .st78, .st79, .st80, .st82, .st83, .st187, .st84, .st85, .st86, .st188, .st87, .st88, .st89, .st157, .st90, .st189, .st91, .st92, .st95, .st96, .st190, .st191, .st97, .st192, .st193, .st99, .st100, .st103, .st104, .st105, .st107, .st108, .st109, .st110, .st111, .st112, .st113, .st115, .st117, .st118, .st119, .st120, .st121, .st122, .st123, .st124, .st125, .st126, .st129, .st130, .st131, .st132, .st133, .st134, .st135, .st136, .st194, .st195, .st137, .st138, .st139, .st140, .st196, .st197, .st198, .st199, .st141, .st158, .st200, .st146, .st147, .st153, .st201, .st202 {
+        stroke-linejoin: round;
+      }
+
+      .st159, .st203, .st174, .st204, .st205, .st206 {
+        stroke-width: .9px;
+      }
+
+      .st159, .st151 {
+        fill: #ce9777;
+        stroke: #704d42;
+      }
+
+      .st1, .st23, .st56, .st207, .st208, .st145 {
+        stroke-miterlimit: 1.87;
+      }
+
+      .st1, .st184, .st189, .st200 {
+        stroke-width: 1.05px;
+      }
+
+      .st209 {
+        font-size: 23px;
+      }
+
+      .st209, .st210, .st211, .st212, .st213, .st214, .st215, .st216, .st217, .st218, .st219, .st220, .st221, .st222, .st223, .st224, .st225, .st226, .st227, .st228, .st229, .st67, .st68, .st69, .st70, .st71, .st230, .st231, .st232, .st233, .st234, .st235, .st90, .st236, .st91, .st237, .st238, .st239, .st103, .st104, .st105, .st107, .st108, .st109, .st112, .st119, .st240, .st241, .st242, .st243, .st244, .st245, .st246 {
+        isolation: isolate;
+      }
+
+      .st209, .st210, .st211, .st212, .st213, .st214, .st217, .st219, .st220, .st221, .st222, .st224, .st225, .st226, .st230, .st231, .st232, .st233, .st235, .st236, .st247, .st238, .st239, .st240, .st241, .st242, .st243, .st248, .st244, .st246 {
+        font-family: TimesNewRomanPS-BoldMT, 'Times New Roman';
+        font-weight: 700;
+      }
+
+      .st209, .st210, .st213, .st218, .st219, .st249, .st220, .st222, .st225, .st239 {
+        fill: #476548;
+      }
+
+      .st2, .st3, .st4, .st15, .st250, .st251 {
+        stroke: #624b75;
+      }
+
+      .st2, .st77 {
+        stroke-width: 1.21px;
+      }
+
+      .st3, .st76 {
+        stroke-width: 1.12px;
+      }
+
+      .st252 {
+        fill: #947bac;
+      }
+
+      .st253 {
+        fill: #e7edf1;
+      }
+
+      .st253, .st254 {
+        stroke: #9baab4;
+        stroke-width: 1.44px;
+      }
+
+      .st253, .st254, .st255 {
+        stroke-miterlimit: 4.6;
+      }
+
+      .st256 {
+        fill: #423a34;
+      }
+
+      .st257 {
+        fill: #f1f6ed;
+        stroke: #a6b8a0;
+      }
+
+      .st257, .st258, .st259, .st260, .st261, .st262, .st263, .st264, .st265, .st266, .st267, .st268, .st269, .st270, .st271, .st272, .st273, .st274, .st275, .st276, .st277, .st278, .st279, .st280, .st281, .st282, .st283, .st284, .st285 {
+        stroke-width: 1.4px;
+      }
+
+      .st210, .st217, .st232, .st238, .st243 {
+        font-size: 21.5px;
+      }
+
+      .st286 {
+        fill: #464b51;
+      }
+
+      .st286, .st287, .st288, .st289 {
+        stroke-miterlimit: 2.72;
+      }
+
+      .st286, .st289 {
+        stroke: #70767b;
+        stroke-width: .58px;
+      }
+
+      .st4, .st5, .st87 {
+        stroke-width: 1.7px;
+      }
+
+      .st290 {
+        stroke-width: .72px;
+      }
+
+      .st290, .st291 {
+        fill: #f0c8a0;
+      }
+
+      .st290, .st291, .st292, .st293 {
+        stroke: #755a54;
+      }
+
+      .st290, .st294, .st22, .st295, .st54, .st58, .st296, .st297, .st293, .st102, .st128, .st298, .st299 {
+        stroke-miterlimit: 1.87;
+      }
+
+      .st291 {
+        stroke-width: .74px;
+      }
+
+      .st291, .st300, .st21, .st41, .st301, .st62, .st302, .st303, .st292, .st116, .st127, .st304, .st305 {
+        stroke-miterlimit: 1.91;
+      }
+
+      .st5, .st7, .st20 {
+        stroke: #476548;
+      }
+
+      .st6 {
+        stroke-width: 1px;
+      }
+
+      .st6, .st306, .st8, .st307, .st308, .st19, .st28, .st37, .st143, .st309 {
+        stroke-miterlimit: 1.91;
+      }
+
+      .st6, .st150 {
+        stroke: #a95368;
+      }
+
+      .st7, .st310 {
+        stroke-width: 1.5px;
+      }
+
+      .st306 {
+        stroke-width: .81px;
+      }
+
+      .st306, .st311 {
+        fill: #f2eaf6;
+        stroke: #b39cc2;
+      }
+
+      .st311 {
+        stroke-width: .79px;
+      }
+
+      .st311, .st9, .st312, .st313, .st25, .st32, .st38, .st142, .st314, .st150 {
+        stroke-miterlimit: 1.87;
+      }
+
+      .st315 {
+        fill: #b38b51;
+      }
+
+      .st8 {
+        stroke-width: .86px;
+      }
+
+      .st8, .st9 {
+        stroke: #b16376;
+      }
+
+      .st9 {
+        stroke-width: .84px;
+      }
+
+      .st10 {
+        stroke: #356878;
+        stroke-dasharray: 5.5 5;
+      }
+
+      .st10, .st78, .st85 {
+        stroke-width: 1.8px;
+      }
+
+      .st11 {
+        stroke: #aa6d58;
+        stroke-width: .68px;
+      }
+
+      .st11, .st316, .st203, .st151, .st317, .st52, .st53, .st204, .st205, .st81, .st93, .st94, .st101, .st106, .st114, .st318, .st206, .st319 {
+        stroke-miterlimit: 2.26;
+      }
+
+      .st320 {
+        fill: #fbfaf8;
+      }
+
+      .st258 {
+        fill: #f7f9fa;
+        stroke: #afbdc5;
+      }
+
+      .st211, .st321, .st217, .st226, .st235, .st240, .st242 {
+        fill: #78552d;
+      }
+
+      .st211, .st214 {
+        font-size: 21px;
+      }
+
+      .st316 {
+        fill: #b87e63;
+        stroke: #7a5449;
+      }
+
+      .st316, .st123, .st319 {
+        stroke-width: .73px;
+      }
+
+      .st322 {
+        fill: #f3f4ed;
+      }
+
+      .st259 {
+        fill: #f1f4f7;
+        stroke: #adbecb;
+      }
+
+      .st307, .st312 {
+        fill: #623947;
+      }
+
+      .st307, .st312, .st182, .st183, .st201, .st202 {
+        stroke: #503447;
+      }
+
+      .st307, .st169, .st182, .st202 {
+        stroke-width: .69px;
+      }
+
+      .st312, .st170, .st183, .st201 {
+        stroke-width: .68px;
+      }
+
+      .st12 {
+        stroke-width: 3.74px;
+      }
+
+      .st12, .st39, .st51, .st74 {
+        stroke: #80b2d8;
+      }
+
+      .st260 {
+        stroke: #a9bfcd;
+      }
+
+      .st260, .st268 {
+        fill: #edf4f7;
+      }
+
+      .st261 {
+        fill: #fcf7ec;
+        stroke: #c9b792;
+      }
+
+      .st262 {
+        fill: #f0f7f5;
+      }
+
+      .st262, .st115 {
+        stroke: #a6bfaf;
+      }
+
+      .st313, .st308, .st169, .st170, .st194, .st195 {
+        stroke: #86584e;
+      }
+
+      .st313, .st308, .st194, .st195 {
+        fill: #dba582;
+      }
+
+      .st313, .st193, .st314 {
+        stroke-width: .56px;
+      }
+
+      .st308, .st192, .st309 {
+        stroke-width: .58px;
+      }
+
+      .st13, .st14 {
+        stroke: #805d47;
+      }
+
+      .st13, .st162, .st56, .st188, .st145 {
+        stroke-width: .77px;
+      }
+
+      .st14, .st163, .st55, .st187, .st144 {
+        stroke-width: .75px;
+      }
+
+      .st15, .st20, .st95 {
+        stroke-width: 2px;
+      }
+
+      .st323, .st250, .st251, .st324 {
+        stroke-miterlimit: 3.72;
+        stroke-width: 1.3px;
+      }
+
+      .st323, .st251 {
+        fill: #e6eff3;
+      }
+
+      .st323, .st324, .st76, .st77, .st78, .st95, .st129 {
+        stroke: #355b79;
+      }
+
+      .st212 {
+        font-size: 28px;
+      }
+
+      .st212, .st215, .st227, .st229, .st325, .st233, .st238, .st244 {
+        fill: #202a33;
+      }
+
+      .st326 {
+        fill: #32363d;
+      }
+
+      .st160 {
+        stroke-width: .82px;
+      }
+
+      .st160, .st161 {
+        fill: #dfaa89;
+        stroke: #8c6553;
+      }
+
+      .st161 {
+        stroke-width: .84px;
+      }
+
+      .st162, .st163 {
+        fill: #b28362;
+      }
+
+      .st162, .st163, .st187, .st188 {
+        stroke: #6e5140;
+      }
+
+      .st327 {
+        fill: #3a3e45;
+      }
+
+      .st287 {
+        fill: #29323a;
+      }
+
+      .st287, .st288 {
+        stroke: #879299;
+        stroke-width: .92px;
+      }
+
+      .st16 {
+        stroke: #947039;
+        stroke-width: 1.37px;
+      }
+
+      .st164 {
+        fill: #f4ddad;
+        stroke: #ae8653;
+        stroke-width: .96px;
+      }
+
+      .st328 {
+        fill: #27343d;
+        stroke: #8398a4;
+      }
+
+      .st328, .st329, .st330, .st331, .st332, .st333, .st334, .st335, .st336, .st337, .st98, .st338, .st339, .st148, .st149, .st340 {
+        stroke-miterlimit: 3.6;
+      }
+
+      .st328, .st79 {
+        stroke-width: .99px;
+      }
+
+      .st17 {
+        stroke-width: 1.72px;
+      }
+
+      .st17, .st117 {
+        stroke: #a3c98e;
+      }
+
+      .st263, .st267 {
+        stroke: #aabb9e;
+      }
+
+      .st263, .st280, .st281, .st284 {
+        fill: #fbfcfa;
+      }
+
+      .st18 {
+        stroke: #e4eae7;
+        stroke-width: 6.84px;
+      }
+
+      .st213 {
+        font-size: 20px;
+      }
+
+      .st294, .st300 {
+        fill: #78b8bf;
+      }
+
+      .st294, .st300, .st58, .st62 {
+        stroke: #317182;
+      }
+
+      .st294, .st296, .st126 {
+        stroke-width: .54px;
+      }
+
+      .st19 {
+        stroke-width: .91px;
+      }
+
+      .st19, .st25 {
+        stroke: #956373;
+      }
+
+      .st300, .st302, .st125 {
+        stroke-width: .55px;
+      }
+
+      .st21, .st22, .st295, .st301 {
+        stroke: #25516a;
+      }
+
+      .st21, .st179, .st305 {
+        stroke-width: .82px;
+      }
+
+      .st22, .st178, .st299 {
+        stroke-width: .8px;
+      }
+
+      .st23, .st167, .st175 {
+        stroke-width: .8px;
+      }
+
+      .st23, .st50 {
+        stroke: #594239;
+      }
+
+      .st203 {
+        fill: #dbeaf1;
+        stroke: #7293a9;
+      }
+
+      .st24, .st101, .st106 {
+        stroke: #627e96;
+      }
+
+      .st24, .st106 {
+        stroke-width: 1.58px;
+      }
+
+      .st341 {
+        fill: #ecdfbe;
+      }
+
+      .st329 {
+        fill: #8cb693;
+        stroke: #386b50;
+      }
+
+      .st329, .st331, .st333, .st336, .st338, .st339 {
+        stroke-width: 1.03px;
+      }
+
+      .st25 {
+        stroke-width: .89px;
+      }
+
+      .st151, .st93 {
+        stroke-width: .82px;
+      }
+
+      .st342 {
+        letter-spacing: 0em;
+      }
+
+      .st342, .st343 {
+        font-family: MyriadPro-Regular, 'Myriad Pro';
+      }
+
+      .st214, .st344, .st236, .st241, .st243 {
+        fill: #624b75;
+      }
+
+      .st26 {
+        stroke-width: 1.24px;
+      }
+
+      .st26, .st29, .st30, .st31, .st33, .st34 {
+        stroke: #e3e6e5;
+      }
+
+      .st165 {
+        fill: #bac7c6;
+        stroke: #657d7b;
+      }
+
+      .st165, .st317, .st94 {
+        stroke-width: .93px;
+      }
+
+      .st27 {
+        stroke: #bec6c7;
+        stroke-width: 1.02px;
+      }
+
+      .st28 {
+        stroke-width: .79px;
+      }
+
+      .st28, .st32 {
+        stroke: #a36a78;
+      }
+
+      .st29 {
+        stroke-width: 1.1px;
+      }
+
+      .st166 {
+        fill: #d9e5d9;
+        stroke-width: .71px;
+      }
+
+      .st166, .st319 {
+        stroke: #668b7d;
+      }
+
+      .st30 {
+        stroke-width: 1.35px;
+      }
+
+      .st264 {
+        fill: #fcf6e8;
+        stroke: #d0b992;
+      }
+
+      .st31 {
+        stroke-width: 1.74px;
+      }
+
+      .st32 {
+        stroke-width: .77px;
+      }
+
+      .st33 {
+        stroke-width: 1.06px;
+      }
+
+      .st34 {
+        stroke-width: 1.58px;
+      }
+
+      .st345 {
+        fill: #527c69;
+      }
+
+      .st35 {
+        stroke: #bcaccb;
+      }
+
+      .st35, .st65, .st89, .st92, .st97, .st146 {
+        stroke-width: 4.14px;
+      }
+
+      .st265 {
+        fill: #f8f4ed;
+        stroke: #c8bba7;
+      }
+
+      .st36 {
+        stroke: #745d8a;
+      }
+
+      .st36, .st59 {
+        stroke-width: 1.44px;
+      }
+
+      .st330 {
+        fill: #f2c583;
+        stroke: #a27649;
+      }
+
+      .st330, .st335, .st337 {
+        stroke-width: 1.08px;
+      }
+
+      .st346 {
+        fill: #343840;
+      }
+
+      .st37 {
+        stroke-width: .71px;
+      }
+
+      .st37, .st38 {
+        stroke: #8e4e57;
+      }
+
+      .st331 {
+        fill: #edf1f6;
+        stroke: #a4b2c4;
+      }
+
+      .st38 {
+        stroke-width: .7px;
+      }
+
+      .st347 {
+        fill: #fffefb;
+        stroke: #b29362;
+        stroke-width: 1.16px;
+      }
+
+      .st347, .st348 {
+        stroke-miterlimit: 3.32;
+      }
+
+      .st215 {
+        font-family: TimesNewRomanPS-ItalicMT, 'Times New Roman';
+        font-style: italic;
+      }
+
+      .st215, .st223, .st231, .st245 {
+        font-size: 16px;
+      }
+
+      .st39 {
+        stroke-width: 1.84px;
+      }
+
+      .st40 {
+        stroke: #e68f87;
+        stroke-width: 4.83px;
+      }
+
+      .st216, .st218, .st219, .st221, .st230, .st237, .st240, .st241 {
+        font-size: 16.5px;
+      }
+
+      .st216, .st218, .st223, .st228, .st229, .st234, .st237, .st349 {
+        font-family: ArialMT, Arial;
+      }
+
+      .st216, .st224, .st230, .st232, .st350 {
+        fill: #356878;
+      }
+
+      .st41, .st54 {
+        stroke: #604c49;
+      }
+
+      .st41, .st304 {
+        stroke-width: .57px;
+      }
+
+      .st317 {
+        fill: #eaf0f5;
+        stroke: #9bb1c4;
+      }
+
+      .st167, .st168 {
+        stroke: #865d4d;
+      }
+
+      .st167, .st168, .st184, .st156 {
+        fill: #efbe9d;
+      }
+
+      .st42 {
+        stroke: #ccdf9f;
+        stroke-width: 2.13px;
+      }
+
+      .st351 {
+        fill: #745d8a;
+      }
+
+      .st352 {
+        fill: #e6daee;
+      }
+
+      .st168, .st50, .st173 {
+        stroke-width: .78px;
+      }
+
+      .st169, .st170 {
+        fill: #ebbf9f;
+      }
+
+      .st295 {
+        stroke-width: .93px;
+      }
+
+      .st295, .st301 {
+        fill: #e8f0e8;
+        fill-opacity: .55;
+      }
+
+      .st43 {
+        stroke: #202a33;
+      }
+
+      .st43, .st129 {
+        stroke-width: 1.9px;
+      }
+
+      .st301 {
+        stroke-width: .96px;
+      }
+
+      .st44 {
+        stroke: #739e83;
+      }
+
+      .st44, .st48, .st100 {
+        stroke-width: 5.13px;
+      }
+
+      .st45 {
+        stroke-width: .55px;
+      }
+
+      .st45, .st46 {
+        stroke: #aa725e;
+      }
+
+      .st220, .st226, .st246 {
+        font-size: 22px;
+      }
+
+      .st46 {
+        stroke-width: .54px;
+      }
+
+      .st266 {
+        fill: #f1e7f6;
+        stroke: #c6acd1;
+      }
+
+      .st332 {
+        fill: #92c7cc;
+      }
+
+      .st332, .st152, .st334, .st153, .st148, .st340 {
+        stroke-width: 1.17px;
+      }
+
+      .st332, .st335, .st96 {
+        stroke: #557f8a;
+      }
+
+      .st221, .st223, .st228, .st234, .st237, .st245 {
+        fill: #485b69;
+      }
+
+      .st47 {
+        stroke-width: 1.85px;
+      }
+
+      .st47, .st85, .st86, .st87 {
+        stroke: #78552d;
+      }
+
+      .st267 {
+        fill: #edf5eb;
+      }
+
+      .st48 {
+        stroke: #4e8296;
+      }
+
+      .st222 {
+        font-size: 20.5px;
+      }
+
+      .st49 {
+        stroke: #f9fff9;
+      }
+
+      .st49, .st80 {
+        stroke-width: 1.48px;
+      }
+
+      .st152 {
+        fill: #f0f5f8;
+      }
+
+      .st152, .st153, .st340 {
+        stroke: #7f9caf;
+      }
+
+      .st268, .st281 {
+        stroke: #a9becf;
+      }
+
+      .st254 {
+        fill: #dce6ee;
+      }
+
+      .st224, .st227, .st236, .st239 {
+        font-size: 14.8px;
+      }
+
+      .st51 {
+        stroke-width: 2.18px;
+      }
+
+      .st52 {
+        stroke: #587a6f;
+        stroke-width: 1.02px;
+      }
+
+      .st53 {
+        stroke: #7d95a8;
+        stroke-width: .76px;
+      }
+
+      .st250, .st324 {
+        fill: #fbfdff;
+      }
+
+      .st225 {
+        font-size: 19.5px;
+      }
+
+      .st54, .st298 {
+        stroke-width: .56px;
+      }
+
+      .st333 {
+        fill: #faf6fc;
+        stroke: #bba8c7;
+      }
+
+      .st55, .st56 {
+        stroke: #96594a;
+      }
+
+      .st353 {
+        fill: #dce8f1;
+      }
+
+      .st269 {
+        fill: #e9f2e4;
+        stroke: #a5b99e;
+      }
+
+      .st171 {
+        stroke-width: .91px;
+      }
+
+      .st171, .st172 {
+        fill: #718d89;
+        stroke: #496863;
+      }
+
+      .st172 {
+        stroke-width: .94px;
+      }
+
+      .st354 {
+        fill: #d1e2e8;
+      }
+
+      .st173, .st175 {
+        fill: #725040;
+        stroke: #5b463b;
+      }
+
+      .st174 {
+        fill: #96b2a3;
+        stroke: #5b8173;
+      }
+
+      .st207, .st154 {
+        fill: #eaf1eb;
+        stroke: #a0b5a8;
+      }
+
+      .st207, .st185 {
+        stroke-width: 1.03px;
+      }
+
+      .st334 {
+        fill: #e6f5ed;
+        stroke: #537886;
+      }
+
+      .st270 {
+        fill: #fbf0dc;
+        stroke: #c0a979;
+      }
+
+      .st154, .st186 {
+        stroke-width: 1.01px;
+      }
+
+      .st57 {
+        stroke: #b8cdbd;
+        stroke-width: 3.24px;
+      }
+
+      .st271 {
+        fill: #e6f2f5;
+        stroke: #9eb9ca;
+      }
+
+      .st58 {
+        stroke-width: .89px;
+      }
+
+      .st204 {
+        fill: #e9dff2;
+        stroke: #9785ad;
+      }
+
+      .st176, .st177 {
+        fill: #28465d;
+        stroke: #294456;
+      }
+
+      .st176, .st127 {
+        stroke-width: .7px;
+      }
+
+      .st59 {
+        stroke: #486f7e;
+      }
+
+      .st60 {
+        stroke: #63838c;
+        stroke-width: 8.1px;
+      }
+
+      .st177, .st128 {
+        stroke-width: .68px;
+      }
+
+      .st355 {
+        fill: #7a563f;
+      }
+
+      .st61 {
+        stroke: #9bb4c3;
+      }
+
+      .st61, .st83 {
+        stroke-width: .77px;
+      }
+
+      .st62 {
+        stroke-width: .91px;
+      }
+
+      .st63 {
+        stroke: #ecf2f0;
+        stroke-width: 5.58px;
+      }
+
+      .st64 {
+        stroke: #8db1b7;
+        stroke-width: 2.25px;
+      }
+
+      .st65 {
+        stroke: #a389b8;
+      }
+
+      .st178, .st179 {
+        fill: #273749;
+        stroke: #213041;
+      }
+
+      .st66 {
+        stroke: #875a4b;
+        stroke-width: .79px;
+      }
+
+      .st272 {
+        stroke: #adc2d0;
+      }
+
+      .st272, .st335 {
+        fill: #f9fbfc;
+      }
+
+      .st228 {
+        font-size: 15.7px;
+      }
+
+      .st229, .st234 {
+        font-size: 17px;
+      }
+
+      .st67 {
+        stroke-width: 2.28px;
+      }
+
+      .st67, .st68, .st69, .st70, .st71, .st103, .st104, .st105, .st107, .st108, .st109, .st112, .st119 {
+        opacity: .4;
+        stroke: #919ba2;
+      }
+
+      .st68 {
+        stroke-width: 2.38px;
+      }
+
+      .st69 {
+        stroke-width: 2.14px;
+      }
+
+      .st180 {
+        stroke-width: 1.05px;
+      }
+
+      .st180, .st181 {
+        fill: #9b6e50;
+        stroke: #5b483d;
+      }
+
+      .st181 {
+        stroke-width: 1.08px;
+      }
+
+      .st302, .st296 {
+        fill: #dca750;
+        stroke: #8b6644;
+      }
+
+      .st70 {
+        stroke-width: 2.21px;
+      }
+
+      .st71 {
+        stroke-width: 2.04px;
+      }
+
+      .st72 {
+        stroke: #dce6e3;
+        stroke-width: 3.96px;
+      }
+
+      .st288 {
+        fill: #20252d;
+      }
+
+      .st273 {
+        fill: #f7f0fa;
+      }
+
+      .st273, .st140 {
+        stroke: #bea9cb;
+      }
+
+      .st356 {
+        fill: #486f7e;
+      }
+
+      .st73 {
+        stroke: #415762;
+        stroke-width: 12.6px;
+      }
+
+      .st182, .st183 {
+        fill: #734453;
+      }
+
+      .st357 {
+        fill: #bcaccb;
+      }
+
+      .st74 {
+        stroke-width: 1.55px;
+      }
+
+      .st184, .st156 {
+        stroke: #715041;
+      }
+
+      .st75 {
+        stroke: #a7b8bf;
+      }
+
+      .st75, .st82, .st118, .st130 {
+        stroke-width: .68px;
+      }
+
+      .st185, .st186 {
+        fill: #a57453;
+      }
+
+      .st185, .st186, .st157, .st189, .st158, .st200 {
+        stroke: #624d3c;
+      }
+
+      .st231, .st358, .st246 {
+        fill: #355b79;
+      }
+
+      .st359 {
+        fill: #a389b8;
+      }
+
+      .st205 {
+        fill: #e9f0df;
+        stroke: #95ac86;
+      }
+
+      .st360 {
+        fill: #2c3945;
+      }
+
+      .st303, .st297 {
+        fill: #f0f6f2;
+        stroke: #7f9a9a;
+      }
+
+      .st303, .st292 {
+        stroke-width: .64px;
+      }
+
+      .st297, .st293 {
+        stroke-width: .63px;
+      }
+
+      .st79 {
+        stroke: #3c7481;
+      }
+
+      .st80 {
+        stroke: #fff8f5;
+      }
+
+      .st81 {
+        stroke: #a9bac7;
+        stroke-dasharray: 1.58 2.26;
+        stroke-width: .62px;
+      }
+
+      .st82 {
+        stroke: #4d535c;
+      }
+
+      .st348 {
+        fill: #d8bb88;
+        stroke: #a68759;
+        stroke-width: .5px;
+      }
+
+      .st83 {
+        stroke: #64869c;
+        stroke-dasharray: 2.25 2.25;
+      }
+
+      .st187, .st188 {
+        fill: #f5ece0;
+      }
+
+      .st84 {
+        stroke: #527c69;
+        stroke-width: 1.53px;
+      }
+
+      .st86 {
+        stroke-width: 1.6px;
+      }
+
+      .st255 {
+        fill: #20252e;
+        stroke: #74828e;
+        stroke-width: 1.61px;
+      }
+
+      .st88, .st274 {
+        stroke: #cab897;
+      }
+
+      .st88, .st115, .st140 {
+        stroke-width: 1.2px;
+      }
+
+      .st336 {
+        fill: #f3f8f8;
+        stroke: #a7bec5;
+      }
+
+      .st274 {
+        fill: #fbf5e9;
+      }
+
+      .st89 {
+        stroke: #947bac;
+      }
+
+      .st233 {
+        font-size: 27px;
+      }
+
+      .st157, .st189 {
+        fill: #966548;
+      }
+
+      .st361 {
+        fill: #49313d;
+      }
+
+      .st235 {
+        font-size: 24px;
+      }
+
+      .st90 {
+        opacity: .63;
+        stroke: #f4f5f6;
+        stroke-width: .9px;
+      }
+
+      .st91 {
+        opacity: .73;
+        stroke: #739b95;
+        stroke-width: 6.93px;
+      }
+
+      .st337 {
+        fill: #29323b;
+        stroke: #84909f;
+      }
+
+      .st275 {
+        fill: #e7f2e1;
+        stroke: #a4b99a;
+      }
+
+      .st92 {
+        stroke: #aa96b9;
+      }
+
+      .st93 {
+        stroke: #8ba19e;
+      }
+
+      .st362 {
+        fill: #aa96b9;
+      }
+
+      .st289 {
+        fill: #545b60;
+      }
+
+      .st94 {
+        stroke: #754841;
+      }
+
+      .st276 {
+        fill: #f3eef7;
+      }
+
+      .st276, .st284 {
+        stroke: #c2b1cc;
+      }
+
+      .st247 {
+        letter-spacing: 0em;
+      }
+
+      .st292, .st293 {
+        fill: #d6a884;
+      }
+
+      .st363 {
+        fill: #535763;
+      }
+
+      .st277 {
+        fill: #f3f7ee;
+        stroke: #adbea4;
+      }
+
+      .st96, .st121 {
+        stroke-width: 1.71px;
+      }
+
+      .st190 {
+        stroke-width: .73px;
+      }
+
+      .st190, .st191 {
+        fill: #5f8180;
+        stroke: #465f5e;
+      }
+
+      .st191 {
+        stroke-width: .75px;
+      }
+
+      .st97 {
+        stroke: #775c8e;
+      }
+
+      .st98 {
+        stroke: #b3814f;
+        stroke-width: 1.31px;
+      }
+
+      .st98, .st148 {
+        stroke-dasharray: 2.88 2.16;
+      }
+
+      .st192, .st193 {
+        fill: #f7f1e9;
+        stroke: #9c8aa4;
+      }
+
+      .st99 {
+        stroke: #e8efea;
+        stroke-width: 1.3px;
+      }
+
+      .st100 {
+        stroke: #9479a8;
+      }
+
+      .st208 {
+        stroke-width: 1.64px;
+      }
+
+      .st208, .st155 {
+        fill: #e7f3f2;
+        stroke: #4e7573;
+      }
+
+      .st155 {
+        stroke-width: 1.6px;
+      }
+
+      .st278 {
+        fill: #f4eef8;
+        stroke: #b9a6c8;
+      }
+
+      .st364 {
+        fill: #b9cbd8;
+      }
+
+      .st101 {
+        stroke-width: 1.7px;
+      }
+
+      .st102 {
+        stroke-width: .77px;
+      }
+
+      .st102, .st116 {
+        stroke: #557180;
+      }
+
+      .st103 {
+        stroke-width: 2.41px;
+      }
+
+      .st104 {
+        stroke-width: 3.33px;
+      }
+
+      .st105 {
+        stroke-width: 3.16px;
+      }
+
+      .st107 {
+        stroke-width: 3.98px;
+      }
+
+      .st108 {
+        stroke-width: 2.86px;
+      }
+
+      .st109 {
+        stroke-width: 2.82px;
+      }
+
+      .st110 {
+        stroke-width: .66px;
+      }
+
+      .st110, .st111 {
+        stroke: #a8715a;
+      }
+
+      .st111 {
+        stroke-width: .68px;
+      }
+
+      .st112 {
+        stroke-width: 2.92px;
+      }
+
+      .st113 {
+        stroke-width: 1.96px;
+      }
+
+      .st113, .st137, .st138 {
+        stroke: #f2cf78;
+      }
+
+      .st338 {
+        fill: #d89a94;
+        stroke: #9e5d58;
+      }
+
+      .st279 {
+        fill: #f3f7fb;
+        stroke: #a7bbcc;
+      }
+
+      .st114 {
+        stroke: #67514a;
+        stroke-width: 1.07px;
+      }
+
+      .st116 {
+        stroke-width: .79px;
+      }
+
+      .st117 {
+        stroke-width: 3.45px;
+      }
+
+      .st118 {
+        stroke: #686d72;
+      }
+
+      .st339 {
+        fill: #f5f7fa;
+        stroke: #a9bac6;
+      }
+
+      .st119 {
+        stroke-width: 3.71px;
+      }
+
+      .st120 {
+        stroke: #aab9c5;
+        stroke-width: .8px;
+      }
+
+      .st121 {
+        stroke: #b4d8bd;
+      }
+
+      .st122 {
+        stroke-width: 2.87px;
+      }
+
+      .st122, .st124 {
+        stroke: #b49ad3;
+      }
+
+      .st123 {
+        stroke: #9d6360;
+      }
+
+      .st124 {
+        stroke-width: 4.37px;
+      }
+
+      .st125, .st126 {
+        stroke: #a87962;
+      }
+
+      .st127, .st128 {
+        stroke: #86564b;
+      }
+
+      .st130, .st131, .st133, .st134, .st135 {
+        stroke: #bac1c4;
+      }
+
+      .st131 {
+        stroke-width: .71px;
+      }
+
+      .st132 {
+        stroke: #88aab0;
+        stroke-width: 4.86px;
+      }
+
+      .st133 {
+        stroke-width: .77px;
+      }
+
+      .st134 {
+        stroke-width: .79px;
+      }
+
+      .st304, .st298 {
+        fill: #d8ad88;
+        stroke: #795e5a;
+      }
+
+      .st365 {
+        fill: #cfe9e6;
+      }
+
+      .st366 {
+        fill: #785877;
+      }
+
+      .st135 {
+        stroke-width: 1.04px;
+      }
+
+      .st280, .st283 {
+        stroke: #c4b9a7;
+      }
+
+      .st136 {
+        stroke: #d6e1e8;
+        stroke-width: .67px;
+      }
+
+      .st194 {
+        stroke-width: .65px;
+      }
+
+      .st195 {
+        stroke-width: .63px;
+      }
+
+      .st137 {
+        stroke-width: 2.93px;
+      }
+
+      .st138 {
+        stroke-width: 3.05px;
+      }
+
+      .st282 {
+        fill: #f2f6ed;
+        stroke: #aebc9f;
+      }
+
+      .st139 {
+        stroke: #a6b7bf;
+        stroke-width: 1.15px;
+      }
+
+      .st242 {
+        font-size: 15.2px;
+      }
+
+      .st318 {
+        fill: #f8fbfd;
+        stroke: #6e879e;
+        stroke-width: .88px;
+      }
+
+      .st367 {
+        fill: #dce8d5;
+      }
+
+      .st196 {
+        stroke-width: .59px;
+      }
+
+      .st196, .st197 {
+        fill: #567d91;
+        stroke: #28465d;
+      }
+
+      .st197 {
+        stroke-width: .6px;
+      }
+
+      .st198 {
+        stroke-width: .72px;
+      }
+
+      .st198, .st199 {
+        fill: #bdabcf;
+        stroke: #7f6d91;
+      }
+
+      .st199 {
+        stroke-width: .74px;
+      }
+
+      .st141 {
+        stroke: #edf1ef;
+        stroke-width: 6.66px;
+      }
+
+      .st283 {
+        fill: #f9f6f0;
+      }
+
+      .st368 {
+        fill: #443d3b;
+      }
+
+      .st299, .st305 {
+        fill: #e5eff1;
+        stroke: #88a7b4;
+      }
+
+      .st142 {
+        stroke-width: .65px;
+      }
+
+      .st142, .st143 {
+        stroke: #62404a;
+      }
+
+      .st310 {
+        fill: #f6ebcb;
+        stroke: #ba9b64;
+      }
+
+      .st143 {
+        stroke-width: .67px;
+      }
+
+      .st285 {
+        fill: #faeedb;
+        stroke: #c6b591;
+      }
+
+      .st158, .st200 {
+        fill: #aa7e5d;
+      }
+
+      .st144, .st145 {
+        stroke: #be9472;
+      }
+
+      .st309, .st314 {
+        fill: #f1cb7f;
+        stroke: #9f7750;
+      }
+
+      .st146 {
+        stroke: #e6dcec;
+      }
+
+      .st369 {
+        fill: #775c8e;
+      }
+
+      .st244 {
+        font-size: 34px;
+      }
+
+      .st147 {
+        stroke: #d3e9e6;
+        stroke-width: 2.61px;
+      }
+
+      .st370 {
+        stroke-miterlimit: 1.91;
+        stroke-width: .6px;
+      }
+
+      .st370, .st371 {
+        fill: #fff8ed;
+        stroke: #94718e;
+      }
+
+      .st153 {
+        fill: #e3edf4;
+      }
+
+      .st148 {
+        stroke: #d6aa75;
+      }
+
+      .st206 {
+        fill: #e7e3cb;
+        stroke: #9a9164;
+      }
+
+      .st149 {
+        stroke: #a77d4b;
+        stroke-dasharray: 3.15 2.16;
+        stroke-width: 1.26px;
+      }
+
+      .st371 {
+        stroke-miterlimit: 1.87;
+        stroke-width: .58px;
+      }
+
+      .st150 {
+        stroke-width: .98px;
+      }
+
+      .st201, .st202 {
+        fill: #673b48;
+      }
+
+      .st319 {
+        fill: #f8efd5;
+      }
+
+      .st340 {
+        fill: #dce9f0;
+      }
+    </style>
+  </defs>
+  <g id="study-overview" inkscape:groupmode="layer" inkscape:label="Page and study title">
+    <rect id="page-background" class="st320" width="1536" height="1024"/>
+    <text id="overview-title" class="st244" transform="translate(34 46)"><tspan x="0" y="0">System Overview</tspan></text>
+  </g>
+  <g id="panel-a" inkscape:groupmode="layer" inkscape:label="(a) Fixed baseline">
+    <rect id="panel-a-frame" class="st265" x="17" y="63" width="1502" height="276" rx="13" ry="13"/>
+    <text id="baseline-heading" class="st212" transform="translate(34 98)"><tspan x="0" y="0">(a) Fixed baseline</tspan></text>
+    <g id="native-tof-input">
+      <rect id="native-tof-input-frame" class="st259" x="31" y="114" width="185" height="206" rx="10" ry="10"/>
+      <text id="native-tof-input-title" class="st246" transform="translate(38.06 145)"><tspan x="0" y="0">Native TOF-MRA</tspan></text>
+      <g id="overview-tof-input-art">
+        <g id="ovio-tof-slice-0">
+          <rect id="ovio-tof-frame-0" class="st287" x="81.68" y="175.1" width="118.32" height="70.04" rx="2.72" ry="2.72"/>
+          <path id="ovio-tof-tissue-boundary-0" class="st289" d="M92.22,212.84c-1.36-7.48,5.44-17.68,17-23.12,5.44-2.04,7.48-6.12,19.04-7.48,4.53-.91,8.39-.23,11.56,2.04,4.99-2.27,10.43-2.72,16.32-1.36,18.36,2.04,31.96,14.28,32.64,29.92.68,9.52-4.76,17-12.92,21.08-9.52,4.76-19.72,8.16-32.64,4.76-3.17,1.36-6.35,1.36-9.52,0-13.6,2.04-24.48-3.4-32.64-7.48-6.12-4.76-8.84-10.2-8.84-18.36Z"/>
+          <path id="ovio-slice-signal-0" class="st27" d="M128.26,187.68c2.72,3.63,6.8,4.31,12.24,2.04,5.44-2.72,10.65-2.04,15.64,2.04"/>
+          <path id="ovio-slice-orientation-0" class="st75" d="M86.78,183.6v-3.4h3.4"/>
+        </g>
+        <g id="ovio-tof-slice-1">
+          <rect id="ovio-tof-frame-1" class="st287" x="75.56" y="179.86" width="118.32" height="70.04" rx="2.72" ry="2.72"/>
+          <path id="ovio-tof-tissue-boundary-1" class="st289" d="M86.1,217.6c-1.36-7.48,5.44-17.68,17-23.12,5.44-2.04,7.48-6.12,19.04-7.48,4.53-.91,8.39-.23,11.56,2.04,4.99-2.27,10.43-2.72,16.32-1.36,18.36,2.04,31.96,14.28,32.64,29.92.68,9.52-4.76,17-12.92,21.08-9.52,4.76-19.72,8.16-32.64,4.76-3.17,1.36-6.35,1.36-9.52,0-13.6,2.04-24.48-3.4-32.64-7.48-6.12-4.76-8.84-10.2-8.84-18.36Z"/>
+          <path id="ovio-slice-signal-1" class="st27" d="M122.14,192.44c2.72,3.63,6.8,4.31,12.24,2.04,5.44-2.72,10.65-2.04,15.64,2.04"/>
+          <path id="ovio-slice-orientation-1" class="st75" d="M80.66,188.36v-3.4h3.4"/>
+        </g>
+        <g id="ovio-tof-slice-2">
+          <rect id="ovio-tof-frame-2" class="st287" x="69.44" y="184.62" width="118.32" height="70.04" rx="2.72" ry="2.72"/>
+          <path id="ovio-tof-tissue-boundary-2" class="st289" d="M79.98,222.36c-1.36-7.48,5.44-17.68,17-23.12,5.44-2.04,7.48-6.12,19.04-7.48,4.53-.91,8.39-.23,11.56,2.04,4.99-2.27,10.43-2.72,16.32-1.36,18.36,2.04,31.96,14.28,32.64,29.92.68,9.52-4.76,17-12.92,21.08-9.52,4.76-19.72,8.16-32.64,4.76-3.17,1.36-6.35,1.36-9.52,0-13.6,2.04-24.48-3.4-32.64-7.48-6.12-4.76-8.84-10.2-8.84-18.36Z"/>
+          <path id="ovio-slice-signal-2" class="st27" d="M116.02,197.2c2.72,3.63,6.8,4.31,12.24,2.04,5.44-2.72,10.65-2.04,15.64,2.04"/>
+          <path id="ovio-slice-orientation-2" class="st75" d="M74.54,193.12v-3.4h3.4"/>
+        </g>
+        <g id="ovio-tof-slice-3">
+          <rect id="ovio-tof-frame-3" class="st288" x="63.32" y="189.38" width="118.32" height="70.04" rx="2.72" ry="2.72"/>
+          <path id="ovio-tof-tissue-boundary-3" class="st286" d="M73.86,227.12c-1.36-7.48,5.44-17.68,17-23.12,5.44-2.04,7.48-6.12,19.04-7.48,4.53-.91,8.39-.23,11.56,2.04,4.99-2.27,10.43-2.72,16.32-1.36,18.36,2.04,31.96,14.28,32.64,29.92.68,9.52-4.76,17-12.92,21.08-9.52,4.76-19.72,8.16-32.64,4.76-3.17,1.36-6.35,1.36-9.52,0-13.6,2.04-24.48-3.4-32.64-7.48-6.12-4.76-8.84-10.2-8.84-18.36Z"/>
+          <path id="ovio-tof-tissue-0" class="st327" d="M78.62,225.08c1.36-9.52,12.92-21.08,27.2-22.44,5.44-1.36,10.43-.68,14.96,2.04,6.8-2.27,14.05-2.49,21.76-.68,12.69,3.63,20.4,10.43,23.12,20.4.45,8.16-2.72,14.73-9.52,19.72-8.16,4.53-17.23,6.35-27.2,5.44l-8.16-3.4-6.8,3.4c-11.79,1.36-21.76-1.36-29.92-8.16-4.08-3.17-5.89-8.61-5.44-16.32Z"/>
+          <path id="ovio-tof-tissue-1" class="st326" d="M84.74,225.08c.91-6.8,6.35-12.01,16.32-15.64,7.71-4.08,13.6-3.63,17.68,1.36l.68,17c-3.17,4.99-6.12,9.75-8.84,14.28-9.52,2.27-17.23.45-23.12-5.44l-2.72-11.56Z"/>
+          <path id="ovio-tof-tissue-2" class="st346" d="M124.86,211.48c3.17-4.53,9.52-4.99,19.04-1.36,10.43,4.99,16.09,10.65,17,17-1.36,7.25-5.44,12.24-12.24,14.96-9.52,3.17-16.32,1.81-20.4-4.08-2.72-6.35-3.85-15.19-3.4-26.52Z"/>
+          <path id="ovio-tof-tissue-3" class="st363" d="M116.02,221.68c1.36-2.72,3.17-2.95,5.44-.68l1.36,6.12,2.72-6.12c2.27-1.81,3.85-1.13,4.76,2.04-.45,5.44-2.04,9.07-4.76,10.88-2.72-3.17-5.21-3.63-7.48-1.36-1.81-2.72-2.49-6.35-2.04-10.88Z"/>
+          <path id="ovio-tof-contour-0" class="st118" d="M87.46,216.24c5.44-2.27,10.2-2.04,14.28.68s7.48,1.59,10.2-3.4"/>
+          <path id="ovio-tof-contour-1" class="st82" d="M81.34,221.68c6.8-.45,10.2,1.59,10.2,6.12s3.17,6.35,9.52,5.44"/>
+          <path id="ovio-tof-contour-2" class="st82" d="M94.26,204.68c3.63,2.72,8.61,3.63,14.96,2.72"/>
+          <path id="ovio-tof-contour-3" class="st118" d="M87.46,238c4.08-3.63,9.07-3.63,14.96,0,5.89,3.63,9.75,4.53,11.56,2.72"/>
+          <path id="ovio-tof-contour-4" class="st82" d="M130.3,213.52c5.89.45,9.75,2.49,11.56,6.12s5.89,4.08,12.24,1.36"/>
+          <path id="ovio-tof-contour-5" class="st82" d="M140.5,207.4c-.45,3.63,2.49,5.67,8.84,6.12"/>
+          <path id="ovio-tof-contour-6" class="st118" d="M159.54,227.12c-4.08-1.36-7.71-.45-10.88,2.72-1.36,2.72-3.85,4.08-7.48,4.08"/>
+          <path id="ovio-tof-contour-7" class="st82" d="M156.14,240.04c-4.99-1.81-9.52-1.36-13.6,1.36s-7.48,2.95-10.2.68"/>
+          <path id="ovio-tof-contour-8" class="st82" d="M120.1,233.92c1.36,4.08,1.36,7.93,0,11.56"/>
+          <path id="ovio-tof-contour-9" class="st118" d="M91.54,246.84c5.44-2.27,10.88-2.27,16.32,0"/>
+          <path id="ovio-tof-contour-10" class="st82" d="M137.1,246.16c4.99,0,10.43-.68,16.32-2.04"/>
+          <g id="ovio-tof-vessel-signal">
+            <path id="ovio-signal-halo-ica-l" class="st107" d="M103.78,250.24c.68-6.8-4.76-10.88-3.4-16.32,1.36-4.76,4.76-8.84,6.8-11.56"/>
+            <path id="ovio-signal-core-ica-l" class="st31" d="M103.78,250.24c.68-6.8-4.76-10.88-3.4-16.32,1.36-4.76,4.76-8.84,6.8-11.56"/>
+            <path id="ovio-signal-halo-ica-r" class="st107" d="M140.5,250.24c-1.36-6.12,4.08-10.2,2.72-16.32-1.36-4.76-4.76-8.84-6.8-11.56"/>
+            <path id="ovio-signal-core-ica-r" class="st31" d="M140.5,250.24c-1.36-6.12,4.08-10.2,2.72-16.32-1.36-4.76-4.76-8.84-6.8-11.56"/>
+            <path id="ovio-signal-halo-basilar" class="st119" d="M122.82,252.28c-.68-5.44,1.36-11.56,0-17"/>
+            <path id="ovio-signal-core-basilar" class="st34" d="M122.82,252.28c-.68-5.44,1.36-11.56,0-17"/>
+            <path id="ovio-signal-halo-vertebral-l" class="st109" d="M112.62,254.32c1.36-2.27,4.76-3.63,10.2-4.08"/>
+            <path id="ovio-signal-core-vertebral-l" class="st135" d="M112.62,254.32c1.36-2.27,4.76-3.63,10.2-4.08"/>
+            <path id="ovio-signal-halo-vertebral-r" class="st109" d="M132.34,254.32c-1.81-2.27-4.99-3.63-9.52-4.08"/>
+            <path id="ovio-signal-core-vertebral-r" class="st135" d="M132.34,254.32c-1.81-2.27-4.99-3.63-9.52-4.08"/>
+            <path id="ovio-signal-halo-pca-l" class="st105" d="M122.82,235.28c-3.63-2.72-7.25-3.4-10.88-2.04s-7.48,2.27-11.56,2.72c-4.08,1.36-8.84.45-14.28-2.72"/>
+            <path id="ovio-signal-core-pca-l" class="st26" d="M122.82,235.28c-3.63-2.72-7.25-3.4-10.88-2.04s-7.48,2.27-11.56,2.72c-4.08,1.36-8.84.45-14.28-2.72"/>
+            <path id="ovio-signal-halo-pca-r" class="st105" d="M122.82,235.28c4.08-2.72,7.71-3.4,10.88-2.04s6.57,2.27,10.2,2.72c4.99.91,9.97-.23,14.96-3.4"/>
+            <path id="ovio-signal-core-pca-r" class="st26" d="M122.82,235.28c4.08-2.72,7.71-3.4,10.88-2.04s6.57,2.27,10.2,2.72c4.99.91,9.97-.23,14.96-3.4"/>
+            <path id="ovio-signal-halo-pca-l-posterior" class="st69" d="M92.9,235.96c-2.72,3.17-6.8,5.21-12.24,6.12"/>
+            <path id="ovio-signal-core-pca-l-posterior" class="st130" d="M92.9,235.96c-2.72,3.17-6.8,5.21-12.24,6.12"/>
+            <path id="ovio-signal-halo-pca-r-posterior" class="st69" d="M152.74,235.28c4.53,3.17,8.61,4.76,12.24,4.76"/>
+            <path id="ovio-signal-core-pca-r-posterior" class="st130" d="M152.74,235.28c4.53,3.17,8.61,4.76,12.24,4.76"/>
+            <path id="ovio-signal-halo-pcom-l" class="st68" d="M103.78,226.44c0,3.17,1.13,5.89,3.4,8.16"/>
+            <path id="ovio-signal-core-pcom-l" class="st133" d="M103.78,226.44c0,3.17,1.13,5.89,3.4,8.16"/>
+            <path id="ovio-signal-halo-pcom-r" class="st68" d="M140.5,226.44c0,3.17-.91,5.89-2.72,8.16"/>
+            <path id="ovio-signal-core-pcom-r" class="st133" d="M140.5,226.44c0,3.17-.91,5.89-2.72,8.16"/>
+            <path id="ovio-signal-halo-mca-l" class="st104" d="M107.18,222.36c-5.44-1.81-9.75-1.81-12.92,0s-7.48,3.17-12.92,4.08c-2.72-.45-5.67.68-8.84,3.4"/>
+            <path id="ovio-signal-core-mca-l" class="st30" d="M107.18,222.36c-5.44-1.81-9.75-1.81-12.92,0s-7.48,3.17-12.92,4.08c-2.72-.45-5.67.68-8.84,3.4"/>
+            <path id="ovio-signal-halo-mca-r" class="st104" d="M136.42,222.36c5.44-1.36,9.75-1.59,12.92-.68,3.17.91,7.25,2.04,12.24,3.4,3.63-.45,7.25.45,10.88,2.72"/>
+            <path id="ovio-signal-core-mca-r" class="st30" d="M136.42,222.36c5.44-1.36,9.75-1.59,12.92-.68,3.17.91,7.25,2.04,12.24,3.4,3.63-.45,7.25.45,10.88,2.72"/>
+            <path id="ovio-signal-halo-mca-l-upper" class="st103" d="M92.9,223.04c-.91-3.63-2.72-6.57-5.44-8.84s-5.44-4.31-8.16-6.12"/>
+            <path id="ovio-signal-core-mca-l-upper" class="st134" d="M92.9,223.04c-.91-3.63-2.72-6.57-5.44-8.84s-5.44-4.31-8.16-6.12"/>
+            <path id="ovio-signal-halo-mca-r-upper" class="st103" d="M150.7,222.36c1.81-3.63,4.08-6.8,6.8-9.52s4.99-4.99,6.8-6.8"/>
+            <path id="ovio-signal-core-mca-r-upper" class="st134" d="M150.7,222.36c1.81-3.63,4.08-6.8,6.8-9.52s4.99-4.99,6.8-6.8"/>
+            <path id="ovio-signal-halo-mca-l-lateral" class="st70" d="M82.7,226.44c-1.81,2.72-2.95,4.99-3.4,6.8-.45,1.81-2.04,3.4-4.76,4.76"/>
+            <path id="ovio-signal-core-mca-l-lateral" class="st130" d="M82.7,226.44c-1.81,2.72-2.95,4.99-3.4,6.8-.45,1.81-2.04,3.4-4.76,4.76"/>
+            <path id="ovio-signal-halo-mca-r-lateral" class="st70" d="M160.9,225.08c2.72,2.72,4.53,4.99,5.44,6.8.91,1.81,2.49,2.72,4.76,2.72"/>
+            <path id="ovio-signal-core-mca-r-lateral" class="st130" d="M160.9,225.08c2.72,2.72,4.53,4.99,5.44,6.8.91,1.81,2.49,2.72,4.76,2.72"/>
+            <path id="ovio-signal-halo-mca-l-tip" class="st71" d="M88.14,214.88c-3.17,0-6.35.91-9.52,2.72s-5.44,1.59-6.8-.68"/>
+            <path id="ovio-signal-core-mca-l-tip" class="st130" d="M88.14,214.88c-3.17,0-6.35.91-9.52,2.72s-5.44,1.59-6.8-.68"/>
+            <path id="ovio-signal-halo-mca-r-tip" class="st71" d="M156.82,214.2c2.72.91,5.44.91,8.16,0s4.99-.45,6.8,1.36"/>
+            <path id="ovio-signal-core-mca-r-tip" class="st130" d="M156.82,214.2c2.72.91,5.44.91,8.16,0s4.99-.45,6.8,1.36"/>
+            <path id="ovio-signal-halo-aca-l" class="st108" d="M107.18,222.36c1.81-4.08,4.08-5.89,6.8-5.44l5.44,3.4c1.36-1.81,1.59-4.31.68-7.48-.45-2.72-.91-5.67-1.36-8.84,0-3.63-1.36-6.8-4.08-9.52"/>
+            <path id="ovio-signal-core-aca-l" class="st33" d="M107.18,222.36c1.81-4.08,4.08-5.89,6.8-5.44l5.44,3.4c1.36-1.81,1.59-4.31.68-7.48-.45-2.72-.91-5.67-1.36-8.84,0-3.63-1.36-6.8-4.08-9.52"/>
+            <path id="ovio-signal-halo-aca-r" class="st108" d="M136.42,222.36c-1.36-4.08-3.4-5.89-6.12-5.44l-5.44,3.4c-1.36-1.81-1.59-4.31-.68-7.48.91-2.72,1.59-5.44,2.04-8.16-.45-4.08,1.36-7.48,5.44-10.2"/>
+            <path id="ovio-signal-core-aca-r" class="st33" d="M136.42,222.36c-1.36-4.08-3.4-5.89-6.12-5.44l-5.44,3.4c-1.36-1.81-1.59-4.31-.68-7.48.91-2.72,1.59-5.44,2.04-8.16-.45-4.08,1.36-7.48,5.44-10.2"/>
+            <path id="ovio-signal-halo-acom" class="st112" d="M119.42,220.32h5.44"/>
+            <path id="ovio-signal-core-acom" class="st29" d="M119.42,220.32h5.44"/>
+            <path id="ovio-signal-halo-aca-l-superior" class="st67" d="M119.42,206.04c-3.17-1.81-6.35-2.27-9.52-1.36-3.17.45-5.89-.45-8.16-2.72"/>
+            <path id="ovio-signal-core-aca-l-superior" class="st131" d="M119.42,206.04c-3.17-1.81-6.35-2.27-9.52-1.36-3.17.45-5.89-.45-8.16-2.72"/>
+            <path id="ovio-signal-halo-aca-r-superior" class="st67" d="M125.54,205.36c2.72-1.36,5.89-1.81,9.52-1.36,3.63,0,6.57-1.13,8.84-3.4"/>
+            <path id="ovio-signal-core-aca-r-superior" class="st131" d="M125.54,205.36c2.72-1.36,5.89-1.81,9.52-1.36,3.63,0,6.57-1.13,8.84-3.4"/>
+          </g>
+          <path id="ovio-slice-orientation-3" class="st75" d="M68.42,197.88v-3.4h3.4"/>
+        </g>
+      </g>
+      <text id="native-tof-input-coordinates" class="st234" transform="translate(55.47 286)"><tspan x="0" y="0">Original voxel grid</tspan></text>
+    </g>
+    <g id="baseline-s0">
+      <rect id="baseline-s0-frame" class="st283" x="239" y="114" width="267" height="206" rx="10" ry="10"/>
+      <text id="baseline-s0-title" class="st238" transform="translate(265.89 143)"><tspan x="0" y="0">S0 · Fixed initialization</tspan></text>
+      <text id="baseline-s0-subtitle" class="st223" transform="translate(267.56 164)"><tspan x="0" y="0">Align volume · fixed inference</tspan></text>
+      <g id="overview-s0-mini">
+        <g id="ovm-s0-aligned-volume">
+          <path id="ovm-s0-cube-side" class="st153" d="M313.1,206.5l12.6-11.7v39.6l-12.6,11.7v-39.6Z"/>
+          <path id="ovm-s0-cube-top" class="st152" d="M269.9,206.5l12.6-11.7h43.2l-12.6,11.7h-43.2Z"/>
+          <rect id="ovm-s0-cube-face" class="st340" x="269.9" y="206.5" width="43.2" height="39.6" rx=".9" ry=".9"/>
+          <path id="ovm-s0-volume-grid-v-0" class="st61" d="M280.7,206.5l12.6-11.7M280.7,206.5v39.6"/>
+          <path id="ovm-s0-volume-grid-v-1" class="st61" d="M291.5,206.5l12.6-11.7M291.5,206.5v39.6"/>
+          <path id="ovm-s0-volume-grid-v-2" class="st61" d="M302.3,206.5l12.6-11.7M302.3,206.5v39.6"/>
+          <path id="ovm-s0-volume-grid-h-0" class="st61" d="M269.9,215.5h43.2l12.6-11.7"/>
+          <path id="ovm-s0-volume-grid-h-1" class="st61" d="M269.9,225.4h43.2l12.6-11.7"/>
+          <path id="ovm-s0-volume-grid-h-2" class="st61" d="M269.9,235.3h43.2l12.6-11.7"/>
+          <path id="ovm-s0-cube-back-edge" class="st83" d="M282.5,194.8v38.7h43.2M282.5,233.5l-12.6,12.6"/>
+          <rect id="ovm-s0-voxel-crop" class="st98" x="280.7" y="215.5" width="22.5" height="20.7" rx=".9" ry=".9"/>
+        </g>
+        <g id="ovm-s0-volume-to-prob">
+          <path id="ovm-s0-volume-to-prob-stem" class="st59" d="M329.3,222.7h8.1"/>
+          <polygon id="ovm-s0-volume-to-prob-tip" class="st356" points="336.5 219.46 341.9 222.7 336.5 225.94 336.5 219.46"/>
+        </g>
+        <g id="ovm-s0-posterior">
+          <rect id="ovm-s0-posterior-frame" class="st328" x="346.4" y="193.9" width="54.9" height="54.9" rx="3.6" ry="3.6"/>
+          <path id="ovm-s0-probability-level-0" class="st73" d="M357.2,241.6c11.7.9,14.4-9,19.8-14.4,7.2-9,9-11.7,16.2-24.3M376.1,228.1c5.4.9,11.7,4.5,18.9,1.8"/>
+          <path id="ovm-s0-probability-level-1" class="st60" d="M357.2,241.6c11.7.9,14.4-9,19.8-14.4,7.2-9,9-11.7,16.2-24.3M376.1,228.1c5.4.9,11.7,4.5,18.9,1.8"/>
+          <path id="ovm-s0-probability-level-2" class="st132" d="M357.2,241.6c11.7.9,14.4-9,19.8-14.4,7.2-9,9-11.7,16.2-24.3M376.1,228.1c5.4.9,11.7,4.5,18.9,1.8"/>
+          <path id="ovm-s0-probability-level-3" class="st147" d="M357.2,241.6c11.7.9,14.4-9,19.8-14.4,7.2-9,9-11.7,16.2-24.3M376.1,228.1c5.4.9,11.7,4.5,18.9,1.8"/>
+          <path id="ovm-s0-probability-focus" class="st64" d="M359.9,238c6-2.4,9.6-5.4,10.8-9"/>
+        </g>
+        <g id="ovm-s0-prob-to-mask">
+          <path id="ovm-s0-prob-to-mask-stem" class="st59" d="M405.8,222.7h7.2"/>
+          <polygon id="ovm-s0-prob-to-mask-tip" class="st356" points="412.1 219.46 417.5 222.7 412.1 225.94 412.1 219.46"/>
+        </g>
+        <g id="ovm-s0-mask">
+          <rect id="ovm-s0-mask-frame" class="st328" x="422" y="193.9" width="54.9" height="54.9" rx="3.6" ry="3.6"/>
+          <path id="ovm-s0-binary-silhouette" class="st63" d="M432.8,241.6c11.7.9,14.4-9,19.8-14.4,7.2-9,9-11.7,16.2-24.3M451.7,228.1c5.4.9,11.7,4.5,18.9,1.8"/>
+        </g>
+      </g>
+      <text id="baseline-s0-detail" class="st223" transform="translate(282.25 279)"><tspan x="0" y="0">IJK → RAS → model grid</tspan></text>
+      <g id="baseline-s0-output">
+        <rect id="baseline-s0-output-frame" class="st280" x="251" y="290" width="243" height="21" rx="7" ry="7"/>
+        <text id="baseline-s0-output-label" class="st227" transform="translate(298 305.53)"><tspan class="st248" x="0" y="0">Aligned TOF · P</tspan><tspan class="st342" x="104.84" y="0">₀</tspan><tspan class="st247" x="109.82" y="0" xml:space="preserve"> · B</tspan><tspan class="st343" x="132.02" y="0">₀</tspan></text>
+      </g>
+    </g>
+    <g id="baseline-m1">
+      <rect id="baseline-m1-frame" class="st267" x="529" y="114" width="270" height="206" rx="10" ry="10"/>
+      <g id="baseline-m1-m1-image-expert-avatar" inkscape:label="Image Expert avatar with magnifying glass">
+        <circle id="baseline-m1-m1ie-medallion" class="st154" cx="564.5" cy="146.5" r="21.5"/>
+        <path id="baseline-m1-m1ie-coat" class="st180" d="M556.27,162.05v-2.74c.3-1.83,1.98-3.05,5.03-3.66l4.12-1.83,6.4.46,4.12,2.29c1.83,1.22,2.9,2.9,3.2,5.03-3.66,3.66-8.54,5.49-14.64,5.49-3.35,0-6.1-.61-8.23-1.83v-3.2Z"/>
+        <path id="baseline-m1-m1ie-shirt" class="st187" d="M563.13,155.65l2.74,8.69,3.2,1.83,3.2-9.61-3.66-1.83-5.49.91Z"/>
+        <path id="baseline-m1-m1ie-tie" class="st190" d="M566.33,157.48h3.2l-.46,2.29.91,4.57-2.29,1.37-1.37-2.29.91-3.66-.91-2.29Z"/>
+        <path id="baseline-m1-m1ie-left-lapel" class="st163" d="M561.76,156.11l2.74,1.37,2.29,6.86-5.49-3.2,1.37-2.29-2.29-.91,1.37-1.83Z"/>
+        <path id="baseline-m1-m1ie-right-lapel" class="st163" d="M572.73,156.11l2.29,2.29-2.29.91.91,1.83-4.57,4.57,1.37-8.23,2.29-1.37Z"/>
+        <path id="baseline-m1-m1ie-neck" class="st160" d="M564.96,152.45h5.95v3.2c-1.52,1.52-3.35,1.52-5.49,0l-.46-3.2Z"/>
+        <path id="baseline-m1-m1ie-face" class="st156" d="M559.01,141.47c.61-2.13,2.74-3.2,6.4-3.2l5.95.91c2.74,1.52,4.12,3.96,4.12,7.32v1.83c.61,0,.91.61.91,1.83-.3,1.52-1.22,2.29-2.74,2.29-1.83,2.44-4.12,3.35-6.86,2.74-3.35-.3-5.64-1.68-6.86-4.12-.91-1.52-1.22-4.73-.91-9.61Z"/>
+        <path id="baseline-m1-m1ie-hair" class="st173" d="M558.55,142.84c.91-2.13,2.74-3.2,5.49-3.2h9.15c1.83.91,2.59,3.2,2.29,6.86l-1.37.46-1.37-3.66h-3.2l-2.29-1.83-2.29,1.83-3.2.91-2.29,2.74-.91-1.83v-2.29Z"/>
+        <path id="baseline-m1-m1ie-left-brow" class="st50" d="M561.76,145.13c.91-.61,1.98-.76,3.2-.46"/>
+        <path id="baseline-m1-m1ie-right-brow" class="st50" d="M568.16,145.13c1.22-.61,2.29-.61,3.2,0"/>
+        <circle id="baseline-m1-m1ie-left-eye" class="st256" cx="563.59" cy="146.82" r=".78"/>
+        <circle id="baseline-m1-m1ie-right-eye" class="st256" cx="569.71" cy="146.82" r=".78"/>
+        <path id="baseline-m1-m1ie-nose" class="st110" d="M566.33,146.96l-.91,2.29c.3.3.76.38,1.37.23"/>
+        <path id="baseline-m1-m1ie-smile" class="st55" d="M565.41,151.53c1.22.91,2.59.76,4.12-.46"/>
+        <path id="baseline-m1-m1ie-hat-crown" class="st158" d="M557.64,138.27l1.83-4.57c1.22-2.44,3.35-3.66,6.4-3.66,1.22.61,2.29.76,3.2.46,2.13-.3,3.81.76,5.03,3.2l1.83,5.03-18.3-.46Z"/>
+        <path id="baseline-m1-m1ie-hat-panel" class="st14" d="M563.59,137.81l1.37-3.66c.61-1.52,1.37-2.59,2.29-3.2l2.29.46c.91.91,1.68,3.05,2.29,6.4"/>
+        <path id="baseline-m1-m1ie-hat-band" class="st355" d="M558.55,136.44c4.88,1.22,10.37,1.22,16.47,0l.91,2.29c-5.18,1.52-11.28,1.52-18.3,0l.91-2.29Z"/>
+        <path id="baseline-m1-m1ie-hat-brim" class="st157" d="M553.52,140.1c1.83-1.83,5.03-2.44,9.61-1.83l7.78.46c3.66-.3,6.4.46,8.23,2.29.61,1.22-.15,1.83-2.29,1.83l-5.95-.91c-4.57-.91-8.84-.76-12.81.46-2.13.61-3.66.3-4.57-.91v-1.37Z"/>
+        <path id="baseline-m1-m1ie-hat-brim-light" class="st144" d="M555.35,140.55c2.44-1.22,6.1-1.52,10.98-.91,3.66.61,6.71.91,9.15.91"/>
+        <path id="baseline-m1-m1ie-arm" class="st186" d="M555.81,158.85c-1.22-1.22-2.59-1.22-4.12,0l1.83,4.57c.91,1.52,2.59,2.29,5.03,2.29l1.83-3.2-4.57-3.66Z"/>
+        <path id="baseline-m1-m1ie-magnifier-handle" class="st171" d="M551.69,153.36l-3.2,5.49c-.3.91,0,1.6.91,2.06s1.6.23,2.06-.69l3.2-5.95-2.97-.91Z"/>
+        <circle id="baseline-m1-m1ie-magnifier-ring" class="st155" cx="555.12" cy="148.33" r="6.18"/>
+        <circle id="baseline-m1-m1ie-magnifier-lens" class="st365" cx="555.12" cy="148.33" r="4.62"/>
+        <path id="baseline-m1-m1ie-lens-glint" class="st0" d="M552.15,148.33c0-1.68.91-2.68,2.74-3.02"/>
+        <path id="baseline-m1-m1ie-hand" class="st168" d="M552.61,157.25c-.61-1.07-1.22-1.3-1.83-.69l-1.37,2.29c-.3.91,0,1.68.91,2.29s1.83.46,2.74-.46l.91-1.83c.3-.61.15-1.07-.46-1.37l-.91-.23Z"/>
+      </g>
+      <text id="baseline-m1-title" class="st225" transform="translate(594 143)"><tspan x="0" y="0">M1 · Mask adjustment</tspan></text>
+      <text id="baseline-m1-subtitle" class="st223" transform="translate(597 165)"><tspan x="0" y="0">Image Expert</tspan></text>
+      <g id="overview-m1-mini">
+        <g id="ovm-m1-before">
+          <rect id="ovm-m1-before-frame" class="st337" x="560.5" y="191.2" width="75.6" height="61.2" rx="3.6" ry="3.6"/>
+          <path id="ovm-m1-before-vessel-a" class="st18" d="M572.2,245.2c2.7-13.5,19.8-19.8,18-32.4-.9-5.4-2.7-10.8,0-15.3"/>
+          <path id="ovm-m1-before-vessel-b" class="st141" d="M608.2,246.1c9.9-7.2,18.9-15.3,14.4-24.3-5.4-10.8-15.3-14.4-12.6-22.5"/>
+          <path id="ovm-m1-unwanted-false-bridge" class="st72" d="M590.2,214.6c7.2,1.2,16.8,1.5,28.8.9"/>
+          <rect id="ovm-m1-edit-roi" class="st148" x="584.8" y="207.4" width="38.7" height="19.8" rx=".9" ry=".9"/>
+        </g>
+        <g id="ovm-m1-after">
+          <rect id="ovm-m1-after-frame" class="st337" x="691.9" y="191.2" width="75.6" height="61.2" rx="3.6" ry="3.6"/>
+          <path id="ovm-m1-after-vessel-a" class="st18" d="M703.6,245.2c2.7-13.5,19.8-19.8,18-32.4-.9-5.4-2.7-10.8,0-15.3"/>
+          <path id="ovm-m1-after-vessel-b" class="st141" d="M739.6,246.1c9.9-7.2,18.9-15.3,14.4-24.3-5.4-10.8-15.3-14.4-12.6-22.5"/>
+          <path id="ovm-m1-retained-center-a" class="st121" d="M711.7,231.7c4.8-3.6,8.1-7.5,9.9-11.7"/>
+          <path id="ovm-m1-retained-center-b" class="st121" d="M748.6,234.4c4.8-5.4,6.6-9.6,5.4-12.6"/>
+        </g>
+        <g id="ovm-m1-positive-point">
+          <circle id="ovm-m1-positive-disk" class="st329" cx="652.3" cy="211" r="6.57"/>
+          <path id="ovm-m1-positive-sign" class="st49" d="M649.24,211h6.12M652.3,207.94v6.12"/>
+        </g>
+        <g id="ovm-m1-negative-point">
+          <circle id="ovm-m1-negative-disk" class="st338" cx="673.9" cy="211" r="6.57"/>
+          <path id="ovm-m1-negative-sign" class="st80" d="M670.84,211h6.12"/>
+        </g>
+        <g id="ovm-m1-before-after">
+          <path id="ovm-m1-before-after-stem" class="st84" d="M642.4,226.3h38.7"/>
+          <polygon id="ovm-m1-before-after-tip" class="st345" points="680.2 223.06 685.6 226.3 680.2 229.54 680.2 223.06"/>
+        </g>
+      </g>
+      <text id="baseline-m1-detail" class="st223" transform="translate(558.18 279)"><tspan x="0" y="0">VLM prompts → nnInteractive</tspan></text>
+      <g id="baseline-m1-output">
+        <rect id="baseline-m1-output-frame" class="st263" x="541" y="290" width="246" height="21" rx="7" ry="7"/>
+        <text id="baseline-m1-output-label" class="st239" transform="translate(578.6 305.53)"><tspan x="0" y="0">Committed mask + version</tspan></text>
+      </g>
+    </g>
+    <g id="baseline-m2">
+      <rect id="baseline-m2-frame" class="st268" x="822" y="114" width="334" height="206" rx="10" ry="10"/>
+      <g id="baseline-m2-m2-topology-avatar">
+        <circle id="baseline-m2-m2-avatar-background" class="st299" cx="857.5" cy="146.5" r="21.5" transform="translate(-1.45 8.76) rotate(-.58)"/>
+        <path id="baseline-m2-m2-avatar-background-shade" class="st354" d="M839.74,150.24c3.74,7.95,10.75,12.15,20.57,12.15,5.61,0,10.28-1.4,14.49-4.21-8.08,8.35-21.4,8.57-29.74.48-2.42-2.35-4.24-5.23-5.31-8.43Z"/>
+        <path id="baseline-m2-m2-avatar-jacket" class="st177" d="M843.01,161.46c1.4-4.21,5.61-7.01,10.75-7.95h7.01c5.61.93,9.82,3.74,11.22,7.95-8.12,7.72-20.86,7.72-28.98,0Z"/>
+        <path id="baseline-m2-m2-avatar-neck" class="st293" d="M854.23,149.77h6.54v5.14c0,1.87-1.4,3.27-3.27,3.27s-3.27-1.4-3.27-3.27v-5.14Z"/>
+        <path id="baseline-m2-m2-avatar-shirt" class="st322" d="M852.6,154.45l4.91,2.8,4.91-2.8-2.11,10.75h-5.61l-2.11-10.75Z"/>
+        <path id="baseline-m2-m2-avatar-left-lapel" class="st196" d="M853.67,153.98l-4.11,1.87.47,5.38,3.27-1.17,2.34,5.89,1.4.24-3.37-12.19h0Z"/>
+        <path id="baseline-m2-m2-avatar-right-lapel" class="st196" d="M861.33,153.98l4.11,1.87-.93,5.38-2.8-1.17-2.34,5.89-1.87.24,3.83-12.19h0Z"/>
+        <path id="baseline-m2-m2-avatar-ear-left" class="st298" d="M849.93,143.23c-2.01-.93-2.66,1.4-1.59,3.31.42.8,1.22,1.08,2.15.93l-.56-4.25Z"/>
+        <path id="baseline-m2-m2-avatar-ear-right" class="st298" d="M865.07,143.23c2.01-.93,2.67,1.4,1.59,3.31-.42.8-1.22,1.08-2.15.93,0,0,.56-4.25.56-4.25Z"/>
+        <path id="baseline-m2-m2-avatar-face" class="st290" d="M850.02,139.02c.37-4.21,3.6-6.54,7.48-6.54,4.54,0,7.33,3.27,7.48,7.01l-.37,6.31c-.28,4.58-3.08,7.25-7.1,7.25s-6.82-2.67-7.1-7.25l-.37-6.78h0Z"/>
+        <path id="baseline-m2-m2-avatar-hair" class="st178" d="M849.55,143.7c-1.78-2.47-2.01-6.96-.47-9.91,2.15-4.16,5.42-4.58,8.41-4.58,4.21,0,7.48,1.87,8.41,5.42.89,2.86.14,5.19-.79,8.32l-.65-5.14c-3.04-.09-6.13-1.68-7.95-3.04-1.08,1.92-2.95,3.65-6.08,3.98,0,0-.89,4.95-.89,4.95Z"/>
+        <path id="baseline-m2-m2-avatar-side-part" class="st102" d="M850.26,136.35c2.43-.24,5.01-2.24,6.17-4.25,2.06,1.82,4.54,2.38,7.01,2.75"/>
+        <path id="baseline-m2-m2-avatar-brows" class="st54" d="M852.27,140.42l2.47-.28M860.26,140.14l2.47.28"/>
+        <rect id="baseline-m2-m2-avatar-left-lens" class="st295" x="850.4" y="141.45" width="5.94" height="4.54" rx="1.68" ry="1.68"/>
+        <rect id="baseline-m2-m2-avatar-right-lens" class="st295" x="858.67" y="141.45" width="5.93" height="4.54" rx="1.68" ry="1.68"/>
+        <path id="baseline-m2-m2-avatar-glasses-bridge" class="st22" d="M856.47,143.42c.56-.52,1.5-.52,2.06,0"/>
+        <circle id="baseline-m2-m2-avatar-eye-left" class="st360" cx="853.53" cy="143.79" r=".59"/>
+        <circle id="baseline-m2-m2-avatar-eye-right" class="st360" cx="861.48" cy="143.79" r=".59"/>
+        <path id="baseline-m2-m2-avatar-nose" class="st126" d="M857.5,144.96l-.65,2.01h1.31"/>
+        <path id="baseline-m2-m2-avatar-mouth" class="st128" d="M855.59,149.12c1.27.75,2.56.75,3.83,0"/>
+        <circle id="baseline-m2-m2-avatar-topology-badge" class="st297" cx="869.28" cy="157.44" r="6.12"/>
+        <path id="baseline-m2-m2-avatar-graph-branches" class="st58" d="M866.01,159.4l2.86-1.73.51-3.65M868.86,157.67l3.69,2.06"/>
+        <circle id="baseline-m2-m2-avatar-graph-root" class="st296" cx="868.86" cy="157.67" r="1.31"/>
+        <circle id="baseline-m2-m2-avatar-graph-leaf-a" class="st294" cx="866.01" cy="159.4" r="1.03"/>
+        <circle id="baseline-m2-m2-avatar-graph-leaf-b" class="st294" cx="869.37" cy="154.02" r="1.03"/>
+        <circle id="baseline-m2-m2-avatar-graph-leaf-c" class="st294" cx="872.55" cy="159.73" r="1.03"/>
+      </g>
+      <text id="baseline-m2-title" class="st232" transform="translate(890 143)"><tspan x="0" y="0">M2 · Topology construction</tspan></text>
+      <text id="baseline-m2-subtitle" class="st223" transform="translate(890 165)"><tspan x="0" y="0">Topology Expert</tspan></text>
+      <g id="overview-m2-mini">
+        <g id="ovm-m2-vessel-volume">
+          <rect id="ovm-m2-volume-frame" class="st331" x="884.6" y="190.3" width="92.7" height="63" rx="4.5" ry="4.5"/>
+          <path id="ovm-m2-volume-grid-h-0" class="st136" d="M889.1,202.9h83.7"/>
+          <path id="ovm-m2-volume-grid-h-1" class="st136" d="M889.1,214.6h83.7"/>
+          <path id="ovm-m2-volume-grid-h-2" class="st136" d="M889.1,226.3h83.7"/>
+          <path id="ovm-m2-volume-grid-h-3" class="st136" d="M889.1,238h83.7"/>
+          <path id="ovm-m2-volume-grid-v-0" class="st136" d="M898.1,194.8v54"/>
+          <path id="ovm-m2-volume-grid-v-1" class="st136" d="M913.4,194.8v54"/>
+          <path id="ovm-m2-volume-grid-v-2" class="st136" d="M928.7,194.8v54"/>
+          <path id="ovm-m2-volume-grid-v-3" class="st136" d="M944,194.8v54"/>
+          <path id="ovm-m2-volume-grid-v-4" class="st136" d="M959.3,194.8v54"/>
+          <path id="ovm-m2-volume-body-base" class="st91" d="M898.1,238.9c9.9-9.9,22.5-11.7,28.8-18.9"/>
+          <path id="ovm-m2-volume-highlight-base" class="st57" d="M898.1,238.9c9.9-9.9,22.5-11.7,28.8-18.9"/>
+          <path id="ovm-m2-centerline-base" class="st79" d="M898.1,238.9c9.9-9.9,22.5-11.7,28.8-18.9"/>
+          <path id="ovm-m2-volume-body-top" class="st91" d="M926.9,220c-.9-9,3.6-15.3,12.6-19.8"/>
+          <path id="ovm-m2-volume-highlight-top" class="st57" d="M926.9,220c-.9-9,3.6-15.3,12.6-19.8"/>
+          <path id="ovm-m2-centerline-top" class="st79" d="M926.9,220c-.9-9,3.6-15.3,12.6-19.8"/>
+          <path id="ovm-m2-volume-body-mid" class="st91" d="M926.9,220c11.7.9,17.1-3.6,24.3-5.4"/>
+          <path id="ovm-m2-volume-highlight-mid" class="st57" d="M926.9,220c11.7.9,17.1-3.6,24.3-5.4"/>
+          <path id="ovm-m2-centerline-mid" class="st79" d="M926.9,220c11.7.9,17.1-3.6,24.3-5.4"/>
+          <path id="ovm-m2-volume-body-tip" class="st91" d="M951.2,214.6c5.4-.9,10.8-8.1,12.6-13.5"/>
+          <path id="ovm-m2-volume-highlight-tip" class="st57" d="M951.2,214.6c5.4-.9,10.8-8.1,12.6-13.5"/>
+          <path id="ovm-m2-centerline-tip" class="st79" d="M951.2,214.6c5.4-.9,10.8-8.1,12.6-13.5"/>
+          <path id="ovm-m2-volume-body-side" class="st91" d="M951.2,214.6c2.7,10.8,9.9,14.4,15.3,18"/>
+          <path id="ovm-m2-volume-highlight-side" class="st57" d="M951.2,214.6c2.7,10.8,9.9,14.4,15.3,18"/>
+          <path id="ovm-m2-centerline-side" class="st79" d="M951.2,214.6c2.7,10.8,9.9,14.4,15.3,18"/>
+          <path id="ovm-m2-volume-body-tail" class="st91" d="M915.2,229.9c6.3,3.6,12.6,9,10.8,17.1"/>
+          <path id="ovm-m2-volume-highlight-tail" class="st57" d="M915.2,229.9c6.3,3.6,12.6,9,10.8,17.1"/>
+          <path id="ovm-m2-centerline-tail" class="st79" d="M915.2,229.9c6.3,3.6,12.6,9,10.8,17.1"/>
+        </g>
+        <g id="ovm-m2-centerline-to-graph">
+          <path id="ovm-m2-centerline-to-graph-stem" class="st59" d="M982.7,221.8h17.1"/>
+          <polygon id="ovm-m2-centerline-to-graph-tip" class="st356" points="998.9 218.56 1004.3 221.8 998.9 225.04 998.9 218.56"/>
+        </g>
+        <g id="ovm-m2-physical-graph">
+          <rect id="ovm-m2-graph-frame" class="st336" x="1007" y="190.3" width="87.3" height="63" rx="4.5" ry="4.5"/>
+          <path id="ovm-m2-graph-edge-base" class="st96" d="M1017.8,238.9c9.9-9.9,22.5-11.7,28.8-18.9"/>
+          <path id="ovm-m2-graph-edge-top" class="st96" d="M1046.6,220c-.9-9,3.6-15.3,12.6-19.8"/>
+          <path id="ovm-m2-graph-edge-mid" class="st96" d="M1046.6,220c11.7.9,17.1-3.6,24.3-5.4"/>
+          <path id="ovm-m2-graph-edge-tip" class="st96" d="M1070.9,214.6c5.4-.9,10.8-8.1,12.6-13.5"/>
+          <path id="ovm-m2-graph-edge-side" class="st96" d="M1070.9,214.6c2.7,10.8,9.9,14.4,15.3,18"/>
+          <path id="ovm-m2-graph-edge-tail" class="st96" d="M1034.9,229.9c6.3,3.6,12.6,9,10.8,17.1"/>
+          <circle id="ovm-m2-graph-endpoint-0" class="st335" cx="1017.8" cy="238.9" r="2.34"/>
+          <circle id="ovm-m2-graph-endpoint-1" class="st335" cx="1059.2" cy="200.2" r="2.34"/>
+          <circle id="ovm-m2-graph-endpoint-2" class="st335" cx="1083.5" cy="201.1" r="2.34"/>
+          <circle id="ovm-m2-graph-endpoint-3" class="st335" cx="1086.2" cy="232.6" r="2.34"/>
+          <circle id="ovm-m2-graph-endpoint-4" class="st335" cx="1045.7" cy="247" r="2.34"/>
+          <circle id="ovm-m2-graph-junction-0" class="st332" cx="1034.9" cy="229.9" r="3.15"/>
+          <circle id="ovm-m2-graph-junction-1" class="st332" cx="1046.6" cy="220" r="3.15"/>
+          <circle id="ovm-m2-graph-junction-2" class="st332" cx="1070.9" cy="214.6" r="3.15"/>
+        </g>
+      </g>
+      <text id="baseline-m2-detail" class="st223" transform="translate(855.59 279)"><tspan x="0" y="0">Centerlines · physical and line graphs</tspan></text>
+      <g id="baseline-m2-output">
+        <rect id="baseline-m2-output-frame" class="st281" x="834" y="290" width="310" height="21" rx="7" ry="7"/>
+        <text id="baseline-m2-output-label" class="st224" transform="translate(880.67 305.53)"><tspan x="0" y="0">G, L(G) · node and segment tables</tspan></text>
+      </g>
+    </g>
+    <g id="baseline-m3">
+      <rect id="baseline-m3-frame" class="st276" x="1179" y="114" width="326" height="206" rx="10" ry="10"/>
+      <g id="baseline-m3-m3-anatomy-expert-avatar">
+        <circle id="baseline-m3-m3ae-disk" class="st311" cx="1214.5" cy="146.5" r="21.5"/>
+        <path id="baseline-m3-m3ae-disk-shade" class="st352" d="M1194.87,150.71c4.21,7.48,11.68,11.68,20.1,12.15,7.01,0,12.62-1.87,17.29-4.67-6.88,9.37-20.04,11.38-29.4,4.51-3.99-2.93-6.82-7.18-7.99-11.98Z"/>
+        <g id="baseline-m3-m3ae-hair-back">
+          <path id="baseline-m3-m3ae-bun" class="st312" d="M1207.02,137.15c-3.74,0-4.67-2.34-4.21-5.14s2.8-3.97,5.14-3.27c2.8.47,4.21,2.34,3.27,5.14-.47,2.34-1.87,3.74-4.21,3.27Z"/>
+          <path id="baseline-m3-m3ae-bun-glint" class="st25" d="M1204.68,132.48c.47-1.63,1.87-2.34,3.27-2.1"/>
+          <path id="baseline-m3-m3ae-hair-silhouette" class="st201" d="M1205.15,144.16c-.47-6.54,2.34-11.22,8.41-12.15s10.75,2.34,11.68,7.48c1.4,5.14-1.4,8.88-.47,12.62.47,2.34,1.87,3.27,1.87,4.21-3.27,1.4-7.01,0-8.88-1.87l-7.01-.93c-1.87,1.87-5.61,3.27-7.95,1.4,1.87-1.87,2.8-4.67,2.34-10.75Z"/>
+        </g>
+        <path id="baseline-m3-m3ae-coat" class="st198" d="M1201.41,162.86c1.4-5.14,5.61-7.01,9.82-8.41l6.54-.47c4.67.93,8.41,3.74,10.28,8.41-7.64,6.48-18.78,6.68-26.64.47Z"/>
+        <path id="baseline-m3-m3ae-blouse" class="st366" d="M1208.89,155.38h10.75l-1.87,11.68c-1.87.47-4.67.47-6.54,0l-2.34-11.68Z"/>
+        <path id="baseline-m3-m3ae-neck" class="st195" d="M1211.23,149.77h6.54v5.61c-.93,1.4-2.34,2.8-3.27,2.8-1.4,0-2.8-1.4-3.27-2.8v-5.61Z"/>
+        <path id="baseline-m3-m3ae-lapel-left" class="st193" d="M1210.76,154.45l-3.27,1.4-1.4,4.21,2.34-.47,1.87,2.34-.93.47,3.74,4.67h.47l-2.8-12.62h0Z"/>
+        <path id="baseline-m3-m3ae-lapel-right" class="st193" d="M1218.24,154.45l3.27,1.4,1.4,3.74h-2.34l-1.4,2.34.93.47-4.21,4.67h-.47l2.8-12.62h0Z"/>
+        <path id="baseline-m3-m3ae-ear" class="st313" d="M1221.04,143.7c2.34-1.63,3.5,0,2.8,2.1-.23,1.4-1.4,2.1-2.8,2.1v-4.21h0Z"/>
+        <path id="baseline-m3-m3ae-face" class="st170" d="M1207.49,141.83c0-3.74,2.8-6.08,7.48-6.54,4.21,0,7.24,2.8,7.24,7.01l-.47,6.08c-.7,3.74-3.97,6.08-6.77,6.08-3.27,0-6.54-2.8-7.24-6.08l-.23-6.54h0Z"/>
+        <path id="baseline-m3-m3ae-swept-hair" class="st183" d="M1206.32,145.1c-1.63-2.8-1.63-6.08.23-9.35,2.34-3.27,7.01-4.67,11.22-3.27,5.37,1.4,7.95,5.14,6.54,11.22-2.8-.93-4.9-2.8-6.31-5.61l-1.16-2.1c-3.03,3.97-6.77,5.61-9.11,6.54v3.97l-1.4-1.4h0Z"/>
+        <path id="baseline-m3-m3ae-hair-glint" class="st32" d="M1207.49,138.55c1.87-3.27,4.67-4.21,7.48-4.21M1218.24,134.35c2.8.93,4.67,3.27,4.67,5.61"/>
+        <path id="baseline-m3-m3ae-brow-left" class="st142" d="M1209.59,143.23c.7-.47,1.73-.56,2.57-.28"/>
+        <path id="baseline-m3-m3ae-brow-right" class="st142" d="M1216.37,142.95c.84-.33,1.68-.19,2.43.19"/>
+        <ellipse id="baseline-m3-m3ae-eye-left" class="st361" cx="1211.04" cy="145.38" rx=".75" ry=".93"/>
+        <ellipse id="baseline-m3-m3ae-eye-right" class="st361" cx="1217.4" cy="145.38" rx=".75" ry=".93"/>
+        <path id="baseline-m3-m3ae-nose" class="st46" d="M1214.17,145.57l-.61,2.57,1.12.37"/>
+        <path id="baseline-m3-m3ae-smile" class="st38" d="M1212.86,150.24c.93.7,2.57.7,3.5-.19"/>
+        <circle id="baseline-m3-m3ae-earring" class="st314" cx="1222.67" cy="147.9" r="1.01"/>
+        <g id="baseline-m3-m3ae-atlas-badge">
+          <rect id="baseline-m3-m3ae-badge-frame" class="st371" x="1218.21" y="155.68" width="9.35" height="8.41" rx="1.54" ry="1.54" transform="translate(894.3619 1348.6087) rotate(-82)"/>
+          <path id="baseline-m3-m3ae-vessel-main" class="st150" d="M1221.99,162.82c.29-2.08,1.12-2.91,1.58-4.5l.16-1.16"/>
+          <path id="baseline-m3-m3ae-vessel-left" class="st9" d="M1223.14,159.68c-1.36-.42-1.68-1.42-2.02-2.41"/>
+          <path id="baseline-m3-m3ae-vessel-right" class="st9" d="M1222.48,161.01c1.56-.02,2.37-.75,3.09-1.78"/>
+        </g>
+      </g>
+      <text id="baseline-m3-title" class="st243" transform="translate(1247 143)"><tspan x="0" y="0">M3 · Anatomical labeling</tspan></text>
+      <text id="baseline-m3-subtitle" class="st223" transform="translate(1247 165)"><tspan x="0" y="0">Label Expert</tspan></text>
+      <g id="overview-m3-mini">
+        <g id="ovm-m3-scores">
+          <rect id="ovm-m3-score-frame" class="st333" x="1238.5" y="191.2" width="86.4" height="61.2" rx="4.5" ry="4.5"/>
+          <circle id="ovm-m3-score-bullet-0" class="st369" cx="1249.3" cy="202" r="2.16"/>
+          <path id="ovm-m3-score-guide-0" class="st146" d="M1256.5,202h57.6"/>
+          <path id="ovm-m3-score-value-0" class="st97" d="M1256.5,202h53.1"/>
+          <circle id="ovm-m3-score-bullet-1" class="st252" cx="1249.3" cy="211.9" r="2.16"/>
+          <path id="ovm-m3-score-guide-1" class="st146" d="M1256.5,211.9h57.6"/>
+          <path id="ovm-m3-score-value-1" class="st89" d="M1256.5,211.9h41.4"/>
+          <circle id="ovm-m3-score-bullet-2" class="st359" cx="1249.3" cy="221.8" r="2.16"/>
+          <path id="ovm-m3-score-guide-2" class="st146" d="M1256.5,221.8h57.6"/>
+          <path id="ovm-m3-score-value-2" class="st65" d="M1256.5,221.8h32.4"/>
+          <circle id="ovm-m3-score-bullet-3" class="st362" cx="1249.3" cy="231.7" r="2.16"/>
+          <path id="ovm-m3-score-guide-3" class="st146" d="M1256.5,231.7h57.6"/>
+          <path id="ovm-m3-score-value-3" class="st92" d="M1256.5,231.7h19.8"/>
+          <circle id="ovm-m3-score-bullet-4" class="st357" cx="1249.3" cy="241.6" r="2.16"/>
+          <path id="ovm-m3-score-guide-4" class="st146" d="M1256.5,241.6h57.6"/>
+          <path id="ovm-m3-score-value-4" class="st35" d="M1256.5,241.6h12.6"/>
+        </g>
+        <g id="ovm-m3-classification-to-graph">
+          <path id="ovm-m3-classification-to-graph-stem" class="st36" d="M1333,221.8h20.7"/>
+          <polygon id="ovm-m3-classification-to-graph-tip" class="st351" points="1352.8 218.56 1358.2 221.8 1352.8 225.04 1352.8 218.56"/>
+        </g>
+        <g id="ovm-m3-label-context">
+          <rect id="ovm-m3-context-frame" class="st339" x="1359.1" y="190.3" width="86.4" height="63" rx="4.5" ry="4.5"/>
+          <path id="ovm-m3-segment-lower" class="st48" d="M1368.1,243.4c13.5-6.3,13.5-18,28.8-18,4.5-.9,7.2-2.7,10.8-6.3"/>
+          <path id="ovm-m3-segment-detail-lower" class="st90" d="M1368.1,243.4c13.5-6.3,13.5-18,28.8-18,4.5-.9,7.2-2.7,10.8-6.3"/>
+          <path id="ovm-m3-segment-upper" class="st44" d="M1407.7,219.1c6.3-8.1,9.9-13.5,24.3-19.8M1414,211.9c3.6-4.5-.9-9-2.7-12.6"/>
+          <path id="ovm-m3-segment-detail-upper" class="st90" d="M1407.7,219.1c6.3-8.1,9.9-13.5,24.3-19.8M1414,211.9c3.6-4.5-.9-9-2.7-12.6"/>
+          <path id="ovm-m3-segment-lateral" class="st100" d="M1407.7,219.1c4.5,2.7,11.7,10.8,22.5,9.9M1424.8,229c3.6,5.4,6.3,9,11.7,12.6"/>
+          <path id="ovm-m3-segment-detail-lateral" class="st90" d="M1407.7,219.1c4.5,2.7,11.7,10.8,22.5,9.9M1424.8,229c3.6,5.4,6.3,9,11.7,12.6"/>
+          <rect id="ovm-m3-local-roi" class="st149" x="1392.4" y="209.2" width="27" height="27" rx="2.7" ry="2.7"/>
+          <circle id="ovm-m3-context-anchor-0" class="st334" cx="1396.9" cy="225.4" r="2.74"/>
+          <circle id="ovm-m3-context-anchor-1" class="st334" cx="1416.7" cy="208.3" r="2.75"/>
+          <circle id="ovm-m3-context-anchor-2" class="st334" cx="1423.9" cy="228.1" r="2.75"/>
+          <circle id="ovm-m3-label-target" class="st330" cx="1407.7" cy="219.1" r="3.06"/>
+        </g>
+      </g>
+      <text id="baseline-m3-detail" class="st223" transform="translate(1229.9609 279)"><tspan x="0" y="0">GraphSAGE · local VLM review</tspan></text>
+      <g id="baseline-m3-output">
+        <rect id="baseline-m3-output-frame" class="st284" x="1191" y="290" width="302" height="21" rx="7" ry="7"/>
+        <text id="baseline-m3-output-label" class="st236" transform="translate(1262.9305 305.532)"><tspan x="0" y="0">Versioned segment labels</tspan></text>
+      </g>
+    </g>
+    <g id="baseline-to-s0">
+      <line id="baseline-to-s0-shaft" class="st43" x1="216" y1="219" x2="230" y2="219"/>
+      <polygon id="baseline-to-s0-tip" class="st325" points="239 219 229 223.7 229 214.3 239 219"/>
+    </g>
+    <g id="baseline-to-m1">
+      <line id="baseline-to-m1-shaft" class="st43" x1="506" y1="219" x2="520" y2="219"/>
+      <polygon id="baseline-to-m1-tip" class="st325" points="529 219 519 223.7 519 214.3 529 219"/>
+    </g>
+    <g id="baseline-to-m2">
+      <line id="baseline-to-m2-shaft" class="st43" x1="799" y1="219" x2="813" y2="219"/>
+      <polygon id="baseline-to-m2-tip" class="st325" points="822 219 812 223.7 812 214.3 822 219"/>
+    </g>
+    <g id="baseline-to-m3">
+      <line id="baseline-to-m3-shaft" class="st43" x1="1156" y1="219" x2="1170" y2="219"/>
+      <polygon id="baseline-to-m3-tip" class="st325" points="1179 219 1169 223.7 1169 214.3 1179 219"/>
+    </g>
+  </g>
+  <g id="panel-b" inkscape:groupmode="layer" inkscape:label="(b) M4 anatomical audit and central reasoning">
+    <rect id="panel-b-frame" class="st260" x="17" y="360" width="1502" height="647" rx="13" ry="13"/>
+    <text id="m4-overview-heading" class="st233" transform="translate(34 396)"><tspan x="0" y="0">(b) M4 · Anatomical audit and central reasoning</tspan></text>
+    <g id="m4-audit-ingress">
+      <g id="case-state">
+        <rect id="case-state-frame" class="st272" x="33" y="422" width="265" height="124" rx="10" ry="10"/>
+        <g id="case-state-data-icon">
+          <rect id="case-state-data-icon-back" class="st323" x="53.65" y="462" width="31.62" height="36.27" rx="2.79" ry="2.79"/>
+          <rect id="case-state-data-icon-front" class="st324" x="49" y="467.58" width="31.62" height="36.27" rx="2.79" ry="2.79"/>
+          <line id="case-state-data-icon-row-0" class="st77" x1="53.65" y1="476.88" x2="75.04" y2="476.88"/>
+          <line id="case-state-data-icon-row-1" class="st77" x1="53.65" y1="484.32" x2="75.04" y2="484.32"/>
+          <line id="case-state-data-icon-row-2" class="st77" x1="53.65" y1="491.76" x2="75.04" y2="491.76"/>
+          <line id="case-state-data-icon-column" class="st76" x1="62.02" y1="471.3" x2="62.02" y2="498.27"/>
+        </g>
+        <text id="case-state-heading" class="st246" transform="translate(49 451)"><tspan x="0" y="0">Versioned case files</tspan></text>
+        <text id="case-state-evidence-one" class="st245" transform="translate(96 478)"><tspan class="st349" x="0" y="0">Aligned TOF · P</tspan><tspan class="st343" x="114.7" y="0">₀</tspan><tspan class="st349" x="120.08" y="0" xml:space="preserve"> · mask</tspan></text>
+        <text id="case-state-evidence-two" class="st223" transform="translate(96 503)"><tspan x="0" y="0">Centerlines · tables · labels</tspan></text>
+      </g>
+      <g id="whole-graph-anatomy-expert">
+        <rect id="whole-graph-anatomy-expert-frame" class="st257" x="323" y="422" width="366" height="124" rx="10" ry="10"/>
+        <g id="audit-m4-anatomy-expert-avatar">
+          <circle id="audit-m4ae-medallion" class="st205" cx="363" cy="467" r="26"/>
+          <path id="audit-m4ae-medallion-lower" class="st367" d="M338.7,475.48c6.22,7.91,14.7,10.17,24.3,10.17,9.04,0,18.65-3.39,24.3-10.74-4.94,13.48-19.88,20.41-33.36,15.46-6.98-2.56-12.53-7.98-15.25-14.9Z"/>
+          <path id="audit-m4ae-coat" class="st174" d="M346.61,486.78c1.7-6.22,7.91-10.17,13.57-10.74h5.65c6.78.57,11.87,5.09,13.57,10.74-9.55,7.76-23.23,7.76-32.78,0Z"/>
+          <path id="audit-m4ae-shirt" class="st341" d="M356.78,477.74h12.43l-1.13,14.7c-3.36.67-6.82.67-10.17,0l-1.13-14.7Z"/>
+          <path id="audit-m4ae-neck" class="st316" d="M359.04,471.52h8.48l.57,5.65c-1.13,2.26-2.83,3.96-5.09,3.96s-3.96-1.7-5.09-3.96l1.13-5.65Z"/>
+          <path id="audit-m4ae-lapel-left" class="st166" d="M358.48,476.61l-3.96,1.7-2.26,5.09,2.83-.57,2.26,2.26-1.13,1.7,4.52,5.65h1.13l-2.83-10.17-.57-5.65Z"/>
+          <path id="audit-m4ae-lapel-right" class="st166" d="M368.09,476.61l3.96,1.7,2.26,5.09-2.83-.57-2.26,2.26,1.13,1.7-5.09,5.65h-1.13l2.83-10.17,1.13-5.65Z"/>
+          <path id="audit-m4ae-face-shape" class="st159" d="M352.26,457.39c1.13-5.65,5.09-7.91,10.74-7.91,7.35-.57,10.74,4.52,11.3,11.87l-1.7,6.78c-.57,6.22-4.52,9.61-9.04,10.17-5.09-.57-8.48-3.39-10.17-8.48l-1.13-12.43Z"/>
+          <path id="audit-m4ae-left-ear" class="st151" d="M353.96,465.3c-3.39-2.26-3.96.57-3.39,2.83.57,1.7,1.13,3.39,3.39,2.83"/>
+          <path id="audit-m4ae-right-ear" class="st151" d="M373.17,465.3c2.83-1.7,3.96,0,2.83,2.83-.57,2.26-1.7,3.39-3.39,3.39"/>
+          <path id="audit-m4ae-hair-shape" class="st165" d="M352.83,467.57c-1.7-2.26-1.7-5.09-2.26-7.91-1.13-5.09,0-8.48,2.83-10.74,4.52-3.96,13-3.96,17.52-.57,3.96,2.26,5.65,6.22,5.09,11.3-.57,3.39-1.7,6.22-2.83,8.48l-.57-8.48c-2.83-.57-5.09-2.83-6.22-5.09-3.39,2.83-8.48,3.96-11.87,3.96v7.91l-1.7,1.13Z"/>
+          <path id="audit-m4ae-hair-highlight" class="st99" d="M352.83,455.13c2.83-4.52,8.48-6.78,14.7-5.09-2.83,3.39-8.48,4.52-12.43,3.96"/>
+          <path id="audit-m4ae-hair-temple" class="st93" d="M369.78,452.87c2.26,2.26,3.96,3.96,3.96,6.78M352.26,459.09l1.13,4.52"/>
+          <path id="audit-m4ae-brow-left" class="st114" d="M356.22,463.04c1.51-1.13,3.01-1.13,4.52,0"/>
+          <path id="audit-m4ae-brow-right" class="st114" d="M365.83,463.04c1.51-1.13,3.01-1.13,4.52,0"/>
+          <circle id="audit-m4ae-eye-left" class="st368" cx="358.76" cy="465.47" r=".99"/>
+          <circle id="audit-m4ae-eye-right" class="st368" cx="367.8" cy="465.47" r=".99"/>
+          <path id="audit-m4ae-laugh-lines" class="st11" d="M355.65,467.57l1.13.85M369.78,468.41l1.13-.85"/>
+          <path id="audit-m4ae-nose" class="st66" d="M363,465.59l-.96,3.96,1.98.17"/>
+          <path id="audit-m4ae-mouth" class="st94" d="M360.57,472.09c1.66,1.32,3.54,1.28,5.65-.11"/>
+          <path id="audit-m4ae-badge-lanyard" class="st52" d="M355.37,479.43l.85,2.83"/>
+          <rect id="audit-m4ae-badge" class="st319" x="350.57" y="481.7" width="9.04" height="7.91" rx="1.13" ry="1.13"/>
+          <path id="audit-m4ae-badge-vessels" class="st123" d="M354.97,487.91v-2.71l-2.03-1.64M354.97,485.2l2.37-1.64M354.97,487.23l2.49-1.02"/>
+        </g>
+        <text id="whole-graph-anatomy-heading" class="st220" transform="translate(400 453)"><tspan x="0" y="0">M4 · Anatomy Expert</tspan></text>
+        <text id="whole-graph-model-caption" class="st223" transform="translate(400 480)"><tspan x="0" y="0">Specialist LLM · vascular anatomy</tspan></text>
+        <text id="whole-graph-comparison-caption" class="st223" transform="translate(400 505)"><tspan x="0" y="0">Compare labels with connectivity</tspan></text>
+      </g>
+      <g id="m4-question-list">
+        <rect id="m4-question-list-frame" class="st261" x="715" y="422" width="242" height="124" rx="10" ry="10"/>
+        <g id="m4-question-list-icon">
+          <rect id="m4-question-list-icon-sheet" class="st347" x="731" y="468" width="41.5" height="46.48" rx="4.98" ry="4.98"/>
+          <circle id="m4-question-list-icon-status-0" class="st348" cx="740.96" cy="479.62" r="1.91"/>
+          <line id="m4-question-list-icon-row-0" class="st16" x1="747.6" y1="479.62" x2="767.52" y2="479.62"/>
+          <circle id="m4-question-list-icon-status-1" class="st348" cx="740.96" cy="490.41" r="1.91"/>
+          <line id="m4-question-list-icon-row-1" class="st16" x1="747.6" y1="490.41" x2="763.37" y2="490.41"/>
+          <circle id="m4-question-list-icon-status-2" class="st348" cx="740.96" cy="501.2" r="1.91"/>
+          <line id="m4-question-list-icon-row-2" class="st16" x1="747.6" y1="501.2" x2="765.86" y2="501.2"/>
+        </g>
+        <text id="m4-question-list-label" class="st226" transform="translate(731 452)"><tspan x="0" y="0">Question list</tspan></text>
+        <text id="m4-question-exemplar" class="st215" transform="translate(783 485)"><tspan x="0" y="0">Unexpected connection?</tspan></text>
+        <text id="m4-question-fields" class="st228" transform="translate(783 508)"><tspan x="0" y="0">ROI · IDs · question</tspan></text>
+      </g>
+      <g id="m4-central-agent">
+        <rect id="m4-central-agent-frame" class="st279" x="981" y="422" width="524" height="124" rx="10" ry="10"/>
+        <g id="central-m4-central-reasoning-avatar">
+          <circle id="central-m4cra-medallion" class="st317" cx="1023" cy="467" r="26"/>
+          <path id="central-m4cra-medallion-lower" class="st353" d="M998.7,474.91c6.22,7.35,15.26,10.74,24.3,10.74,10.74,0,18.65-3.96,24.3-11.3-4.94,13.48-19.88,20.41-33.36,15.46-6.98-2.56-12.53-7.98-15.25-14.9Z"/>
+          <circle id="central-m4cra-routing-ring" class="st81" cx="1022.72" cy="467" r="17.52"/>
+          <path id="central-m4cra-incoming" class="st101" d="M1008.87,467h6.78"/>
+          <path id="central-m4cra-upper-route" class="st24" d="M1025.26,462.48l4.63-6.16h5.82"/>
+          <path id="central-m4cra-middle-route" class="st106" d="M1027.8,467h9.33"/>
+          <path id="central-m4cra-lower-route" class="st24" d="M1025.26,471.52l4.63,6.16h5.82"/>
+          <rect id="central-m4cra-queue-card-shadow" class="st364" x="1003.44" y="462.48" width="7.91" height="10.17" rx="1.47" ry="1.47"/>
+          <rect id="central-m4cra-queue-card" class="st318" x="1001.8" y="460.78" width="7.91" height="10.17" rx="1.47" ry="1.47"/>
+          <path id="central-m4cra-queue-lines" class="st53" d="M1003.78,463.61h3.96M1003.78,465.87h3.96M1003.78,468.13h2.26"/>
+          <path id="central-m4cra-hub-outline" class="st164" d="M1022.15,458.8l8.08,8.2-8.08,8.2-8.08-8.2,8.08-8.2Z"/>
+          <path id="central-m4cra-hub-star" class="st315" d="M1022.15,462.25l1.24,3.45,3.45,1.3-3.45,1.3-1.24,3.45-1.3-3.45-3.45-1.3,3.45-1.3,1.3-3.45Z"/>
+          <circle id="central-m4cra-top-node" class="st204" cx="1038.26" cy="456.32" r="3.05"/>
+          <circle id="central-m4cra-middle-node" class="st203" cx="1039.96" cy="467" r="3.05"/>
+          <circle id="central-m4cra-bottom-node" class="st206" cx="1038.26" cy="477.68" r="3.05"/>
+        </g>
+        <text id="m4-central-agent-label" class="st246" transform="translate(1060 453)"><tspan x="0" y="0">Central Reasoning Agent</tspan></text>
+        <text id="m4-central-agent-task" class="st234" transform="translate(1060 480)"><tspan x="0" y="0">Prepare each request and wait for its reply</tspan></text>
+        <text id="m4-central-agent-order" class="st237" transform="translate(1060 507)"><tspan x="0" y="0">Review order M3 → M2 → M1</tspan></text>
+      </g>
+      <g id="state-to-anatomy-expert">
+        <line id="state-to-anatomy-expert-shaft" class="st129" x1="298" y1="482" x2="314" y2="482"/>
+        <polygon id="state-to-anatomy-expert-tip" class="st358" points="323 482 313 486.7 313 477.3 323 482"/>
+      </g>
+      <g id="anatomy-expert-to-question-list">
+        <line id="anatomy-expert-to-question-list-shaft" class="st129" x1="689" y1="482" x2="706" y2="482"/>
+        <polygon id="anatomy-expert-to-question-list-tip" class="st358" points="715 482 705 486.7 705 477.3 715 482"/>
+      </g>
+      <g id="question-list-to-central">
+        <line id="question-list-to-central-shaft" class="st129" x1="957" y1="482" x2="972" y2="482"/>
+        <polygon id="question-list-to-central-tip" class="st358" points="981 482 971 486.7 971 477.3 981 482"/>
+      </g>
+    </g>
+    <g id="specialist-review-sequence">
+      <g id="central-review-m3">
+        <rect id="central-review-m3-frame" class="st273" x="33" y="612" width="329" height="176" rx="10" ry="10"/>
+        <g id="review-m3-m3-anatomy-expert-avatar">
+          <circle id="review-m3-m3ae-disk" class="st306" cx="69" cy="646" r="22"/>
+          <path id="review-m3-m3ae-disk-shade" class="st352" d="M48.91,650.3c4.3,7.65,11.96,11.96,20.57,12.43,7.17,0,12.91-1.91,17.7-4.78-7.04,9.58-20.5,11.65-30.09,4.61-4.09-3-6.98-7.35-8.18-12.26Z"/>
+          <g id="review-m3-m3ae-hair-back">
+            <path id="review-m3-m3ae-bun" class="st307" d="M61.35,636.43c-3.83,0-4.78-2.39-4.3-5.26s2.87-4.06,5.26-3.35c2.87.48,4.3,2.39,3.35,5.26-.48,2.39-1.91,3.83-4.3,3.35Z"/>
+            <path id="review-m3-m3ae-bun-glint" class="st19" d="M58.96,631.65c.48-1.67,1.91-2.39,3.35-2.15"/>
+            <path id="review-m3-m3ae-hair-silhouette" class="st202" d="M59.43,643.61c-.48-6.7,2.39-11.48,8.61-12.43s11,2.39,11.96,7.65c1.43,5.26-1.43,9.09-.48,12.91.48,2.39,1.91,3.35,1.91,4.3-3.35,1.43-7.17,0-9.09-1.91l-7.17-.96c-1.91,1.91-5.74,3.35-8.13,1.43,1.91-1.91,2.87-4.78,2.39-11Z"/>
+          </g>
+          <path id="review-m3-m3ae-coat" class="st199" d="M55.61,662.74c1.43-5.26,5.74-7.17,10.04-8.61l6.7-.48c4.78.96,8.61,3.83,10.52,8.61-7.81,6.63-19.22,6.83-27.26.48Z"/>
+          <path id="review-m3-m3ae-blouse" class="st366" d="M63.26,655.09h11l-1.91,11.96c-1.91.48-4.78.48-6.7,0l-2.39-11.96Z"/>
+          <path id="review-m3-m3ae-neck" class="st194" d="M65.65,649.35h6.7v5.74c-.96,1.43-2.39,2.87-3.35,2.87-1.43,0-2.87-1.43-3.35-2.87v-5.74Z"/>
+          <path id="review-m3-m3ae-lapel-left" class="st192" d="M65.17,654.13l-3.35,1.43-1.43,4.3,2.39-.48,1.91,2.39-.96.48,3.83,4.78h.48l-2.87-12.91h0Z"/>
+          <path id="review-m3-m3ae-lapel-right" class="st192" d="M72.83,654.13l3.35,1.43,1.43,3.83h-2.39l-1.43,2.39.96.48-4.3,4.78h-.48l2.87-12.91h0Z"/>
+          <path id="review-m3-m3ae-ear" class="st308" d="M75.7,643.13c2.39-1.67,3.58,0,2.87,2.15-.23,1.43-1.43,2.15-2.87,2.15v-4.3h0Z"/>
+          <path id="review-m3-m3ae-face" class="st169" d="M61.83,641.22c0-3.83,2.87-6.22,7.65-6.7,4.3,0,7.41,2.87,7.41,7.17l-.48,6.22c-.71,3.83-4.06,6.22-6.93,6.22-3.35,0-6.7-2.87-7.41-6.22l-.23-6.7h0Z"/>
+          <path id="review-m3-m3ae-swept-hair" class="st182" d="M60.63,644.57c-1.67-2.87-1.67-6.22.23-9.57,2.39-3.35,7.17-4.78,11.48-3.35,5.5,1.43,8.13,5.26,6.7,11.48-2.87-.96-5.02-2.87-6.45-5.74l-1.19-2.15c-3.1,4.06-6.93,5.74-9.32,6.7v4.06l-1.43-1.43h0Z"/>
+          <path id="review-m3-m3ae-hair-glint" class="st28" d="M61.83,637.87c1.91-3.35,4.78-4.3,7.65-4.3M72.83,633.57c2.87.96,4.78,3.35,4.78,5.74"/>
+          <path id="review-m3-m3ae-brow-left" class="st143" d="M63.97,642.65c.71-.48,1.77-.58,2.63-.29"/>
+          <path id="review-m3-m3ae-brow-right" class="st143" d="M70.91,642.36c.86-.33,1.72-.19,2.49.19"/>
+          <ellipse id="review-m3-m3ae-eye-left" class="st361" cx="65.46" cy="644.85" rx=".77" ry=".96"/>
+          <ellipse id="review-m3-m3ae-eye-right" class="st361" cx="71.97" cy="644.85" rx=".77" ry=".96"/>
+          <path id="review-m3-m3ae-nose" class="st45" d="M68.67,645.04l-.62,2.63,1.15.38"/>
+          <path id="review-m3-m3ae-smile" class="st37" d="M67.32,649.83c.96.71,2.63.71,3.58-.19"/>
+          <circle id="review-m3-m3ae-earring" class="st309" cx="77.37" cy="647.43" r="1.03"/>
+          <g id="review-m3-m3ae-atlas-badge">
+            <rect id="review-m3-m3ae-badge-frame" class="st370" x="72.79" y="655.39" width="9.57" height="8.61" rx="1.58" ry="1.58" transform="translate(-586.49 644.7) rotate(-82)"/>
+            <path id="review-m3-m3ae-vessel-main" class="st6" d="M76.66,662.7c.3-2.13,1.15-2.98,1.62-4.6l.16-1.18"/>
+            <path id="review-m3-m3ae-vessel-left" class="st8" d="M77.84,659.49c-1.39-.43-1.72-1.45-2.07-2.46"/>
+            <path id="review-m3-m3ae-vessel-right" class="st8" d="M77.17,660.84c1.6-.02,2.43-.77,3.16-1.82"/>
+          </g>
+        </g>
+        <text id="central-review-m3-title" class="st243" transform="translate(102 643)"><tspan x="0" y="0">1 · M3 Label Expert</tspan></text>
+        <line id="central-review-m3-header-rule" class="st140" x1="102" y1="654" x2="349" y2="654"/>
+        <text id="central-review-m3-input-one" class="st229" transform="translate(49 692)"><tspan x="0" y="0">ROI · description</tspan></text>
+        <text id="central-review-m3-input-two" class="st234" transform="translate(49 719)"><tspan x="0" y="0">Relative high-confidence anchors</tspan></text>
+        <g id="central-review-m3-repair">
+          <rect id="central-review-m3-repair-frame" class="st269" x="46" y="741" width="143" height="32" rx="7" ry="7"/>
+          <text id="central-review-m3-repair-label" class="st219" transform="translate(66.38 762.61)"><tspan x="0" y="0">Label updated</tspan></text>
+        </g>
+        <g id="central-review-m3-clear">
+          <rect id="central-review-m3-clear-frame" class="st258" x="206" y="741" width="143" height="32" rx="7" ry="7"/>
+          <text id="central-review-m3-clear-label" class="st221" transform="translate(239.22 762.61)"><tspan x="0" y="0">Labels OK</tspan></text>
+        </g>
+      </g>
+      <g id="central-review-m2">
+        <rect id="central-review-m2-frame" class="st262" x="394" y="612" width="346" height="176" rx="10" ry="10"/>
+        <g id="review-m2-m2-topology-avatar">
+          <circle id="review-m2-m2-avatar-background" class="st305" cx="430" cy="646" r="22" transform="translate(-6.57 4.42) rotate(-.58)"/>
+          <path id="review-m2-m2-avatar-background-shade" class="st354" d="M411.83,649.83c3.83,8.13,11,12.43,21.04,12.43,5.74,0,10.52-1.43,14.83-4.3-8.27,8.54-21.9,8.77-30.43.5-2.48-2.4-4.34-5.36-5.43-8.63Z"/>
+          <path id="review-m2-m2-avatar-jacket" class="st176" d="M415.17,661.3c1.43-4.3,5.74-7.17,11-8.13h7.17c5.74.96,10.04,3.83,11.48,8.13-8.3,7.9-21.35,7.9-29.65,0Z"/>
+          <path id="review-m2-m2-avatar-neck" class="st292" d="M426.65,649.35h6.7v5.26c0,1.91-1.43,3.35-3.35,3.35s-3.35-1.43-3.35-3.35v-5.26Z"/>
+          <path id="review-m2-m2-avatar-shirt" class="st322" d="M424.98,654.13l5.03,2.87,5.03-2.87-2.16,11h-5.74l-2.16-11Z"/>
+          <path id="review-m2-m2-avatar-left-lapel" class="st197" d="M426.08,653.65l-4.21,1.91.48,5.5,3.35-1.2,2.39,6.03,1.43.24-3.44-12.48h0Z"/>
+          <path id="review-m2-m2-avatar-right-lapel" class="st197" d="M433.92,653.65l4.21,1.91-.96,5.5-2.87-1.2-2.39,6.03-1.91.24,3.92-12.48h0Z"/>
+          <path id="review-m2-m2-avatar-ear-left" class="st304" d="M422.25,642.65c-2.05-.96-2.72,1.43-1.63,3.39.43.82,1.24,1.1,2.2.96l-.57-4.35Z"/>
+          <path id="review-m2-m2-avatar-ear-right" class="st304" d="M437.75,642.65c2.06-.96,2.73,1.43,1.63,3.39-.43.82-1.24,1.1-2.2.96,0,0,.57-4.35.57-4.35Z"/>
+          <path id="review-m2-m2-avatar-face" class="st291" d="M422.35,638.35c.38-4.3,3.69-6.7,7.65-6.7,4.64,0,7.5,3.35,7.65,7.17l-.38,6.46c-.29,4.69-3.16,7.42-7.27,7.42s-6.98-2.73-7.27-7.42l-.38-6.94h0Z"/>
+          <path id="review-m2-m2-avatar-hair" class="st179" d="M421.87,643.13c-1.82-2.53-2.05-7.12-.48-10.14,2.2-4.25,5.55-4.69,8.61-4.69,4.3,0,7.65,1.91,8.61,5.55.91,2.92.15,5.31-.81,8.51l-.67-5.26c-3.11-.1-6.27-1.72-8.13-3.11-1.1,1.97-3.02,3.73-6.22,4.07,0,0-.91,5.07-.91,5.07Z"/>
+          <path id="review-m2-m2-avatar-side-part" class="st116" d="M422.59,635.62c2.49-.24,5.12-2.3,6.31-4.35,2.1,1.86,4.64,2.43,7.17,2.82"/>
+          <path id="review-m2-m2-avatar-brows" class="st41" d="M424.64,639.78l2.53-.29M432.83,639.5l2.53.29"/>
+          <rect id="review-m2-m2-avatar-left-lens" class="st301" x="422.73" y="640.83" width="6.08" height="4.64" rx="1.72" ry="1.72"/>
+          <rect id="review-m2-m2-avatar-right-lens" class="st301" x="431.2" y="640.83" width="6.07" height="4.64" rx="1.72" ry="1.72"/>
+          <path id="review-m2-m2-avatar-glasses-bridge" class="st21" d="M428.95,642.84c.57-.53,1.53-.53,2.1,0"/>
+          <circle id="review-m2-m2-avatar-eye-left" class="st360" cx="425.94" cy="643.23" r=".6"/>
+          <circle id="review-m2-m2-avatar-eye-right" class="st360" cx="434.07" cy="643.23" r=".6"/>
+          <path id="review-m2-m2-avatar-nose" class="st125" d="M430,644.43l-.67,2.05h1.34"/>
+          <path id="review-m2-m2-avatar-mouth" class="st127" d="M428.04,648.68c1.3.77,2.62.77,3.92,0"/>
+          <circle id="review-m2-m2-avatar-topology-badge" class="st303" cx="442.05" cy="657.19" r="6.26"/>
+          <path id="review-m2-m2-avatar-graph-branches" class="st62" d="M438.7,659.2l2.92-1.77.52-3.73M441.63,657.43l3.77,2.1"/>
+          <circle id="review-m2-m2-avatar-graph-root" class="st302" cx="441.63" cy="657.43" r="1.34"/>
+          <circle id="review-m2-m2-avatar-graph-leaf-a" class="st300" cx="438.7" cy="659.2" r="1.05"/>
+          <circle id="review-m2-m2-avatar-graph-leaf-b" class="st300" cx="442.15" cy="653.7" r="1.05"/>
+          <circle id="review-m2-m2-avatar-graph-leaf-c" class="st300" cx="445.4" cy="659.54" r="1.05"/>
+        </g>
+        <text id="central-review-m2-title" class="st210" transform="translate(463 643)"><tspan x="0" y="0">2 · M2 Topology Expert</tspan></text>
+        <line id="central-review-m2-header-rule" class="st115" x1="463" y1="654" x2="727" y2="654"/>
+        <text id="central-review-m2-input-one" class="st229" transform="translate(410 692)"><tspan x="0" y="0">ROI · vessel-segment IDs</tspan></text>
+        <text id="central-review-m2-input-two" class="st234" transform="translate(410 719)"><tspan x="0" y="0">Mask · centerlines · TOF</tspan></text>
+        <g id="central-review-m2-repair">
+          <rect id="central-review-m2-repair-frame" class="st269" x="407" y="741" width="151.5" height="32" rx="7" ry="7"/>
+          <text id="central-review-m2-repair-label" class="st219" transform="translate(427.37 762.61)"><tspan x="0" y="0">Topology defect</tspan></text>
+        </g>
+        <g id="central-review-m2-clear">
+          <rect id="central-review-m2-clear-frame" class="st258" x="575.5" y="741" width="151.5" height="32" rx="7" ry="7"/>
+          <text id="central-review-m2-clear-label" class="st221" transform="translate(604.1 762.61)"><tspan x="0" y="0">Topology OK</tspan></text>
+        </g>
+      </g>
+      <g id="central-review-m1">
+        <rect id="central-review-m1-frame" class="st274" x="772" y="612" width="349" height="176" rx="10" ry="10"/>
+        <g id="review-m1-m1-image-expert-avatar" inkscape:label="Image Expert avatar with magnifying glass">
+          <circle id="review-m1-m1ie-medallion" class="st207" cx="808" cy="646" r="22"/>
+          <path id="review-m1-m1ie-coat" class="st181" d="M799.57,661.91v-2.81c.31-1.87,2.03-3.12,5.15-3.74l4.21-1.87,6.55.47,4.21,2.34c1.87,1.25,2.96,2.96,3.28,5.15-3.74,3.74-8.74,5.62-14.98,5.62-3.43,0-6.24-.62-8.43-1.87v-3.28Z"/>
+          <path id="review-m1-m1ie-shirt" class="st188" d="M806.6,655.36l2.81,8.89,3.28,1.87,3.28-9.83-3.74-1.87-5.62.94Z"/>
+          <path id="review-m1-m1ie-tie" class="st191" d="M809.87,657.23h3.28l-.47,2.34.94,4.68-2.34,1.4-1.4-2.34.94-3.74-.94-2.34Z"/>
+          <path id="review-m1-m1ie-left-lapel" class="st162" d="M805.19,655.83l2.81,1.4,2.34,7.02-5.62-3.28,1.4-2.34-2.34-.94,1.4-1.87Z"/>
+          <path id="review-m1-m1ie-right-lapel" class="st162" d="M816.43,655.83l2.34,2.34-2.34.94.94,1.87-4.68,4.68,1.4-8.43,2.34-1.4Z"/>
+          <path id="review-m1-m1ie-neck" class="st161" d="M808.47,652.09h6.09v3.28c-1.56,1.56-3.43,1.56-5.62,0l-.47-3.28Z"/>
+          <path id="review-m1-m1ie-face" class="st184" d="M802.38,640.85c.62-2.18,2.81-3.28,6.55-3.28l6.09.94c2.81,1.56,4.21,4.06,4.21,7.49v1.87c.62,0,.94.62.94,1.87-.31,1.56-1.25,2.34-2.81,2.34-1.87,2.5-4.21,3.43-7.02,2.81-3.43-.31-5.77-1.72-7.02-4.21-.94-1.56-1.25-4.84-.94-9.83Z"/>
+          <path id="review-m1-m1ie-hair" class="st175" d="M801.91,642.26c.94-2.18,2.81-3.28,5.62-3.28h9.36c1.87.94,2.65,3.28,2.34,7.02l-1.4.47-1.4-3.74h-3.28l-2.34-1.87-2.34,1.87-3.28.94-2.34,2.81-.94-1.87v-2.34Z"/>
+          <path id="review-m1-m1ie-left-brow" class="st23" d="M805.19,644.6c.94-.62,2.03-.78,3.28-.47"/>
+          <path id="review-m1-m1ie-right-brow" class="st23" d="M811.74,644.6c1.25-.62,2.34-.62,3.28,0"/>
+          <circle id="review-m1-m1ie-left-eye" class="st256" cx="807.06" cy="646.33" r=".8"/>
+          <circle id="review-m1-m1ie-right-eye" class="st256" cx="813.34" cy="646.33" r=".8"/>
+          <path id="review-m1-m1ie-nose" class="st111" d="M809.87,646.47l-.94,2.34c.31.31.78.39,1.4.23"/>
+          <path id="review-m1-m1ie-smile" class="st56" d="M808.94,651.15c1.25.94,2.65.78,4.21-.47"/>
+          <path id="review-m1-m1ie-hat-crown" class="st200" d="M800.98,637.57l1.87-4.68c1.25-2.5,3.43-3.74,6.55-3.74,1.25.62,2.34.78,3.28.47,2.18-.31,3.9.78,5.15,3.28l1.87,5.15-18.72-.47Z"/>
+          <path id="review-m1-m1ie-hat-panel" class="st13" d="M807.06,637.11l1.4-3.74c.62-1.56,1.4-2.65,2.34-3.28l2.34.47c.94.94,1.72,3.12,2.34,6.55"/>
+          <path id="review-m1-m1ie-hat-band" class="st355" d="M801.91,635.7c4.99,1.25,10.61,1.25,16.85,0l.94,2.34c-5.3,1.56-11.55,1.56-18.72,0l.94-2.34Z"/>
+          <path id="review-m1-m1ie-hat-brim" class="st189" d="M796.77,639.45c1.87-1.87,5.15-2.5,9.83-1.87l7.96.47c3.74-.31,6.55.47,8.43,2.34.62,1.25-.16,1.87-2.34,1.87l-6.09-.94c-4.68-.94-9.05-.78-13.11.47-2.18.62-3.74.31-4.68-.94v-1.4Z"/>
+          <path id="review-m1-m1ie-hat-brim-light" class="st145" d="M798.64,639.91c2.5-1.25,6.24-1.56,11.23-.94,3.74.62,6.87.94,9.36.94"/>
+          <path id="review-m1-m1ie-arm" class="st185" d="M799.11,658.64c-1.25-1.25-2.65-1.25-4.21,0l1.87,4.68c.94,1.56,2.65,2.34,5.15,2.34l1.87-3.28-4.68-3.74Z"/>
+          <path id="review-m1-m1ie-magnifier-handle" class="st172" d="M794.89,653.02l-3.28,5.62c-.31.94,0,1.64.94,2.11s1.64.23,2.11-.7l3.28-6.09-3.04-.94Z"/>
+          <circle id="review-m1-m1ie-magnifier-ring" class="st208" cx="798.4" cy="647.87" r="6.32"/>
+          <circle id="review-m1-m1ie-magnifier-lens" class="st365" cx="798.4" cy="647.87" r="4.73"/>
+          <path id="review-m1-m1ie-lens-glint" class="st1" d="M795.36,647.87c0-1.72.94-2.75,2.81-3.09"/>
+          <path id="review-m1-m1ie-hand" class="st167" d="M795.83,657c-.62-1.09-1.25-1.33-1.87-.7l-1.4,2.34c-.31.94,0,1.72.94,2.34s1.87.47,2.81-.47l.94-1.87c.31-.62.16-1.09-.47-1.4l-.94-.23Z"/>
+        </g>
+        <text id="central-review-m1-title" class="st217" transform="translate(841 643)"><tspan x="0" y="0">3 · M1 Image Expert</tspan></text>
+        <line id="central-review-m1-header-rule" class="st88" x1="841" y1="654" x2="1108" y2="654"/>
+        <text id="central-review-m1-input-one" class="st229" transform="translate(788 692)"><tspan x="0" y="0">Parent mask version · ROI</tspan></text>
+        <text id="central-review-m1-input-two" class="st234" transform="translate(788 719)"><tspan x="0" y="0">Targeted question / expected edit</tspan></text>
+        <g id="central-review-m1-repair">
+          <rect id="central-review-m1-repair-frame" class="st269" x="785" y="741" width="153" height="32" rx="7" ry="7"/>
+          <text id="central-review-m1-repair-label" class="st219" transform="translate(826.44 762.61)"><tspan x="0" y="0">Mask edit</tspan></text>
+        </g>
+        <g id="central-review-m1-clear">
+          <rect id="central-review-m1-clear-frame" class="st258" x="955" y="741" width="153" height="32" rx="7" ry="7"/>
+          <text id="central-review-m1-clear-label" class="st221" transform="translate(996.89 762.61)"><tspan x="0" y="0">Mask OK</tspan></text>
+        </g>
+      </g>
+    </g>
+    <g id="output-native-grid">
+      <rect id="output-native-grid-frame" class="st277" x="1160" y="612" width="345" height="319" rx="10" ry="10"/>
+      <text id="native-output-heading" class="st209" transform="translate(1178 645)"><tspan x="0" y="0">Native-grid output</tspan></text>
+      <text id="native-output-spatial-restore" class="st234" transform="translate(1178 675)"><tspan x="0" y="0">Restore using the S0 spatial record</tspan></text>
+      <g id="overview-label-output-art">
+        <polygon id="ovio-grid-volume-top" class="st253" points="1229 718.6 1248.55 701.35 1452.1 701.35 1433.7 718.6 1229 718.6"/>
+        <polygon id="ovio-grid-volume-side" class="st254" points="1433.7 718.6 1452.1 701.35 1452.1 824.4 1433.7 841.65 1433.7 718.6"/>
+        <g id="ovio-native-grid">
+          <path id="ovio-grid-top-0" class="st120" d="M1262.35,701.35l-18.4,17.25"/>
+          <path id="ovio-grid-top-1" class="st120" d="M1278.45,701.35l-18.4,17.25"/>
+          <path id="ovio-grid-top-2" class="st120" d="M1294.55,701.35l-18.4,17.25"/>
+          <path id="ovio-grid-top-3" class="st120" d="M1310.65,701.35l-18.4,17.25"/>
+          <path id="ovio-grid-top-4" class="st120" d="M1326.75,701.35l-18.4,17.25"/>
+          <path id="ovio-grid-top-5" class="st120" d="M1342.85,701.35l-18.4,17.25"/>
+          <path id="ovio-grid-top-6" class="st120" d="M1358.95,701.35l-18.4,17.25"/>
+          <path id="ovio-grid-top-7" class="st120" d="M1375.05,701.35l-18.4,17.25"/>
+          <path id="ovio-grid-top-8" class="st120" d="M1391.15,701.35l-18.4,17.25"/>
+          <path id="ovio-grid-top-9" class="st120" d="M1407.25,701.35l-18.4,17.25"/>
+          <path id="ovio-grid-top-10" class="st120" d="M1423.35,701.35l-18.4,17.25"/>
+          <path id="ovio-grid-top-11" class="st120" d="M1439.45,701.35l-18.4,17.25"/>
+          <path id="ovio-grid-side-0" class="st120" d="M1452.1,722.05l-18.4,17.25"/>
+          <path id="ovio-grid-side-1" class="st120" d="M1452.1,741.6l-18.4,17.25"/>
+          <path id="ovio-grid-side-2" class="st120" d="M1452.1,761.15l-18.4,17.25"/>
+          <path id="ovio-grid-side-3" class="st120" d="M1452.1,780.7l-18.4,17.25"/>
+          <path id="ovio-grid-side-4" class="st120" d="M1452.1,800.25l-18.4,17.25"/>
+          <path id="ovio-grid-side-5" class="st120" d="M1452.1,819.8l-18.4,17.25"/>
+          <path id="ovio-grid-side-mid" class="st120" d="M1442.9,709.4v123.05"/>
+        </g>
+        <rect id="ovio-label-frame" class="st255" x="1229" y="718.6" width="204.7" height="123.05" rx="3.45" ry="3.45"/>
+        <g id="ovio-arterial-segments">
+          <path id="ovio-label-segment-ica-l" class="st40" d="M1300.3,823.25c1.15-11.5-8.05-18.4-5.75-27.6,2.3-8.05,8.05-14.95,11.5-19.55"/>
+          <path id="ovio-label-segment-ica-r" class="st40" d="M1362.4,823.25c-2.3-10.35,6.9-17.25,4.6-27.6-2.3-8.05-8.05-14.95-11.5-19.55"/>
+          <path id="ovio-label-segment-basilar" class="st124" d="M1332.5,826.7c-1.15-9.2,2.3-19.55,0-28.75"/>
+          <path id="ovio-label-segment-vertebral-l" class="st122" d="M1315.25,830.15c2.3-3.83,8.05-6.13,17.25-6.9"/>
+          <path id="ovio-label-segment-vertebral-r" class="st122" d="M1348.6,830.15c-3.07-3.83-8.43-6.13-16.1-6.9"/>
+          <path id="ovio-label-segment-pca-l" class="st117" d="M1332.5,797.95c-6.13-4.6-12.27-5.75-18.4-3.45s-12.65,3.83-19.55,4.6c-6.9,2.3-14.95.77-24.15-4.6"/>
+          <path id="ovio-label-segment-pca-r" class="st117" d="M1332.5,797.95c6.9-4.6,13.03-5.75,18.4-3.45s11.12,3.83,17.25,4.6c8.43,1.53,16.87-.38,25.3-5.75"/>
+          <path id="ovio-label-segment-pca-l-posterior" class="st17" d="M1281.9,799.1c-4.6,5.37-11.5,8.82-20.7,10.35"/>
+          <path id="ovio-label-segment-pca-r-posterior" class="st17" d="M1383.1,797.95c7.67,5.37,14.57,8.05,20.7,8.05"/>
+          <path id="ovio-label-segment-pcom-l" class="st42" d="M1300.3,783c0,5.37,1.92,9.97,5.75,13.8"/>
+          <path id="ovio-label-segment-pcom-r" class="st42" d="M1362.4,783c0,5.37-1.53,9.97-4.6,13.8"/>
+          <path id="ovio-label-segment-mca-l" class="st12" d="M1306.05,776.1c-9.2-3.07-16.48-3.07-21.85,0s-12.65,5.37-21.85,6.9c-4.6-.77-9.58,1.15-14.95,5.75"/>
+          <path id="ovio-label-segment-mca-r" class="st12" d="M1355.5,776.1c9.2-2.3,16.48-2.68,21.85-1.15,5.37,1.53,12.27,3.45,20.7,5.75,6.13-.77,12.27.77,18.4,4.6"/>
+          <path id="ovio-label-segment-mca-l-upper" class="st51" d="M1281.9,777.25c-1.53-6.13-4.6-11.12-9.2-14.95s-9.2-7.28-13.8-10.35"/>
+          <path id="ovio-label-segment-mca-r-upper" class="st51" d="M1379.65,776.1c3.07-6.13,6.9-11.5,11.5-16.1s8.43-8.43,11.5-11.5"/>
+          <path id="ovio-label-segment-mca-l-lateral" class="st39" d="M1264.65,783c-3.07,4.6-4.98,8.43-5.75,11.5-.77,3.07-3.45,5.75-8.05,8.05"/>
+          <path id="ovio-label-segment-mca-r-lateral" class="st39" d="M1396.9,780.7c4.6,4.6,7.67,8.43,9.2,11.5,1.53,3.07,4.22,4.6,8.05,4.6"/>
+          <path id="ovio-label-segment-mca-l-tip" class="st74" d="M1273.85,763.45c-5.37,0-10.73,1.53-16.1,4.6s-9.2,2.68-11.5-1.15"/>
+          <path id="ovio-label-segment-mca-r-tip" class="st74" d="M1390,762.3c4.6,1.53,9.2,1.53,13.8,0s8.43-.77,11.5,2.3"/>
+          <path id="ovio-label-segment-aca-l" class="st137" d="M1306.05,776.1c3.07-6.9,6.9-9.97,11.5-9.2l9.2,5.75c2.3-3.07,2.68-7.28,1.15-12.65-.77-4.6-1.53-9.58-2.3-14.95,0-6.13-2.3-11.5-6.9-16.1"/>
+          <path id="ovio-label-segment-aca-r" class="st137" d="M1355.5,776.1c-2.3-6.9-5.75-9.97-10.35-9.2l-9.2,5.75c-2.3-3.07-2.68-7.28-1.15-12.65,1.53-4.6,2.68-9.2,3.45-13.8-.77-6.9,2.3-12.65,9.2-17.25"/>
+          <path id="ovio-label-segment-acom" class="st138" d="M1326.75,772.65h9.2"/>
+          <path id="ovio-label-segment-aca-l-superior" class="st113" d="M1326.75,748.5c-5.37-3.07-10.73-3.83-16.1-2.3-5.37.77-9.97-.77-13.8-4.6"/>
+          <path id="ovio-label-segment-aca-r-superior" class="st113" d="M1337.1,747.35c4.6-2.3,9.97-3.07,16.1-2.3,6.13,0,11.12-1.92,14.95-5.75"/>
+        </g>
+        <path id="ovio-output-native-tick" class="st139" d="M1238.2,735.85v-8.05h8.05"/>
+        <path id="ovio-output-native-tick-opposite" class="st139" d="M1415.3,832.45h9.2v-9.2"/>
+      </g>
+      <text id="native-output-caption" class="st213" transform="translate(1246.2939 890)"><tspan x="0" y="0">Labeled vasculature</tspan></text>
+      <text id="native-output-review-log" class="st223" transform="translate(1231.1055 914)"><tspan x="0" y="0">Unresolved findings retained</tspan></text>
+    </g>
+    <g id="review-outcomes">
+      <g id="updated-labels-return">
+        <rect id="updated-labels-return-frame" class="st278" x="33" y="827" width="329" height="104" rx="10" ry="10"/>
+        <g id="updated-label-data">
+          <rect id="updated-label-data-back" class="st251" x="56.65" y="849" width="31.62" height="36.27" rx="2.79" ry="2.79"/>
+          <rect id="updated-label-data-front" class="st250" x="52" y="854.58" width="31.62" height="36.27" rx="2.79" ry="2.79"/>
+          <line id="updated-label-data-row-0" class="st2" x1="56.65" y1="863.88" x2="78.04" y2="863.88"/>
+          <line id="updated-label-data-row-1" class="st2" x1="56.65" y1="871.32" x2="78.04" y2="871.32"/>
+          <line id="updated-label-data-row-2" class="st2" x1="56.65" y1="878.76" x2="78.04" y2="878.76"/>
+          <line id="updated-label-data-column" class="st3" x1="65.02" y1="858.3" x2="65.02" y2="885.27"/>
+        </g>
+        <text id="updated-labels-title" class="st214" transform="translate(102 865)"><tspan x="0" y="0">Local label update</tspan></text>
+        <text id="updated-labels-target" class="st237" transform="translate(102 892)"><tspan x="0" y="0">Return directly to M4 audit</tspan></text>
+      </g>
+      <g id="segmentation-rerun">
+        <rect id="segmentation-rerun-frame" class="st282" x="394" y="827" width="346" height="104" rx="10" ry="10"/>
+        <text id="segmentation-rerun-heading" class="st222" transform="translate(411 858)"><tspan x="0" y="0">Re-run after mask edit</tspan></text>
+        <g id="rerun-m1">
+          <rect id="rerun-m1-frame" class="st285" x="408" y="878" width="69" height="31" rx="7" ry="7"/>
+          <text id="rerun-m1-label" class="st240" transform="translate(430.59 899.11)"><tspan x="0" y="0">M1</tspan></text>
+        </g>
+        <g id="rerun-m2">
+          <rect id="rerun-m2-frame" class="st271" x="490" y="878" width="69" height="31" rx="7" ry="7"/>
+          <text id="rerun-m2-label" class="st230" transform="translate(512.59 899.11)"><tspan x="0" y="0">M2</tspan></text>
+        </g>
+        <g id="rerun-arrow-to-m2">
+          <line id="rerun-arrow-to-m2-shaft" class="st7" x1="477" y1="893.5" x2="481" y2="893.5"/>
+          <polygon id="rerun-arrow-to-m2-tip" class="st249" points="490 893.5 480 898.2 480 888.8 490 893.5"/>
+        </g>
+        <g id="rerun-m3">
+          <rect id="rerun-m3-frame" class="st266" x="572" y="878" width="69" height="31" rx="7" ry="7"/>
+          <text id="rerun-m3-label" class="st241" transform="translate(594.59 899.11)"><tspan x="0" y="0">M3</tspan></text>
+        </g>
+        <g id="rerun-arrow-to-m3">
+          <line id="rerun-arrow-to-m3-shaft" class="st7" x1="559" y1="893.5" x2="563" y2="893.5"/>
+          <polygon id="rerun-arrow-to-m3-tip" class="st249" points="572 893.5 562 898.2 562 888.8 572 893.5"/>
+        </g>
+        <g id="rerun-m4">
+          <rect id="rerun-m4-frame" class="st275" x="654" y="878" width="69" height="31" rx="7" ry="7"/>
+          <text id="rerun-m4-label" class="st219" transform="translate(676.59 899.11)"><tspan x="0" y="0">M4</tspan></text>
+        </g>
+        <g id="rerun-arrow-to-m4">
+          <line id="rerun-arrow-to-m4-shaft" class="st7" x1="641" y1="893.5" x2="645" y2="893.5"/>
+          <polygon id="rerun-arrow-to-m4-tip" class="st249" points="654 893.5 644 898.2 644 888.8 654 893.5"/>
+        </g>
+      </g>
+      <g id="mark-unresolved">
+        <rect id="mark-unresolved-frame" class="st264" x="772" y="827" width="349" height="104" rx="10" ry="10"/>
+        <circle id="mark-unresolved-symbol" class="st310" cx="805" cy="879" r="18"/>
+        <text id="mark-unresolved-symbol-label" class="st235" transform="translate(799 887)"><tspan x="0" y="0">?</tspan></text>
+        <text id="mark-unresolved-title" class="st211" transform="translate(836 869)"><tspan x="0" y="0">Mark unresolved</tspan></text>
+        <text id="mark-unresolved-next" class="st237" transform="translate(836 897)"><tspan x="0" y="0">Advance the question list</tspan></text>
+      </g>
+    </g>
+  </g>
+  <g id="overview-cross-module-links" inkscape:groupmode="layer" inkscape:label="Case files, requests, branching results and return links">
+    <polyline id="m2-tables-into-m4-state" class="st129" points="982 320 982 348 936 348"/>
+    <polyline id="m3-labels-into-m4-state" class="st129" points="1344 320 1344 348 982 348"/>
+    <g id="baseline-state-into-audit">
+      <polyline id="baseline-state-into-audit-shaft" class="st95" points="936 348 936 410 165 410 165 413"/>
+      <polygon id="baseline-state-into-audit-tip" class="st358" points="165 422 160.3 412 169.7 412 165 422"/>
+    </g>
+    <g id="m2-early-screening-query">
+      <polyline id="m2-early-screening-query-leg-0" class="st10" points="1156 252 1167 252 1167 342"/>
+      <polyline id="m2-early-screening-query-leg-1" class="st10" points="1167 354 1167 371 1411 371 1411 422"/>
+      <polygon id="m2-early-screening-query-tip-0" class="st350" points="1411 422 1407 413 1415 413 1411 422"/>
+      <polygon id="m2-early-screening-query-tip-1" class="st350" points="1156 252 1165 248 1165 256 1156 252"/>
+    </g>
+    <text id="m2-early-screening-caption" class="st216" transform="translate(1182 396)"><tspan x="0" y="0">M2 ROI query / M4 referral</tspan></text>
+    <g id="central-next-question-to-m3">
+      <polyline id="central-next-question-to-m3-shaft" class="st95" points="1098 546 1098 568 198 568 198 603"/>
+      <polygon id="central-next-question-to-m3-tip" class="st358" points="198 612 193.3 602 202.7 602 198 612"/>
+    </g>
+    <text id="central-next-question-label" class="st231" transform="translate(377 562)"><tspan x="0" y="0">Next question · start at M3</tspan></text>
+    <g id="central-queue-exhausted-export">
+      <line id="central-queue-exhausted-export-shaft" class="st20" x1="1332" y1="546" x2="1332" y2="603"/>
+      <polygon id="central-queue-exhausted-export-tip" class="st249" points="1332 612 1327.3 602 1336.7 602 1332 612"/>
+    </g>
+    <text id="queue-exhausted-label" class="st219" transform="translate(1342 586)"><tspan x="0" y="0">Queue exhausted</tspan></text>
+    <g id="labels-clear-to-topology-review">
+      <polyline id="labels-clear-to-topology-review-shaft" class="st78" points="349 757 378 757 378 672 385 672"/>
+      <polygon id="labels-clear-to-topology-review-tip" class="st358" points="394 672 384 676.7 384 667.3 394 672"/>
+    </g>
+    <g id="topology-clear-to-image-review">
+      <polyline id="topology-clear-to-image-review-shaft" class="st78" points="727 757 756 757 756 672 763 672"/>
+      <polygon id="topology-clear-to-image-review-tip" class="st358" points="772 672 762 676.7 762 667.3 772 672"/>
+    </g>
+    <g id="label-change-to-direct-m4">
+      <line id="label-change-to-direct-m4-shaft" class="st15" x1="117.5" y1="773" x2="117.5" y2="818"/>
+      <polygon id="label-change-to-direct-m4-tip" class="st344" points="117.5 827 112.8 817 122.2 817 117.5 827"/>
+    </g>
+    <g id="m2-requests-local-mask-edit">
+      <rect id="m2-requests-local-mask-edit-frame" class="st270" x="408" y="789" width="188" height="28" rx="7" ry="7"/>
+      <text id="m2-requests-local-mask-edit-label" class="st242" transform="translate(420.83 808.17)"><tspan x="0" y="0">M2 calls M1 · ROI + edit</tspan></text>
+    </g>
+    <g id="m2-defect-asks-m1">
+      <line id="m2-defect-asks-m1-shaft" class="st87" x1="482.5" y1="773" x2="482.5" y2="780"/>
+      <polygon id="m2-defect-asks-m1-tip" class="st321" points="482.5 789 477.8 779 487.2 779 482.5 789"/>
+    </g>
+    <polyline id="m2-edit-return-to-rerun" class="st86" points="482.5 817 482.5 822 635 822"/>
+    <polyline id="m1-edit-return-to-rerun" class="st87" points="861.5 773 861.5 822 635 822"/>
+    <g id="mask-repair-to-rerun">
+      <line id="mask-repair-to-rerun-shaft" class="st85" x1="635" y1="822" x2="635" y2="818"/>
+      <polygon id="mask-repair-to-rerun-tip" class="st321" points="635 827 630.3 817 639.7 817 635 827"/>
+    </g>
+    <g id="m1-clear-marks-unresolved">
+      <line id="m1-clear-marks-unresolved-shaft" class="st47" x1="1031.5" y1="773" x2="1031.5" y2="818"/>
+      <polygon id="m1-clear-marks-unresolved-tip" class="st321" points="1031.5 827 1026.8 817 1036.2 817 1031.5 827"/>
+    </g>
+    <g id="unresolved-question-advances-queue">
+      <polyline id="unresolved-question-advances-queue-shaft" class="st47" points="1121 878 1141 878 1141 555"/>
+      <polygon id="unresolved-question-advances-queue-tip" class="st321" points="1141 546 1145.7 556 1136.3 556 1141 546"/>
+    </g>
+    <polyline id="label-update-return-rail" class="st4" points="197.5 931 197.5 953 565 953"/>
+    <line id="mask-rerun-return-rail" class="st5" x1="565" y1="931" x2="565" y2="953"/>
+    <g id="updated-files-back-to-m4-audit">
+      <polyline id="updated-files-back-to-m4-audit-shaft" class="st20" points="197.5 953 8 953 8 479 24 479"/>
+      <polygon id="updated-files-back-to-m4-audit-tip" class="st249" points="33 479 23 483.7 23 474.3 33 479"/>
+    </g>
+    <text id="case-reaudit-rail-caption" class="st218" transform="translate(224 977)"><tspan x="0" y="0">Updated files re-enter the M4 audit</tspan></text>
+  </g>
+</svg>

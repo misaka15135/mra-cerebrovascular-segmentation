@@ -1,7 +1,0 @@
-# 两场景显式角色合同 · 2026-10-10
-
-WO-017第十四增量：剩余17份非歧义主候选全部登记，其中16份新proxy；416个新增NIfTI及32个binary mask完整回读，77项最终核验通过。冻结v2累计176份主候选unreviewed、0 pending，保留2掩码歧义/19无语义参考。MRB内容指纹179/179完成（86旧缓存重验未重解码、93新流式解码），17项增量核验通过，4个同内容约束组；19独立NIfTI身份后端仍未实现。两歧义场景显式角色合同提案与15项拒绝保护已核验，未应用到旧registry。329版本输入清单更新，148 alternative geometry仍未核验；未训练、未选半径或split、无新准确率。证据artifacts/WO-017/20261010-1428-cohort/completion_evidence.json。 1000036398保留native_processing_requires_review：366/254996个源前景中心超出TOF视野，未重试/松门槛或生成不完整proxy；7项只读失败诊断通过。
-
-按DEC-028预先确定的表示规则，两份歧义输入选唯一正式Segmentation、Layer0/LabelValue1；保留ScalarVolume对照和此前完整数组整数crop alias证据。源SHA、成员完整hash、parent、完整RAS affine、唯一影像和原v2曲线优先级共同绑定；偏移只表两mask网格关系，不重复加NRRD origin。15项新拒绝守卫及两份真实源/头验证见role_contract_review.json。该提案未应用到冻结v2；后续须新版本执行，旧歧义记录保留。
-
-官方格式依据延续LIT-013的已读Layer/LabelValue、ReferenceImageExtentOffset节选，公有源快照hash本轮核验，阅读范围没有扩写成全文或新论文。19独立NIfTI内容后端、148 alternative geometry、身份关系和专家真值仍分别登记；不能因为代理完整就推断训练隔离或精度。

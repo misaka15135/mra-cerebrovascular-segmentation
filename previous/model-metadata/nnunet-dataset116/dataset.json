@@ -1,0 +1,15 @@
+{
+    "name": "Dataset116_FudanNativeTrainAll",
+    "description": "From data/fudan/train mrb, exported in native space (module0 off)",
+    "tensorImageSize": "4D",
+    "channel_names": {
+        "0": "TOF"
+    },
+    "labels": {
+        "background": 0,
+        "vessel": 1
+    },
+    "file_ending": ".nii.gz",
+    "numTraining": 72,
+    "numTest": 0
+}
