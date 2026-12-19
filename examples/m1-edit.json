@@ -1,0 +1,11 @@
+{
+  "source": "M2",
+  "parent": "B0",
+  "issue_id": "demo-endpoint",
+  "roi_ras": [[-4, -3, -4], [-1, -1, -2]],
+  "question": "演示去除体模末端多出的一个体素，保留相邻体素。",
+  "protected_ijk": [[16, 13, 9]],
+  "positive_ijk": [],
+  "negative_ijk": [[17, 13, 9]],
+  "reason": "体模预设的负点，仅用于定向调用联调"
+}

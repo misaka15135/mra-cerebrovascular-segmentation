@@ -1,0 +1,21 @@
+{
+  "demo": true,
+  "graph_version": "g1",
+  "graph_hash": "b5c42b20dade93788bfd3b340dcf07925ea255a30bb38e686c88cb09bcda69b7",
+  "label_version": "l1",
+  "rows": [
+    {
+      "segment_id": "s1",
+      "label": "Unknown",
+      "confidence": 0.4,
+      "reason": "合成接口样例，模拟低置信度和证据不足。",
+      "top5": [
+        {"label": "BA", "probability": 0.4},
+        {"label": "LM1", "probability": 0.2},
+        {"label": "RM1", "probability": 0.1},
+        {"label": "LA1", "probability": 0.09},
+        {"label": "RA1", "probability": 0.08}
+      ]
+    }
+  ]
+}

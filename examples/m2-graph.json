@@ -1,0 +1,20 @@
+{
+  "demo": true,
+  "grid_id": "cebb60f3b1eb8eed39b9aaed3c5c43746d42e16ec45a6e22bff8a426c6dc977e",
+  "mask_version": "B0",
+  "mask_hash": "025b3359168267fd53365547a4a9e17c0b8993d4ce4d0d8387ccc6adb1a5c4bb",
+  "graph_version": "g1",
+  "nodes": [
+    {"id": "n1", "ras": [1, 2, 2]},
+    {"id": "n2", "ras": [2, 2, 2]}
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "start": "n1",
+      "end": "n2",
+      "centerline_ras": [[1, 2, 2], [2, 2, 2]],
+      "voxels_ijk": [[1, 2, 2], [2, 2, 2]]
+    }
+  ]
+}
